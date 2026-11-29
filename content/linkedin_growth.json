@@ -5565,6 +5565,21 @@
       "status": "accepted",
       "buffer_id": "6b0bb56c64285fb337655005",
       "accepted_at": "2026-11-29T10:47:42.730962+05:30"
+    },
+    {
+      "id": "li-20261129-jobs-skill-llms-remote-lunch",
+      "day": "2026-11-29",
+      "slot": "lunch",
+      "scheduled_time_ist": "13:17",
+      "topic": "jobs-skill-llms-remote",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "498 new remote LLMs jobs this week.",
+      "url": "https://apply.interviewsarthi.com/skills/llms/remote?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261129-jobs-skill-llms-remote-lunch",
+      "owner_run": "46239560404",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
