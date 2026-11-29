@@ -28865,6 +28865,50 @@
       "quality_passed": null,
       "substituted_for": "reel",
       "date": "2026-11-29 18:17 IST"
+    },
+    {
+      "id": "20261129-194335-sales-standard",
+      "format": "sales",
+      "pillar": "resume_answers",
+      "slot": "evening",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "How did you handle messy data in this dashboard?",
+      "language": "english",
+      "hook": "Never go blank on data cleaning again",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "18079523984775893",
+          "url": "https://www.instagram.com/reel/DgVBUkjhp7-/"
+        },
+        "youtube": {
+          "id": "db0J6ptbL24",
+          "url": "https://youtube.com/shorts/db0J6ptbL24",
+          "privacy": "public"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": null,
+      "persona": null,
+      "veo_seconds": 0.0,
+      "mode": "sales-motion",
+      "voice": "deepgram",
+      "scenario": "fresh-d4c9312b4fdccdb8",
+      "seed_scenario": "project-role",
+      "visual_clip": "interview-woman",
+      "face": null,
+      "visual_theme": "violet",
+      "variant": "standard",
+      "hook_index": 1,
+      "script_source": "authored",
+      "creative_hash": "a4b5a3f42e6dca46dc788d725e738cbee22e1da62f1aeacf10f8a08cd806bed7",
+      "campaign_id": "20261129-194335-sales-standard",
+      "quality_passed": true,
+      "substituted_for": null,
+      "date": "2026-11-29 19:45 IST"
     }
   ]
 }
