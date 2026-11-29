@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T12:38:15.108549+05:30",
+  "checked_at": "2026-11-29T13:38:35.775194+05:30",
   "posts": {
     "youtube:h0EsyOzk-dM": {
       "checked_at": "2026-09-16T12:38:00.013162+05:30",
@@ -27535,7 +27535,7 @@
       }
     },
     "youtube:5qotRbeYrKw": {
-      "checked_at": "2026-11-24T13:38:19.157883+05:30",
+      "checked_at": "2026-11-29T13:38:35.775194+05:30",
       "views": 1,
       "likes": 0,
       "comments": 0,
@@ -27545,11 +27545,23 @@
           "views": 1,
           "likes": 0,
           "comments": 0
+        },
+        "7d": {
+          "checked_at": "2026-11-29T13:38:35.775194+05:30",
+          "views": 1,
+          "likes": 0,
+          "comments": 0,
+          "avg_watch_seconds": 0,
+          "avg_watch_percent": 0,
+          "minutes_watched": 0
         }
-      }
+      },
+      "avg_watch_seconds": 0,
+      "avg_watch_percent": 0,
+      "minutes_watched": 0
     },
     "instagram:18123088459745062": {
-      "checked_at": "2026-11-24T13:38:19.157883+05:30",
+      "checked_at": "2026-11-29T13:38:35.775194+05:30",
       "likes": 0,
       "comments": 0,
       "views": 85,
@@ -27559,6 +27571,15 @@
       "snapshots": {
         "48h": {
           "checked_at": "2026-11-24T13:38:19.157883+05:30",
+          "likes": 0,
+          "comments": 0,
+          "views": 85,
+          "reach": 57,
+          "saved": 0,
+          "shares": 0
+        },
+        "7d": {
+          "checked_at": "2026-11-29T13:38:35.775194+05:30",
           "likes": 0,
           "comments": 0,
           "views": 85,
@@ -29283,21 +29304,38 @@
       }
     },
     "youtube:Yfrj3pxyXvk": {
-      "checked_at": "2026-11-28T12:38:22.711332+05:30",
+      "checked_at": "2026-11-29T13:38:35.775194+05:30",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "snapshots": {}
+      "snapshots": {
+        "48h": {
+          "checked_at": "2026-11-29T13:38:35.775194+05:30",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      }
     },
     "instagram:18133986403695021": {
-      "checked_at": "2026-11-28T12:38:22.711332+05:30",
+      "checked_at": "2026-11-29T13:38:35.775194+05:30",
       "likes": 0,
       "comments": 0,
       "views": 20,
       "reach": 12,
       "saved": 0,
       "shares": 0,
-      "snapshots": {}
+      "snapshots": {
+        "48h": {
+          "checked_at": "2026-11-29T13:38:35.775194+05:30",
+          "likes": 0,
+          "comments": 0,
+          "views": 20,
+          "reach": 12,
+          "saved": 0,
+          "shares": 0
+        }
+      }
     },
     "youtube:DAv9exy9wqo": {
       "checked_at": "2026-11-28T13:38:00.541401+05:30",
@@ -29463,99 +29501,99 @@
       "snapshots": {}
     },
     "youtube:g-5mWibv8_E": {
-      "checked_at": "2026-11-29T12:38:15.108549+05:30",
+      "checked_at": "2026-11-29T13:38:35.775194+05:30",
       "views": 1,
       "likes": 0,
       "comments": 0,
       "snapshots": {}
     },
     "instagram:18100784546455140": {
-      "checked_at": "2026-11-29T12:38:15.108549+05:30",
+      "checked_at": "2026-11-29T13:38:35.775194+05:30",
       "likes": 0,
       "comments": 0,
-      "views": 45,
+      "views": 46,
       "reach": 39,
       "saved": 0,
       "shares": 0,
       "snapshots": {}
     },
     "youtube:BQFhRyAaDZ0": {
-      "checked_at": "2026-11-29T12:38:15.108549+05:30",
+      "checked_at": "2026-11-29T13:38:35.775194+05:30",
       "views": 7,
       "likes": 0,
       "comments": 0,
       "snapshots": {}
     },
     "instagram:18136714576764593": {
-      "checked_at": "2026-11-29T12:38:15.108549+05:30",
+      "checked_at": "2026-11-29T13:38:35.775194+05:30",
       "likes": 0,
       "comments": 0,
-      "views": 38,
-      "reach": 33,
+      "views": 40,
+      "reach": 34,
       "saved": 0,
       "shares": 0,
       "snapshots": {}
     },
     "youtube:XXglTyOVElE": {
-      "checked_at": "2026-11-29T12:38:15.108549+05:30",
+      "checked_at": "2026-11-29T13:38:35.775194+05:30",
       "views": 0,
       "likes": 0,
       "comments": 0,
       "snapshots": {}
     },
     "instagram:18652797607016896": {
-      "checked_at": "2026-11-29T12:38:15.108549+05:30",
+      "checked_at": "2026-11-29T13:38:35.775194+05:30",
       "likes": 0,
       "comments": 0,
-      "views": 44,
-      "reach": 36,
+      "views": 45,
+      "reach": 37,
       "saved": 0,
       "shares": 0,
       "snapshots": {}
     },
     "instagram:18140245432639811": {
-      "checked_at": "2026-11-29T12:38:15.108549+05:30",
+      "checked_at": "2026-11-29T13:38:35.775194+05:30",
       "likes": 0,
       "comments": 0,
-      "views": 104,
-      "reach": 94,
+      "views": 105,
+      "reach": 96,
       "saved": 0,
       "shares": 0,
       "snapshots": {}
     },
     "youtube:S22QMZht98o": {
-      "checked_at": "2026-11-29T12:38:15.108549+05:30",
+      "checked_at": "2026-11-29T13:38:35.775194+05:30",
       "views": 0,
       "likes": 0,
       "comments": 0,
       "snapshots": {}
     },
     "youtube:dXzZwdwQ6eg": {
-      "checked_at": "2026-11-29T12:38:15.108549+05:30",
-      "views": 17,
+      "checked_at": "2026-11-29T13:38:35.775194+05:30",
+      "views": 16,
       "likes": 0,
       "comments": 0,
       "snapshots": {}
     },
     "instagram:18075273347789282": {
-      "checked_at": "2026-11-29T12:38:15.108549+05:30",
+      "checked_at": "2026-11-29T13:38:35.775194+05:30",
       "likes": 1,
       "comments": 0,
-      "views": 127,
+      "views": 128,
       "reach": 95,
       "saved": 0,
       "shares": 0,
       "snapshots": {}
     },
     "youtube:DC8eujscrAs": {
-      "checked_at": "2026-11-29T12:38:15.108549+05:30",
+      "checked_at": "2026-11-29T13:38:35.775194+05:30",
       "views": 1,
       "likes": 0,
       "comments": 0,
       "snapshots": {}
     },
     "instagram:18059346860819808": {
-      "checked_at": "2026-11-29T12:38:15.108549+05:30",
+      "checked_at": "2026-11-29T13:38:35.775194+05:30",
       "likes": 0,
       "comments": 0,
       "views": 193,
@@ -29565,45 +29603,62 @@
       "snapshots": {}
     },
     "instagram:18137792719679298": {
-      "checked_at": "2026-11-29T12:38:15.108549+05:30",
+      "checked_at": "2026-11-29T13:38:35.775194+05:30",
       "likes": 0,
       "comments": 0,
-      "views": 65,
-      "reach": 51,
+      "views": 81,
+      "reach": 65,
       "saved": 0,
       "shares": 0,
       "snapshots": {}
     },
     "youtube:oOsBdw6jTLs": {
-      "checked_at": "2026-11-29T12:38:15.108549+05:30",
+      "checked_at": "2026-11-29T13:38:35.775194+05:30",
       "views": 0,
       "likes": 0,
       "comments": 0,
       "snapshots": {}
     },
     "instagram:18080896208775329": {
-      "checked_at": "2026-11-29T12:38:15.108549+05:30",
+      "checked_at": "2026-11-29T13:38:35.775194+05:30",
       "likes": 0,
       "comments": 0,
-      "views": 0,
-      "reach": 0,
+      "views": 3,
+      "reach": 1,
       "saved": 0,
       "shares": 0,
       "snapshots": {}
     },
     "youtube:XBV9jGko0Bs": {
-      "checked_at": "2026-11-29T12:38:15.108549+05:30",
+      "checked_at": "2026-11-29T13:38:35.775194+05:30",
       "views": 0,
       "likes": 0,
       "comments": 0,
       "snapshots": {}
     },
     "instagram:18091609949291471": {
-      "checked_at": "2026-11-29T12:38:15.108549+05:30",
+      "checked_at": "2026-11-29T13:38:35.775194+05:30",
       "likes": 0,
       "comments": 0,
-      "views": 16,
-      "reach": 1,
+      "views": 29,
+      "reach": 4,
+      "saved": 0,
+      "shares": 0,
+      "snapshots": {}
+    },
+    "youtube:fH9gv6oa_GE": {
+      "checked_at": "2026-11-29T13:38:35.775194+05:30",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "snapshots": {}
+    },
+    "instagram:18099866372654032": {
+      "checked_at": "2026-11-29T13:38:35.775194+05:30",
+      "likes": 0,
+      "comments": 0,
+      "views": 20,
+      "reach": 10,
       "saved": 0,
       "shares": 0,
       "snapshots": {}
