@@ -28650,6 +28650,50 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-11-29 11:40 IST"
+    },
+    {
+      "id": "20261129-1238-reel",
+      "format": "reel",
+      "pillar": "company_round",
+      "slot": "midday",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "Wipro HR asks non-CS engineering freshers why IT, answered live",
+      "language": "english",
+      "hook": "Non-CS engineer in a Wipro HR interview? Interview Sarthi shows you what to say, live.",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "18099866372654032",
+          "url": "https://www.instagram.com/reel/DgUQnG9BIAT/"
+        },
+        "youtube": {
+          "id": "fH9gv6oa_GE",
+          "url": "https://youtube.com/shorts/fH9gv6oa_GE",
+          "privacy": "public"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Demonstrates how Interview Sarthi drafts an answer connecting non-CS project problem-solving skills to software roles live on screen during a Wipro HR call.",
+      "persona": "Non-CS engineering freshers (Mechanical, Civil, EEE) interviewing for IT roles in campus placements at Wipro.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "project-discussion",
+      "face": null,
+      "visual_theme": "violet",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261129-1238-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-11-29 12:39 IST"
     }
   ]
 }
