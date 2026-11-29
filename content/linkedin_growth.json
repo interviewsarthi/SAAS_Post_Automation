@@ -5531,6 +5531,21 @@
         "reach": 2,
         "shares": 0
       }
+    },
+    {
+      "id": "li-20261129-prep-collaboration-midday",
+      "day": "2026-11-29",
+      "slot": "midday",
+      "scheduled_time_ist": "06:17",
+      "topic": "prep-collaboration",
+      "series": "prep",
+      "product": "prep_sarthi",
+      "format": "document",
+      "creative_version": "examples-v2",
+      "hook": "A collaboration story becomes clearer when you name the disagreement.",
+      "url": "https://interviewsarthi.com/prep/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261129-prep-collaboration-midday",
+      "owner_run": "46208045141",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
