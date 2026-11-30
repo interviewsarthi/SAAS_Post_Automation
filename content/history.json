@@ -29300,6 +29300,45 @@
       "quality_passed": true,
       "substituted_for": null,
       "date": "2026-11-30 16:45 IST"
+    },
+    {
+      "id": "20261130-1828-jobs",
+      "format": "reel",
+      "pillar": "jobs",
+      "slot": "early-evening",
+      "series": "apply_workflow",
+      "product": "apply_sarthi",
+      "topic": "skill:accounting@bengaluru",
+      "language": "english",
+      "hook": "105 new Accounting jobs in Bengaluru this week",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "18110027129368763",
+          "url": "https://www.instagram.com/reel/DgXdYc5M3d8/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": null,
+      "persona": null,
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": null,
+      "face": null,
+      "visual_theme": null,
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261130-1828-jobs",
+      "quality_passed": null,
+      "substituted_for": "reel",
+      "date": "2026-11-30 18:29 IST"
     }
   ]
 }
