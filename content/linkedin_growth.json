@@ -5647,6 +5647,21 @@
       },
       "metrics_updated_at": "2026-11-29T18:23:02.088Z",
       "checked_at": "2026-11-30T05:37:39.548016+05:30"
+    },
+    {
+      "id": "li-20261130-jobs-skill-account-management-remote-morning",
+      "day": "2026-11-30",
+      "slot": "morning",
+      "scheduled_time_ist": "09:47",
+      "topic": "jobs-skill-account-management-remote",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "440 new remote account management jobs this week.",
+      "url": "https://apply.interviewsarthi.com/skills/account-management/remote?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261130-jobs-skill-account-management-remote-morning",
+      "owner_run": "46352256546",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
