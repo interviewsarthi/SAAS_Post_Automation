@@ -28997,6 +28997,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-11-29 21:44 IST"
+    },
+    {
+      "id": "20261130-0910-reel",
+      "format": "reel",
+      "pillar": "apply_match",
+      "slot": "morning",
+      "series": "apply_workflow",
+      "product": "apply_sarthi",
+      "topic": "Autofilling project description fields in Chrome job forms",
+      "language": "english",
+      "hook": "Interview Sarthi fills long project description fields in Chrome job forms.",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "18069632876794995",
+          "url": "https://www.instagram.com/reel/DgWdjb5KU4i/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Interview Sarthi fills long project description fields on corporate job forms directly from your CV, then stops for your review before you submit.",
+      "persona": "Indian candidates who waste time copying and pasting project summaries onto repetitive MNC job application forms.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-man",
+      "face": null,
+      "visual_theme": "violet",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261130-0910-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-11-30 09:11 IST"
     }
   ]
 }
