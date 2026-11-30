@@ -29,7 +29,7 @@ All paid options are separate, one-time passes that do not auto-renew.
 *   **Live Sarthi (India Prices)**:
     *   Free Trial: 30 minutes free allowance per Windows device.
     *   2-Day Pass: ₹149 (unlimited interviews, 1 device).
-    *   1-Month Pass: ₹299 (unlimited interviews for 30 days, 2 devices). Includes 30 days of Prep Sarthi free as a limited-time offer until 30 November 2026.
+    *   1-Month Pass: ₹299 (unlimited interviews for 30 days, 2 devices).
     *   Outside India: $29.99 for a 30-day pass (2 devices).
 *   **Referral Program**: Refer a friend to give both users 1 free interview day.
 
@@ -105,6 +105,5 @@ All paid options are separate, one-time passes that do not auto-renew.
 
 ## Open questions the owner should confirm
 *   What are the exact published USD prices for 2-Day and Prep Sarthi passes outside India (only the $29.99 30-day Live Sarthi pass is explicitly stated)?
-*   Will the free 30-day Prep Sarthi bundle with the 1-Month Live Sarthi Pass extend beyond the published date of 30 November 2026?
 *   Are there plans to support macOS for Live Sarthi in future releases?
 *   What specific conditions trigger Autopilot to pause when automated form submission is enabled?
