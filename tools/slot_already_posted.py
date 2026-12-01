@@ -34,9 +34,27 @@ import urllib.request
 # today's dispatch run without ever matching yesterday's.
 WINDOW_HOURS = 12
 SLOTS = ("morning", "late-morning", "prep-morning", "midday", "jobs", "early-afternoon", "afternoon", "early-evening", "evening", "apply-night", "night")
+# When each slot is due (IST), as in post.yml. 1 Dec 2026: GitHub started some backup runs 14 hours late, after
+# midnight, so "already posted today" looked at the wrong day and yesterday's slot was posted again.
+SLOT_TIMES_IST = {"morning": (9, 7), "late-morning": (10, 37), "prep-morning": (11, 37), "midday": (12, 37),
+                  "jobs": (13, 37), "early-afternoon": (14, 37), "afternoon": (16, 37), "early-evening": (18, 7),
+                  "evening": (19, 37), "apply-night": (20, 37), "night": (21, 37)}
+# A run that starts this long after its slot was due posts nothing: the moment has passed and the next
+# day's run of the same slot is close.
+STALE_HOURS = 12
 WORKFLOW_FILE = "post.yml"
 HISTORY_FILE = "content/history.json"
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
+
+
+def due_at(slot: str, now: dt.datetime) -> dt.datetime:
+    """The most recent time `slot` was due, allowing a run to start up to three hours early."""
+    hour, minute = SLOT_TIMES_IST[slot]
+    local = now.astimezone(IST)
+    due = local.replace(hour=hour, minute=minute, second=0, microsecond=0)
+    if due - local > dt.timedelta(hours=3):
+        due -= dt.timedelta(days=1)
+    return due
 
 
 def title_for(slot: str) -> str:
@@ -116,11 +134,14 @@ def decide(slot: str, runs: list[dict], now: dt.datetime, current_run_id: str | 
            posts: list[dict] | None = None) -> tuple[bool, str]:
     if slot not in SLOTS:
         return False, f"slot {slot!r} is not a scheduled slot"
-    today = (now + dt.timedelta(hours=5, minutes=30)).strftime('%Y-%m-%d')
+    due = due_at(slot, now)
+    if now - due > dt.timedelta(hours=STALE_HOURS):
+        return True, f"{slot} was due {due:%d %b %H:%M} IST, over {STALE_HOURS} hours ago; too late to post"
+    day = due.strftime('%Y-%m-%d')
     for post in posts or []:
-        if (post.get('slot') == slot and str(post.get('date', '')).startswith(today)
+        if (post.get('slot') == slot and str(post.get('date', '')).startswith(day)
                 and post.get('posted')):
-            return True, f"{slot} already has a published receipt today ({post.get('id')})"
+            return True, f"{slot} already has a published receipt for {day} ({post.get('id')})"
     for run in runs:
         if run_blocks(run, slot, now, current_run_id, posts=posts):
             state = f"{run.get('status')}/{run.get('conclusion')}"

@@ -79,6 +79,22 @@ class SlotGuardTests(unittest.TestCase):
         self.assertTrue(decide("prep-morning", [], NOW, posts=[prior])[0])
         self.assertFalse(decide("apply-night", [], NOW, posts=[prior])[0])
 
+    def test_a_backup_after_midnight_checks_the_day_the_slot_was_due(self):
+        # 1 Dec 2026: the 30 Nov 19:37 backup started at 10:06 IST the next day and posted the slot again.
+        late = dt.datetime(2026, 12, 1, 4, 36, tzinfo=dt.timezone.utc)          # 10:06 IST
+        prior = {"id": "x", "slot": "evening", "date": "2026-11-30 19:43 IST", "posted": {"instagram": {"id": "a"}}}
+        skip, reason = decide("evening", [], late, posts=[prior])
+        self.assertTrue(skip)
+        self.assertIn("too late", reason)
+        after_midnight = dt.datetime(2026, 11, 30, 19, 0, tzinfo=dt.timezone.utc)  # 00:30 IST, 1 Dec
+        skip, reason = decide("evening", [], after_midnight, posts=[prior])
+        self.assertTrue(skip)
+        self.assertIn("2026-11-30", reason)
+
+    def test_a_same_day_late_backup_still_posts_when_nothing_went_out(self):
+        five_hours_late = dt.datetime(2026, 12, 1, 9, 7, tzinfo=dt.timezone.utc)  # 14:37 IST, slot 09:07
+        self.assertFalse(decide("morning", [], five_hours_late, posts=[])[0])
+
 
 if __name__ == "__main__":
     unittest.main()

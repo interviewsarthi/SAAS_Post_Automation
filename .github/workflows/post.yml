@@ -235,8 +235,6 @@ jobs:
           DRY_RUN: ${{ inputs.dry_run }}
           POST_TOPIC: ${{ inputs.topic }}
           PLATFORMS: ${{ inputs.platforms || 'instagram,facebook,youtube,linkedin' }}
-          # What a manual run asked for, if anything; a named slot then keeps it instead of its own list.
-          PLATFORMS_INPUT: ${{ inputs.platforms }}
         run: |
           FORMAT="${{ inputs.format || 'auto' }}"
           VARIANT="${{ inputs.variant || 'auto' }}"
@@ -253,9 +251,9 @@ jobs:
           # 1 Dec 2026 (owner): no sales clips; YouTube gets only the three slots pinned to what was watched
           # longest there (say_this, company_round, prep_pushback); every other slot is Instagram only,
           # because 9 near-identical Shorts a day looked like what got the channel's reach cut on 28 Oct.
-          # NO_YT keeps LinkedIn/Facebook as before (Facebook is off in schedule.json anyway).
+          # NO_YT keeps LinkedIn/Facebook as before (Facebook is off in schedule.json anyway). A named slot always
+          # uses its own list: the platforms input defaults to every platform, so it cannot tell a choice apart.
           NO_YT="instagram,facebook,linkedin"
-          [ -n "$PLATFORMS_INPUT" ] && NO_YT="$PLATFORMS"
           case "$SLOT" in
             morning)         FORMAT="reel"; VARIANT="standard"; PRODUCT="apply_sarthi"; export CONTENT_SERIES=apply_workflow VEO_OPENING_ENABLED=false PLATFORMS=instagram ;;
             late-morning)    FORMAT="reel";  VARIANT="standard"; PRODUCT="interview_sarthi"; export PILLARS=say_this,company_round ;;
