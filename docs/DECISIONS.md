@@ -422,3 +422,27 @@ Lessons the same day:
   because older hooks in the history still do. Prep posts are not checked for it.
 - knowledge/business_brief.auto.md is not edited by hand: run the "Refresh business brief" workflow once the
   website shows Rs 149 (it also runs on the 1st of every month).
+
+## 1 December 2026, reels instead of sales clips, fewer YouTube uploads, shorter videos
+
+Read of every post since 23 October (views 48 hours after posting, compared with posts of the same day, and
+YouTube watch time): card reels did about twice as well as sales clips on Instagram and were watched longer on
+YouTube; job lists were the only posts people shared or saved; YouTube reach fell on 28 October for every
+format at once; Shorts under 20 seconds were watched more than longer ones; question hooks held viewers best
+and "POV" hooks least. Several posts were exact repeats: a few authored sales scripts (one hook 8 times in
+two weeks) and job lists posted two or three times in a day. The owner chose:
+
+- No sales clips on the schedule. The 10:37, 16:37 and 19:37 slots are Interview Sarthi card reels
+  (`weekday_format` is reel every day). A Live reel that cannot be written posts nothing instead of the
+  authored sales clip; the backup cron retries the slot. `SALES_FALLBACK=on` restores the old fallback.
+- YouTube only on three slots, pinned to what was watched longest there: 10:37 and 12:37 (`PILLARS=say_this,
+  company_round`) and 21:37 (`PILLARS=prep_pushback`). Every other slot is Instagram only.
+- Two job lists a day: 13:37 and 20:37 (`apply-night` is now a joblist). An Apply slot's writing fallback posts
+  a list only while the day has fewer than two (`joblist.DAILY_LISTS`), and every job list counts toward the
+  21-day repeat window whatever slot posted it.
+- About 20 seconds per video: narration budget 26 to 34 words in English (24 to 30 Hindi/Hinglish), reel cap
+  26 s, job lists four cards (the mock interview card moved to the caption only).
+- Question hooks preferred; a hook starting with "POV" fails `validate()`.
+- `feature_demo` and `hinglish_confidence` retired (weight 0; a weight-0 pillar is never offered).
+- Instagram watch time is read (`ig_reels_avg_watch_time`, `ig_reels_video_view_total_time`, stored in seconds),
+  in its own request so a refusal never costs the views.

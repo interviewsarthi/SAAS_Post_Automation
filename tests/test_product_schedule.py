@@ -25,7 +25,7 @@ class ProductScheduleTests(unittest.TestCase):
             product, fmt = result.stdout.split()
             counts[product] += 1
             formats[fmt] += 1
-            if product != "interview_sarthi":
+            if product != "interview_sarthi" and fmt != "joblist":
                 self.assertIn(fmt, ("reel", "carousel"))
                 self.assertTrue(any(p.get("product") == product and fmt in p["formats"] for p in pillars))
         # 24 Sep 2026: the Windows app is the only one of the three with paying customers,
@@ -44,7 +44,25 @@ class ProductScheduleTests(unittest.TestCase):
             # Without the series the writer is never told to label sample CV text "Fictional CV", and
             # validate() rejects every ApplySarthi reel that shows one.
             self.assertIn('CONTENT_SERIES=apply_workflow', line)
-        for slot in ('prep-morning', 'apply-night'):
+        # 1 Dec 2026 (owner): no sales clips; a second job list at 20:37; YouTube only on three pinned slots.
+        self.assertEqual(formats["sales"], 0)
+        self.assertNotIn('FORMAT="sales"', selection)
+        self.assertEqual(formats["joblist"], 1)          # apply-night (the 13:37 jobs slot is outside these ten)
+        for slot, pins in (("late-morning", "say_this,company_round"), ("midday", "say_this,company_round"),
+                           ("night", "prep_pushback")):
+            line = next(line for line in selection.splitlines() if line.strip().startswith(slot + ')'))
+            self.assertIn("PILLARS=" + pins, line)
+            self.assertNotIn("PLATFORMS=", line)        # keeps the default list, which includes YouTube
+        for slot in ("morning", "prep-morning", "jobs", "early-afternoon", "afternoon", "early-evening",
+                     "evening", "apply-night"):
+            line = next(line for line in selection.splitlines() if line.strip().startswith(slot + ')'))
+            self.assertIn("PLATFORMS=", line)
+            result = subprocess.run(
+                ["bash", "-c", 'SLOT="$1"; PRODUCT=""; FORMAT=auto; VARIANT=auto; PLATFORMS=instagram,facebook,youtube,linkedin;\n'
+                 + selection + '\nprintf "%s" "$PLATFORMS"', "schedule-test", slot],
+                check=True, capture_output=True, text=True)
+            self.assertNotIn("youtube", result.stdout, slot)
+        for slot in ('prep-morning',):
             line = next(line for line in selection.splitlines() if line.strip().startswith(slot + ')'))
             self.assertNotIn('VEO_OPENING_ENABLED=false', line)
             self.assertNotIn('REEL_START_ON_HOOK=true', line)

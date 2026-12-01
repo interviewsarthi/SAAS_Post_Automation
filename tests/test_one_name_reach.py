@@ -38,7 +38,12 @@ class NameTests(unittest.TestCase):
         weights = {p["id"]: p["weight"] for p in pillars()}
         self.assertLess(weights["feature_demo"], weights["say_this"])
         self.assertGreaterEqual(weights["prep_free"], weights["prep_report"])
-        self.assertTrue(all(w >= 1 for w in weights.values()))
+        # 1 Dec 2026 (owner): the two weakest pillars are retired with weight 0; every product keeps live pillars.
+        retired = {"feature_demo", "hinglish_confidence"}
+        self.assertTrue(all(weights[i] == 0 for i in retired))
+        self.assertTrue(all(w >= 1 for i, w in weights.items() if i not in retired))
+        for pid in PRODUCTS:
+            self.assertTrue(any(p["weight"] > 0 and p.get("product") == pid for p in pillars()), pid)
 
 
 class SpokenEarlyTests(unittest.TestCase):

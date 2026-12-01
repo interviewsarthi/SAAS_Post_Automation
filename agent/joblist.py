@@ -21,6 +21,7 @@ from .history import History
 
 FEED_URL = os.environ.get("JOBLIST_FEED_URL", "https://apply.interviewsarthi.com/api/public/job-lists")
 SERIES = "job_list"
+DAILY_LISTS = 2            # owner, 1 Dec 2026: two job lists a day (13:37 and 20:37); a fallback never adds a third
 REPEAT_DAYS = 21          # the same list (say, Python in Hyderabad) at most once in three weeks
 REMOTE_EVERY = 3          # every third jobs post is a remote list; the rest are Indian cities
 
@@ -48,7 +49,9 @@ def choose(lists: list[dict], history: History, today: dt.date | None = None) ->
     REMOTE_EVERY-th jobs post and an Indian city otherwise; falls back to any unposted list."""
     today = today or now_ist().date()
     cutoff = (today - dt.timedelta(days=REPEAT_DAYS)).isoformat()
-    ours = [p for p in history.posts if p.get("series") == SERIES]
+    # Every job list counts, whatever slot posted it: an Apply slot that falls back to the list records its own
+    # series (apply_workflow), and before 1 Dec 2026 those were missed, so one list went out three times in a day.
+    ours = [p for p in history.posts if p.get("series") == SERIES or p.get("pillar") == "jobs"]
     recent = {p.get("topic") for p in ours if str(p.get("date", ""))[:10] >= cutoff}
     fresh = [x for x in lists if x["id"] not in recent] or lists
     want_remote = (len(ours) + 1) % REMOTE_EVERY == 0
@@ -59,6 +62,12 @@ def choose(lists: list[dict], history: History, today: dt.date | None = None) ->
 def _names(items: list[str]) -> str:
     items = [str(i) for i in items]
     return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " and " + items[-1]
+
+
+def posted_today(history: History, today: dt.date | None = None) -> int:
+    """How many job lists went out today (IST), from any slot."""
+    today = (today or now_ist().date()).isoformat()
+    return sum(1 for p in history.posts if p.get("pillar") == "jobs" and str(p.get("date", ""))[:10] == today)
 
 
 def headline(item: dict) -> str:
@@ -90,12 +99,11 @@ def content_for(item: dict) -> dict:
                        "title": f"What these {item['what']} jobs ask for", "points": shares,
                        "narration": f"They ask most for {_names(skills)}."})
     slides += [
+        # Four cards, about 20 seconds (owner, 1 Dec 2026): the fifth, a mock-interview card, made the reel
+        # ~29 s, and Shorts over 30 s were watched least. The caption still mentions the mock interview.
         {"type": "cta", "product": "apply_sarthi", "tag": "Apply free", "title": f"See all {total} jobs, free",
          "subtitle": "interviewsarthi.com, link in bio. Tap Find jobs.", "note": "Each job opens the company's own application page.",
          "narration": f"See all {total}, free. Visit interview sarthi dot com and tap Find jobs."},
-        {"type": "cta", "product": "prep_sarthi", "tag": "Got the interview?", "title": "Practise it before the real one",
-         "subtitle": "A spoken mock interview from your CV and this job's description, with feedback on every answer.",
-         "narration": "Got the interview? Practise it free first. Visit interview sarthi dot com."},
     ]
     body = f"{title}.\n\nHiring the most: {_names(companies)}."
     if skills:

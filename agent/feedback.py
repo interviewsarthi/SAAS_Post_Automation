@@ -45,6 +45,8 @@ def _record(data: dict, platform: str, media_id: str, values: dict, age: float) 
 # A reel reports its plays under one of these names depending on how it was published
 # (Reels endpoint versus the plain video fallback). The first one present is the play count.
 FB_PLAYS = ('fb_reels_total_plays', 'blue_reels_play_count', 'total_video_views')
+# Instagram reel watch time, in milliseconds from the API, stored in seconds (1 Dec 2026).
+IG_WATCH_MS = {'ig_reels_avg_watch_time': 'avg_watch_seconds', 'ig_reels_video_view_total_time': 'total_watch_seconds'}
 FB_AVG_WATCH_MS = ('post_video_avg_time_watched', 'total_video_avg_time_watched')
 YT_ANALYTICS_SCOPE = 'https://www.googleapis.com/auth/yt-analytics.readonly'
 
@@ -151,6 +153,7 @@ def refresh(settings):
             data['unavailable']['facebook_insights'] = failed
     if settings.has_instagram:
         insights_blocked = False
+        watch_blocked = False
         for post in posts:
             if not _due_snapshot(post, 'instagram', data, now):
                 continue
@@ -171,6 +174,17 @@ def refresh(settings):
                     except Exception as exc:
                         data['unavailable']['instagram_insights'] = type(exc).__name__
                         insights_blocked = True
+                if not insights_blocked and not watch_blocked:
+                    # Watch time (1 Dec 2026), asked separately so a refusal never costs the views above.
+                    try:
+                        reply = meta.get(media_id + '/insights', metric=','.join(IG_WATCH_MS))
+                        for row in reply.get('data', []):
+                            v = (row.get('values') or [{}])[0].get('value')
+                            if isinstance(v, (int, float)) and row.get('name') in IG_WATCH_MS:
+                                values[IG_WATCH_MS[row['name']]] = round(v / 1000, 1)
+                    except Exception as exc:
+                        data['unavailable']['instagram_watch_time'] = type(exc).__name__
+                        watch_blocked = True
                 _record(data, 'instagram', media_id, values, _age_hours(post, now))
             except Exception as exc:
                 data['unavailable']['instagram'] = type(exc).__name__

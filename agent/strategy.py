@@ -26,7 +26,7 @@ FORMAT_HELP = {
     "image": "a single 4:5 card on Instagram and Facebook; one idea, complete on its own",
     "carousel": "a 4 to 7 card swipe post on Instagram and Facebook; hook, value, product moment, CTA",
     "film": "a 22 to 28 second generated video with the same shape every day: a candidate in a live online interview, the interviewer's question appears on screen, the candidate glances at the laptop and Interview Sarthi's answer drafts in live, then the answer card and the price card; English",
-    "reel": "a 25 to 30 second vertical video with a short Veo or library opening and voice-over cards for Instagram Reels, Facebook Reels and YouTube Shorts",
+    "reel": "an about 20 second vertical video with a short Veo or library opening and voice-over cards for Instagram Reels, Facebook Reels and YouTube Shorts",
     "demo": "a 22 to 28 second rendered video of the app doing its job live: a mock online interview call on screen, the interviewer asks ONE question, and the Interview Sarthi panel shows the question and then the answer drafted from the candidate's resume; English narration; the same look every day, only the interview moment changes",
 }
 
@@ -56,6 +56,11 @@ ABROAD_EXCLUDED = ("company_round", "hinglish_confidence")
 # instead of drawn at random, so a small sample stays near the share and Hindi never bunches up.
 HINDI_VOICE_SHARE = 0.25        # override with HINDI_VOICE_SHARE (0 = off, 1 = every eligible reel)
 HINDI_WINDOW = 12               # how many recent eligible reels the balance looks at
+
+
+def slot_pillars() -> list[str]:
+    """Pillars this slot may use, from the PILLARS environment variable (comma separated); empty = all."""
+    return [x.strip() for x in os.environ.get("PILLARS", "").split(",") if x.strip()]
 
 
 def hindi_voice_share() -> float:
@@ -111,7 +116,9 @@ def plan_post(llm: Gemini, history: History, fmt: str, language: str, topic: str
                   "and make clear that the user checks and submits the application. Do not promise "
                   "a job outcome or invent CV facts. Make today's task distinct.")
     # a film is a reel as far as the pillars are concerned
-    allowed = [p["id"] for p in pillars() if ("reel" if fmt in ("film", "demo") else fmt) in p["formats"]]
+    # A pillar with weight 0 is retired from the schedule (1 Dec 2026: feature_demo, hinglish_confidence).
+    allowed = [p["id"] for p in pillars()
+               if ("reel" if fmt in ("film", "demo") else fmt) in p["formats"] and p.get("weight", 1) > 0]
     # A slot can be given to one product, which is how the daily split is kept:
     # four posts for the Windows app (Live Sarthi), three for Prep Sarthi and three for
     # ApplySarthi. Two of the Windows app's four arrive as the "sales" format, which
@@ -119,6 +126,13 @@ def plan_post(llm: Gemini, history: History, fmt: str, language: str, topic: str
     # to create_sales.
     if product_id:
         only = [i for i in allowed if product_of(i) == product_id]
+        if only:
+            allowed = only
+    # A slot can also be pinned to its best pillars (PILLARS in post.yml, 1 Dec 2026): the YouTube slots
+    # carry only what people watched longest there (say_this, company_round, prep_pushback).
+    pinned = slot_pillars()
+    if pinned:
+        only = [i for i in allowed if i in pinned]
         if only:
             allowed = only
     if mk.is_global(market):

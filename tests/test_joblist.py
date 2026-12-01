@@ -64,8 +64,10 @@ class ContentTests(unittest.TestCase):
         text = " ".join(str(s) for s in c["slides"])
         for fact in ("321", "Micron", "Analog Devices", "ServiceNow", "Sanofi", "AWS (38% of these jobs)"):
             self.assertIn(fact, text)
-        self.assertEqual([s["type"] for s in c["slides"]], ["hook", "points", "points", "cta", "cta"])
-        self.assertEqual(c["slides"][-1]["product"], "prep_sarthi")
+        # Four cards, about 20 seconds (owner, 1 Dec 2026); the mock interview stays in the caption.
+        self.assertEqual([s["type"] for s in c["slides"]], ["hook", "points", "points", "cta"])
+        self.assertIn("interview sarthi dot com", c["slides"][-1]["narration"])
+        self.assertIn("mock interview", c["caption"])
         self.assertTrue(all(s.get("narration") for s in c["slides"]))
 
     def test_remote_lists_read_as_remote(self):

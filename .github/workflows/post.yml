@@ -14,19 +14,20 @@ on:
     # It is also the slot that survived the quota outage, being the first after
     # Google's allowance resets at Pacific midnight, which is 12:30 IST.
     #   09:07 IST morning          Apply card reel      "37 3 * 1-12 *"
-    #   10:37 IST late-morning     Live sales reel      "7 5 * 1-12 *"
+    #   10:37 IST late-morning     Live card reel (YT)  "7 5 * 1-12 *"
     #   11:37 IST prep-morning     Prep card reel       "7 6 * 1-12 *"
-    #   12:37 IST midday           Live card reel       "7 7 * 1-12 *"   <- peak traffic
+    #   12:37 IST midday           Live card reel (YT)  "7 7 * 1-12 *"   <- peak traffic
     #   14:37 IST early-afternoon  Prep reel            "7 9 * 1-12 *"
-    #   16:37 IST afternoon        Live sales reel      "7 11 * 1-12 *"
+    #   16:37 IST afternoon        Live card reel       "7 11 * 1-12 *"
     #   18:07 IST early-evening    Apply card reel      "37 12 * 1-12 *"
-    #   19:37 IST evening          Live, format by day  "7 14 * 1-12 *"
-    #   20:37 IST apply-night      Apply card reel      "7 15 * 1-12 *"
-    #   21:37 IST night            Prep reel            "7 16 * 1-12 *"
+    #   19:37 IST evening          Live card reel       "7 14 * 1-12 *"
+    #   20:37 IST apply-night      Apply job list       "7 15 * 1-12 *"
+    #   21:37 IST night            Prep reel (YT)       "7 16 * 1-12 *"
     #   13:37 IST jobs             ApplySarthi job list "7 8 * 1-12 *"   (26 Sep 2026, an eleventh slot on top of
     #                              the ten: this week's jobs from ApplySarthi's feed, agent/joblist.py)
-    # Live's four are deliberately not four sales reels: two sales, one card reel and one by
-    # weekday, so the feed does not show the same shape four times a day.
+    # 1 Dec 2026 (owner): no sales clips (least viewed and least watched on both platforms); all four Live
+    # slots are card reels. Two job lists a day (13:37, 20:37). YouTube gets only the slots marked (YT),
+    # pinned to say_this/company_round and prep_pushback; every other slot is Instagram only.
     # All ten are videos. The two Apply slots that were carousels became card reels on 1 Oct 2026
     # (owner): carousels averaged 4.6 views against about 25 for reels. Like the carousels they go to
     # Instagram only, so YouTube stays at the nine uploads a day already proven (the channel's daily
@@ -234,6 +235,8 @@ jobs:
           DRY_RUN: ${{ inputs.dry_run }}
           POST_TOPIC: ${{ inputs.topic }}
           PLATFORMS: ${{ inputs.platforms || 'instagram,facebook,youtube,linkedin' }}
+          # What a manual run asked for, if anything; a named slot then keeps it instead of its own list.
+          PLATFORMS_INPUT: ${{ inputs.platforms }}
         run: |
           FORMAT="${{ inputs.format || 'auto' }}"
           VARIANT="${{ inputs.variant || 'auto' }}"
@@ -247,18 +250,24 @@ jobs:
           # pinned with --product instead.
           # A manual run keeps its requested format and variant.
           PRODUCT=""
+          # 1 Dec 2026 (owner): no sales clips; YouTube gets only the three slots pinned to what was watched
+          # longest there (say_this, company_round, prep_pushback); every other slot is Instagram only,
+          # because 9 near-identical Shorts a day looked like what got the channel's reach cut on 28 Oct.
+          # NO_YT keeps LinkedIn/Facebook as before (Facebook is off in schedule.json anyway).
+          NO_YT="instagram,facebook,linkedin"
+          [ -n "$PLATFORMS_INPUT" ] && NO_YT="$PLATFORMS"
           case "$SLOT" in
             morning)         FORMAT="reel"; VARIANT="standard"; PRODUCT="apply_sarthi"; export CONTENT_SERIES=apply_workflow VEO_OPENING_ENABLED=false PLATFORMS=instagram ;;
-            late-morning)    FORMAT="sales"; VARIANT="short" ;;
-            prep-morning)    FORMAT="reel";  VARIANT="standard"; PRODUCT="prep_sarthi"; export CONTENT_SERIES=prep_question ;;
-            midday)          FORMAT="reel";  VARIANT="standard"; PRODUCT="interview_sarthi" ;;
-            jobs)            FORMAT="joblist"; VARIANT="standard"; PRODUCT="apply_sarthi"; export CONTENT_SERIES=job_list ;;
-            early-afternoon) FORMAT="reel"; VARIANT="standard"; PRODUCT="prep_sarthi" ;;
-            afternoon)       FORMAT="sales"; VARIANT="standard" ;;
+            late-morning)    FORMAT="reel";  VARIANT="standard"; PRODUCT="interview_sarthi"; export PILLARS=say_this,company_round ;;
+            prep-morning)    FORMAT="reel";  VARIANT="standard"; PRODUCT="prep_sarthi"; export CONTENT_SERIES=prep_question PLATFORMS="$NO_YT" ;;
+            midday)          FORMAT="reel";  VARIANT="standard"; PRODUCT="interview_sarthi"; export PILLARS=say_this,company_round ;;
+            jobs)            FORMAT="joblist"; VARIANT="standard"; PRODUCT="apply_sarthi"; export CONTENT_SERIES=job_list PLATFORMS="$NO_YT" ;;
+            early-afternoon) FORMAT="reel"; VARIANT="standard"; PRODUCT="prep_sarthi"; export PLATFORMS="$NO_YT" ;;
+            afternoon)       FORMAT="reel"; VARIANT="standard"; PRODUCT="interview_sarthi"; export PLATFORMS="$NO_YT" ;;
             early-evening)   FORMAT="reel"; VARIANT="standard"; PRODUCT="apply_sarthi"; export CONTENT_SERIES=apply_workflow VEO_OPENING_ENABLED=false PLATFORMS=instagram ;;
-            evening)         FORMAT="auto";  VARIANT="standard"; PRODUCT="interview_sarthi" ;;
-            apply-night)     FORMAT="reel";  VARIANT="standard"; PRODUCT="apply_sarthi"; export CONTENT_SERIES=apply_workflow ;;
-            night)           FORMAT="reel";  VARIANT="standard"; PRODUCT="prep_sarthi" ;;
+            evening)         FORMAT="reel";  VARIANT="standard"; PRODUCT="interview_sarthi"; export PLATFORMS="$NO_YT" ;;
+            apply-night)     FORMAT="joblist"; VARIANT="standard"; PRODUCT="apply_sarthi"; export CONTENT_SERIES=job_list PLATFORMS="$NO_YT" ;;
+            night)           FORMAT="reel";  VARIANT="standard"; PRODUCT="prep_sarthi"; export PILLARS=prep_pushback ;;
           esac
           PRODUCT_ARG=""
           [ -n "$PRODUCT" ] && PRODUCT_ARG="--product $PRODUCT"

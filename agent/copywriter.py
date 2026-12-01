@@ -27,8 +27,11 @@ GENERIC_TAGS = {
 }
 
 # Total narration words per reel, by language. Measured delivery is about 1.95 words a second in
-# English and 1.85 in Hindi once pauses are counted, and the target is 25 to 32 seconds on screen.
-NARRATION_BUDGET = {"english": (34, 44), "hinglish": (30, 38), "hindi": (30, 38)}
+# English and 1.85 in Hindi once pauses are counted. Target about 20 seconds on screen (owner, 1 Dec 2026:
+# YouTube Shorts under 20 s were watched 63% on average, 30 s and longer 48%; reels then ran 16 to 30 s).
+NARRATION_BUDGET = {"english": (26, 34), "hinglish": (24, 30), "hindi": (24, 30)}
+# How far a draft may stray from the budget before validate() rejects it.
+NARRATION_SLACK_BELOW, NARRATION_SLACK_ABOVE = 12, 10
 
 
 def narration_budget(language: str | None) -> tuple[int, int]:
@@ -95,9 +98,12 @@ word from the forbidden list, and never a word that frames the app as preparatio
 Also return "reel": {"youtube_title": "<under 90 characters, ends with #Shorts>", "youtube_description": "<2 to 4 lines>",
 "youtube_tags": ["<8 to 12 short tags>"]}.""",
     "reel": """FORMAT: reel. {min} to {max} slides, each with an extra field "narration": the exact spoken words for that
-slide, 7 to 13 words, natural speech, no markdown. TOTAL narration 34 to 44 words in English, 30 to 38 in Hinglish.
+slide, 6 to 11 words, natural speech, no markdown. TOTAL narration 26 to 34 words in English, 24 to 30 in Hinglish.
 The reel begins with a short generated or library opening, then the voice delivers about two words a second over the cards.
-Keep the complete video near 25 to 30 seconds. Never pad narration to reach a count. Viewers who finish are what gets a reel shown to strangers, so short wins.
+Keep the complete video near 20 seconds. Never pad narration to reach a count. Viewers who finish are what gets a reel shown to strangers, so short wins.
+HOOK STYLE (measured on our own posts, 1 Dec 2026): the hook line and slide 1's title work best as a direct question the
+viewer recognises at once, for example "Tired of retyping your CGPA on every job form?", "Claimed SQL tuning on your CV?",
+"HR asks why you are leaving your job?". Prefer a question. Never open with "POV".
 Slide 1 is a "hook" whose title or tag names {brand} and whose narration says in one sentence what the app is and the moment it handles, exactly as the PRODUCT-FIRST RULE describes it. That narration says "Interview Sarthi" within its first ten words, because most viewers leave in the first three seconds. Middle slides: exactly one "qa" slide showing the app's output for the interviewer's question, with "label_a": "{label_a}"; optionally one points, myth or stat slide; a points slide in a reel carries exactly 3 points. Every reel carries exactly one "product" slide with the real screenshot ("image": {shots}), because the owner wants the interface seen in every reel. The LAST slide is that "product" slide or a "cta" slide, and its
 narration ends with a spoken call to action such as "{cta_spoken}". ONE NAME RULE: the call to action
 sends everyone to Interview Sarthi, the easy name all three apps live under. It says what the viewer gets and
@@ -663,7 +669,7 @@ def validate(content: dict, fmt: str) -> tuple[dict, list[str]]:
                 problems.append(f"reel slide {i} has no usable narration")
             words += len(narration.split())
         lo, hi = narration_budget(content.get("language"))
-        if words and not (lo - 14) <= words <= (hi + 18):
+        if words and not (lo - NARRATION_SLACK_BELOW) <= words <= (hi + NARRATION_SLACK_ABOVE):
             problems.append(f"total narration is {words} words; the budget for a {content.get('language')} reel is "
                             f"{lo} to {hi}, because the voice delivers two words a second and the reel must finish "
                             f"inside 32 seconds")
@@ -685,6 +691,9 @@ def validate(content: dict, fmt: str) -> tuple[dict, list[str]]:
         problems.append(f"the hook line or slide 1 must name {own_name}: a stranger has to know what this is "
                         "in the first three seconds")
     problems += one_name_problems(content, fmt)
+    # "POV: ... you stay calm" hooks were the least watched on both platforms (1 Dec 2026 read).
+    if str(content.get("hook") or "").strip().lower().startswith("pov"):
+        problems.append("the hook line starts with 'POV'; write a direct question the viewer recognises instead")
     if len(caption) < 60:
         problems.append("caption too short")
     if len(caption) > 1400:

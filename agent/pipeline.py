@@ -344,9 +344,11 @@ def create(settings: Settings, fmt: str | None = None, topic: str | None = None,
         try:
             return _create_written(settings, history, fmt, topic, language, out_dir, variant, product_id)
         except (LLMError, RuntimeError, ValueError) as exc:
-            if product_id == "apply_sarthi":
+            from .joblist import DAILY_LISTS, posted_today
+            if product_id == "apply_sarthi" and posted_today(history) < DAILY_LISTS:
                 # Apply has a post that needs no model at all: its job list of the day (agent/joblist.py),
-                # from its own feed. When the writing is unavailable the slot posts that instead of nothing.
+                # from its own feed. When the writing is unavailable the slot posts that instead of nothing,
+                # unless today already has its two lists (1 Dec 2026: repeats are what YouTube punishes).
                 # Same product, so the rule below still holds.
                 from .joblist import create_joblist
                 print(f"[create] apply_sarthi {fmt} could not be written ({type(exc).__name__}: {str(exc)[:120]}); "
@@ -358,6 +360,11 @@ def create(settings: Settings, fmt: str | None = None, topic: str | None = None,
             if product_id and product_id != "interview_sarthi":
                 # A Prep or Apply slot must never silently publish a Windows-app ad.
                 raise RuntimeError(f"{product_id} {fmt} could not be written; no other product was substituted") from exc
+            if os.environ.get("SALES_FALLBACK", "off").lower() != "on":
+                # Owner, 1 Dec 2026: no sales clips on the schedule. The authored fallback has only a few scripts,
+                # so it repeated (one hook went out 8 times in two weeks), and repeats are what YouTube punishes.
+                # The slot posts nothing; the backup cron retries it later. SALES_FALLBACK=on restores the old way.
+                raise RuntimeError(f"{fmt} could not be written; no sales clip substituted (SALES_FALLBACK off)") from exc
             from .campaign import create_sales
             print(f"[create] {fmt} could not be written ({type(exc).__name__}: {str(exc)[:120]}); "
                   "falling back to the authored sales reel so the slot still posts", flush=True)

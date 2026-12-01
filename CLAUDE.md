@@ -61,6 +61,12 @@ built folder. See README.md for the rest.
 
 ## Owner decisions (do not re-open without asking)
 
+- **Reels, not sales clips; YouTube on three slots; about 20 s (1 Dec 2026).** No `sales` format on the schedule;
+  the 10:37/16:37/19:37 Live slots are card reels and a failed Live reel posts nothing (`SALES_FALLBACK`). YouTube
+  gets only 10:37 + 12:37 (`PILLARS=say_this,company_round`) and 21:37 (`PILLARS=prep_pushback`); all other slots
+  are Instagram only. Two job lists a day (13:37, 20:37; `joblist.DAILY_LISTS`). Narration 26-34 words, reel cap
+  26 s, job list four cards. "POV" hooks fail validate(). Instagram watch time is read. See docs/DECISIONS.md.
+
 - **One name in every call to action (2 Oct 2026).** Reels for all three apps, wherever they are posted,
   end with "<what you get>. Visit interview sarthi dot com", never Prep Sarthi, ApplySarthi, Live Sarthi or
   a /prep or /apply path. `validate()` checks the last spoken line (`closing_problems`); card footers show

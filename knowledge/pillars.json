@@ -3,7 +3,7 @@
     {
       "id": "feature_demo",
       "name": "One feature, one scenario",
-      "weight": 1,
+      "weight": 0,
       "description": "Pick ONE feature of Interview Sarthi and show it solving one concrete interview moment. Open on the moment (the interviewer switches to Hindi; asks about a project; the candidate blanks on a question they know), then show what appeared on screen, then the product card. One feature per post, so each post teaches a stranger one thing the app does. Never the screen-reading feature: see _topic_note.",
       "formats": [
         "image",
@@ -64,7 +64,7 @@
     {
       "id": "hinglish_confidence",
       "name": "Hinglish confidence",
-      "weight": 1,
+      "weight": 0,
       "description": "For candidates who think better in Hinglish than in polished English. Reframe: interviewers judge clarity, not accent. Show a Hinglish answer that lands. This is the brand's signature pillar.",
       "formats": [
         "image",

@@ -1,14 +1,15 @@
 {
   "_comment": "Ten daily slots since 24 Sep 2026: 4 Live Sarthi, 3 Prep Sarthi, 3 ApplySarthi. All ten are videos since 1 Oct 2026, when the two Apply carousels became card reels (carousels averaged 4.6 views, reels about 25). Reels begin with candidate footage: product-relevant Veo first, verified library candidate clip on provider or budget failure; the two former carousel slots always use the library clip, to leave the Veo budget to the others, and post to Instagram only.",
   "weekday_format": {
-    "mon": "sales",
-    "tue": "sales",
-    "wed": "sales",
-    "thu": "sales",
-    "fri": "sales",
-    "sat": "sales",
-    "sun": "sales"
+    "mon": "reel",
+    "tue": "reel",
+    "wed": "reel",
+    "thu": "reel",
+    "fri": "reel",
+    "sat": "reel",
+    "sun": "reel"
   },
+  "_weekday_note": "1 Dec 2026 (owner): no sales clips on the schedule. They were the least viewed and least watched posts on Instagram and YouTube, and their few scripts repeated (one posted 8 times in two weeks). The 10:37, 16:37 and 19:37 slots are Interview Sarthi card reels. Manual runs can still ask for --format sales.",
   "language_rotation": [
     "english"
   ],
@@ -40,9 +41,9 @@
   "reel": {
     "min_slides": 3,
     "max_slides": 4,
-    "target_seconds": 27,
-    "max_seconds": 32,
-    "_why": "Each card reel starts with up to four seconds of candidate footage, followed by narrated product cards. Keep the complete reel near 25 to 30 seconds for completion rate."
+    "target_seconds": 20,
+    "max_seconds": 26,
+    "_why": "Each card reel starts with up to four seconds of candidate footage, followed by narrated product cards. Keep the complete reel near 20 seconds for completion rate (owner, 1 Dec 2026: Shorts under 20 s were watched 63%, 30 s and longer 48%). max_seconds is a safety cap above the narration budget, so the spoken close is never cut."
   },
   "carousel": {
     "min_slides": 4,

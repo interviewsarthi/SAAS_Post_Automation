@@ -17,6 +17,7 @@ def settings():
 class ReelFallback(unittest.TestCase):
     def test_an_apply_reel_falls_back_to_apply_s_own_job_list(self):
         with mock.patch.object(pipeline, "_create_written", side_effect=QuotaError("429 quota")), \
+                mock.patch("agent.joblist.posted_today", return_value=0), \
                 mock.patch("agent.joblist.create_joblist", return_value={"format": "reel", "id": "x"}) as jl:
             out = pipeline.create(settings(), fmt="reel", product_id="apply_sarthi")
         jl.assert_called_once()
@@ -30,6 +31,28 @@ class ReelFallback(unittest.TestCase):
                 pipeline.create(settings(), fmt="reel", product_id="prep_sarthi")
         jl.assert_not_called()
         sales.assert_not_called()
+
+    def test_no_third_job_list_in_a_day(self):
+        # 1 Dec 2026 (owner): two job lists a day; a writing failure never adds a third.
+        with mock.patch.object(pipeline, "_create_written", side_effect=QuotaError("429 quota")), \
+                mock.patch("agent.joblist.posted_today", return_value=2), \
+                mock.patch("agent.joblist.create_joblist") as jl:
+            with self.assertRaisesRegex(RuntimeError, "apply_sarthi reel could not be written"):
+                pipeline.create(settings(), fmt="reel", product_id="apply_sarthi")
+        jl.assert_not_called()
+
+    def test_a_live_reel_no_longer_becomes_a_repeated_sales_clip(self):
+        # 1 Dec 2026 (owner): the authored sales fallback repeated (one hook 8 times in two weeks).
+        with mock.patch.object(pipeline, "_create_written", side_effect=QuotaError("429 quota")), \
+                mock.patch.dict(os.environ, {"SALES_FALLBACK": ""}), \
+                mock.patch("agent.campaign.create_sales") as sales:
+            with self.assertRaisesRegex(RuntimeError, "no sales clip substituted"):
+                pipeline.create(settings(), fmt="reel", product_id="interview_sarthi")
+        sales.assert_not_called()
+        with mock.patch.object(pipeline, "_create_written", side_effect=QuotaError("429 quota")), \
+                mock.patch.dict(os.environ, {"SALES_FALLBACK": "on"}), \
+                mock.patch("agent.campaign.create_sales", return_value={"id": "s"}) as sales:
+            self.assertEqual(pipeline.create(settings(), fmt="reel", product_id="interview_sarthi")["substituted_for"], "reel")
 
     def test_flash_lite_is_the_third_model(self):
         with mock.patch.dict(os.environ, {}, clear=False):
