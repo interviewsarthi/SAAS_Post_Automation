@@ -29886,6 +29886,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-01 12:44 IST"
+    },
+    {
+      "id": "20261201-1455-reel",
+      "format": "reel",
+      "pillar": "prep_free",
+      "slot": "early-afternoon",
+      "series": null,
+      "product": "prep_sarthi",
+      "topic": "Interview Sarthi free phone voice mock interview for remote screenings",
+      "language": "english",
+      "hook": "Got a remote interview today? Test your spoken answers out loud on your phone.",
+      "market": "global",
+      "posted": {
+        "instagram": {
+          "id": "17967708855236467",
+          "url": "https://www.instagram.com/reel/DgZpy_YzCgC/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Test your spoken resume responses out loud on your phone with zero setup or credit card before your next remote video interview.",
+      "persona": "Entry-level job seekers and recent graduates outside India preparing for remote online interviews.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "project-discussion",
+      "face": null,
+      "visual_theme": "violet",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261201-1455-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-01 14:56 IST"
     }
   ]
 }
