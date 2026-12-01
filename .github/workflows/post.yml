@@ -130,7 +130,9 @@ jobs:
 
       - name: Skip if the outside scheduler already posted this slot
         id: check
-        if: github.event_name == 'schedule' || inputs.slot == 'prep-morning' || inputs.slot == 'apply-night' || inputs.slot == 'jobs'
+        # A dry run publishes nothing, so it never needs the guard (and the guard's 12-hour rule would stop a test
+        # of a slot outside its hour).
+        if: (github.event_name == 'schedule' || inputs.slot == 'prep-morning' || inputs.slot == 'apply-night' || inputs.slot == 'jobs') && !inputs.dry_run
         env:
           SLOT: ${{ steps.slot.outputs.slot }}
           GITHUB_TOKEN: ${{ github.token }}
