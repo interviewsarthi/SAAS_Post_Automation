@@ -5871,6 +5871,21 @@
       "status": "accepted",
       "buffer_id": "6b0ea5c4206a1ab07afe13f5",
       "accepted_at": "2026-12-01T16:17:43.157621+05:30"
+    },
+    {
+      "id": "li-20261201-live-hinglish-evening",
+      "day": "2026-12-01",
+      "slot": "evening",
+      "scheduled_time_ist": "22:17",
+      "topic": "live-hinglish",
+      "series": "live",
+      "product": "interview_sarthi",
+      "format": "video",
+      "creative_version": "examples-v2",
+      "hook": "If your interview switches languages, test that workflow too.",
+      "url": "https://interviewsarthi.com/live/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261201-live-hinglish-evening",
+      "owner_run": "46695354156",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
