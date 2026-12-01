@@ -29721,6 +29721,45 @@
       "quality_passed": null,
       "substituted_for": "reel",
       "date": "2026-12-01 08:41 IST"
+    },
+    {
+      "id": "20261201-0910-jobs",
+      "format": "reel",
+      "pillar": "jobs",
+      "slot": "morning",
+      "series": "apply_workflow",
+      "product": "apply_sarthi",
+      "topic": "skill:customer-success@bengaluru",
+      "language": "english",
+      "hook": "106 new customer success jobs in Bengaluru this week",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "17927343771220819",
+          "url": "https://www.instagram.com/reel/DgZCXf5xbOS/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": null,
+      "persona": null,
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": null,
+      "face": null,
+      "visual_theme": null,
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261201-0910-jobs",
+      "quality_passed": null,
+      "substituted_for": "reel",
+      "date": "2026-12-01 09:11 IST"
     }
   ]
 }
