@@ -1,109 +1,74 @@
 # InterviewSarthi: auto brief
-Generated 10 November 2026 from 40 pages of https://interviewsarthi.com.
+Generated 02 December 2026 from 40 pages of interviewsarthi.com.
 
 ## One line
-InterviewSarthi provides three privacy-focused job search tools for Indian job seekers: ApplySarthi for job matching and form filling, Prep Sarthi for AI mock interviews, and Live Sarthi for live CV-grounded call assistance on Windows.
+InterviewSarthi offers four independent Windows and web apps (Apply, Prep, Live, and Meeting) designed to automate job applications, conduct AI mock interviews, suggest live answers during interviews, and assist with client meetings.
 
 ## What it does, in detail
-InterviewSarthi offers three distinct applications addressing different stages of the job search process:
-
-*   **ApplySarthi**: Aggregates job postings from 21 sources (including LinkedIn, Naukri, Indeed, Foundit, Shine, Internshala, and 754 company career boards) into a single search workspace. It ranks postings against the user's CV, generates tailored CVs and cover letters, and autofills application forms in Google Chrome.
-*   **Prep Sarthi**: A browser-based voice application for spoken AI mock interviews. It generates practice questions based on the user's CV and target job description, asks follow-up questions on weak answers, and provides feedback.
-*   **Live Sarthi**: A Windows desktop application that listens to live call audio during an interview and displays resume-grounded answer suggestions on screen in real time (in English, Hindi, or Hinglish) without joining the meeting as a bot.
-
-Note on page discrepancies: The homepage states Live Sarthi answers start appearing in "about 1 second", whereas the About page states replies start in "about 1.5 seconds under suitable conditions". Both pages note that speed varies.
+*   **Apply Sarthi:** A Windows application that automatically finds jobs matching your CV across Naukri, LinkedIn, Indeed, Shine, Foundit, and company career pages, fills out the forms, and submits them.
+*   **Prep Sarthi:** A browser-based AI mock interview tool that conducts real voice interviews based on your CV and target role, asks follow-up questions for weak answers, and scores each response while showing a stronger alternative.
+*   **Live Sarthi:** A Windows application that listens to live interview calls and displays answer suggestions based on your resume in about 1 second.
+*   **Meeting Sarthi:** A Windows application for client meetings that provides live captions (even for hard-to-follow accents) and short project-based reply suggestions.
 
 ## How it works (technology, privacy, requirements)
-*   **AI Engine & Keys**: Powered by Google Gemini. Users supply their own free Google Gemini API key for paid passes, Live Sarthi, and ongoing ApplySarthi document tailoring (the first tailored CV is free on the platform). Google's API limits and charges are separate from Sarthi passes.
-*   **Live Sarthi Requirements & Privacy**: Requires Windows 10 (version 2004+) or Windows 11, a microphone, and a Gemini key. The answer window hides itself from supported Windows screen capture methods. No bot joins the call. Free trial provides 30 total minutes per device.
-*   **Prep Sarthi Requirements**: Requires a web browser and microphone on a phone or desktop. The 7-minute free demo requires no sign-up or API key. The paid 30-day pass uses Google sign-in and the user's Gemini key.
-*   **ApplySarthi Requirements & Privacy**: Runs in Chrome on desktop for form autofill. CV matching requires signing in and uploading a PDF or Word document (up to 5 MB). The free ATS Resume Checker processes files entirely within the local browser tab using PDF.js and Mammoth; CVs are never uploaded, stored, or recorded. Autofill stops for user review before submission by default (optional Autopilot submit mode must be manually enabled).
+*   **Technology:** AI features use your own Google Gemini API key. Google's usage limits and API charges are separate from your Sarthi pass. Public job browsing does not require a Gemini key.
+*   **Privacy & Accounts:** Apply Sarthi logs you into job sites inside its own browser window; passwords stay on your PC and are never stored or seen by the app. Prep Sarthi runs in your browser and uses Google login for paid access. Live Sarthi uses a device trial and license activation. The ATS resume checker runs entirely inside your browser tab (using PDF.js and Mammoth) without uploading your CV.
+*   **Requirements:** Apply Sarthi, Live Sarthi, and Meeting Sarthi are Windows apps. Live Sarthi requires Windows 10 (2004+) or Windows 11 and a Gemini key. Prep Sarthi can run on a phone or computer.
 
 ## Pricing (exact numbers and terms as published)
-All paid options are separate, one-time passes that do not auto-renew.
-
-*   **ApplySarthi**: Always free. No paid subscription plan. First tailored CV is free; subsequent tailoring uses the user's free Gemini key.
-*   **Prep Sarthi**:
-    *   Free 7-minute demo (no sign-up or API key needed).
-    *   30-Day Pass: ₹99 for 30 days of unlimited mock interviews.
-*   **Live Sarthi (India Prices)**:
-    *   Free Trial: 30 minutes free allowance per Windows device.
-    *   2-Day Pass: ₹149 (unlimited interviews, 1 device).
-    *   1-Month Pass: ₹299 (unlimited interviews for 30 days, 2 devices).
-    *   Outside India: $29.99 for a 30-day pass (2 devices).
-*   **Referral Program**: Refer a friend to give both users 1 free interview day.
+*   **Live Sarthi:** 30 minutes free. 
+    *   2-Day Pass (unlimited, 1 device): ₹149
+    *   1-Month Pass (unlimited, 2 devices): ₹299
+*   **Prep Sarthi:** Free 7-minute demo (no sign-up). 
+    *   30-Day Pass (unlimited mock interviews): ₹99
+*   **Apply Sarthi:** Free every week (20 applications in your first week, then 15 a week). 
+    *   30-Day Pass (unlimited applications within safe daily limits): ₹99 (paid once, no auto-debit).
+*   **Meeting Sarthi:** Captions and recaps free. 30 free minutes of live answers on every new computer. 
+    *   30-Day Pass (unlimited live answers, 2 computers): ₹299 (paid once, no auto-debit).
+*   **Terms:** Prep and Live have separate, one-time passes that never renew automatically. Referral program: refer a friend, and you both get a free interview day.
 
 ## Who it is for
-*   Indian job seekers searching across multiple job portals and company career pages.
-*   Freshers needing to rehearse project explanations and technical answers.
-*   Experienced candidates organizing structured examples of decisions and workplace outcomes.
-*   Candidates returning from a career break rehearsing introduction questions.
-*   Job seekers interviewing on Windows laptops in English, Hindi, or Hinglish where AI assistance is permitted.
+*   Job seekers in India looking to automate job searching, practice mock interviews, or get real-time assistance during interviews and client meetings.
+*   Professionals ranging from freshers rehearsing project explanations to experienced candidates organizing decision outcomes.
 
 ## Problems it solves
-*   Wasting time repeatedly checking multiple job sites and filling identical application forms.
-*   CVs failing ATS parser checks due to invalid formatting, complex layouts, or unreadable headers.
-*   Lack of a practice partner for spoken interview rehearsal and constructive feedback.
-*   Answering complex or high-pressure questions during live interview calls.
-*   Avoiding dangerous bulk auto-apply tools that damage applicant reputations or fabricate false numbers on resumes.
+*   Checking multiple job portals and filling out repetitive application forms manually.
+*   Lack of a partner to practice mock interviews with.
+*   Going blank or struggling to answer questions under pressure during live interviews or client meetings.
+*   ATS resume parsing failures caused by poor formatting.
 
 ## Differentiators and proof points (only what the site states)
-*   **Independent Developer Transparency**: Built and supported by one independent developer in India who directly reads and answers support email. Live Sarthi Windows installers are published openly on GitHub with public version histories.
-*   **Native Indian Job Board Reach**: ApplySarthi drives a real Chromium browser window to work on Naukri, Foundit, Shine, and Internshala, which block server-side auto-apply tools.
-*   **Screen Share Hiding**: Live Sarthi answer panels hide from supported Windows screen captures without putting an automated bot on the call.
-*   **CV Fabrication Prevention**: ApplySarthi automatically discards AI-rewritten lines that introduce numbers not present in the original source CV.
-*   **Local ATS Processing**: The free ATS Resume Checker scores files locally in the browser tab without uploading files to a server.
-*   **Verified Lowest Monthly Price**: Advertised as the lowest verified price in India for 30 days of unlimited live call assistance (₹299/month compared to competitors ranging from ₹2,499 to ₹8,999/month).
-*   **No Benchmark Claims**: Explicitly disclaims making unverified benchmark claims, success rates, detection rates, or guaranteed job offers.
+*   Apply Sarthi uses a real browser window on your PC to navigate Indian boards like Naukri and Foundit that normally block plain HTTP requests and headless servers.
+*   Live Sarthi hides its answer panel from supported Windows screen shares on Windows 10 and 11.
+*   Applies a strict code rule where any AI-rewritten CV line introducing a number not present in the source CV is automatically discarded in favor of the original wording.
+*   Publishes transparent first-party datasets based on 60,975 open Indian job postings.
 
 ## Voice, tone and words the site uses
-*   **Tone**: Practical, direct, honest, transparent, and grounded.
-*   **Key Phrases and Taglines**:
-    *   "Sarthi (सारथी) means charioteer or guide."
-    *   "Your career. Your call."
-    *   "A helping hand."
-    *   "Less typing. More progress."
-    *   "No bot joining the call"
-    *   "Start free. Pay only for the time you need."
-    *   "Your experience stays the foundation."
+*   Direct, pragmatic, and candid tone focused on practical utility over hype.
+*   Plain English with short paragraphs and direct bullet points.
+*   Key terms used: "resume grounding," "safe daily limits," "100% automatic," "Hinglish," "ATS parser."
 
 ## Words and claims the site avoids or warns about
-*   **Avoids**: Job placement guarantees, guaranteed interview calls, detection-proof guarantees across all screen capture tools, and fake benchmark accuracy rankings.
-*   **Warns Against**:
-    *   Using live assistance where forbidden by employers, interviewers, or testing providers.
-    *   High-volume bulk auto-apply tools (e.g., claims of 1,500 applications a day), which deduplicate to one screen, trigger platform limits, and damage candidate reputation.
-    *   AI resume tools that invent false metrics, dates, degrees, or titles.
-    *   Sharing job-board passwords with third-party servers.
-    *   ATS myths such as white-text keyword stuffing or two-column layouts.
+*   Explicitly states: "The apps do not guarantee an interview or an offer."
+*   Warns against bulk automation tools that promise 1,500 submissions a day, noting they risk account restrictions and recruiter spam flags.
+*   Avoids claiming success rates, detection rates, or independent accuracy rankings.
 
 ## Links worth pointing to (URL: what it is)
-*   https://interviewsarthi.com : Main homepage and Live Sarthi overview.
-*   https://interviewsarthi.com/about.html : Developer info, business model, privacy terms, and support contact.
-*   https://interviewsarthi.com/apply/ : ApplySarthi multi-portal job search and autofill tool.
-*   https://interviewsarthi.com/apply/ats-resume-checker/ : Free browser-based ATS Resume Checker.
-*   https://interviewsarthi.com/best-ai-interview-assistant-india.html : Comparison guide of AI interview assistants and prices in India.
-*   https://interviewsarthi.com/apply/auto-apply-jobs-india.html : Analysis of auto-apply tools and technical job board restrictions in India.
+*   `https://interviewsarthi.com/apply/`: Apply Sarthi product page for automated job applications.
+*   `https://interviewsarthi.com/apply/ats-resume-checker/`: Free browser-based ATS resume checker.
+*   `https://interviewsarthi.com/apply/job-application-statistics-india.html`: Dataset analysis of 60,975 open Indian job postings.
 
 ## Frequently asked questions (as answered on the site)
-*   **Does Live Sarthi appear in a screen share?**
-    It hides its answer panel from supported Windows screen capture on Windows 10 (2004+) and Windows 11. It does not cover every recording method; users must test their setup and follow interview rules.
-*   **How fast does Live Sarthi show answers?**
-    Answers start appearing in about 1 second (or 1.5 seconds under suitable conditions). Start times vary depending on network, model, and question.
-*   **Is ApplySarthi really free?**
-    Yes. ApplySarthi is always free with no paid plan. Job browsing and the first tailored CV require no API key; ongoing tailoring uses your own free Google Gemini key.
-*   **Does ApplySarthi automatically submit applications?**
-    No. By default, it fills forms in your browser for review before submitting. Optional Autopilot submission exists but is off by default.
-*   **Can I use Live Sarthi on a Mac?**
-    No. Live Sarthi is Windows-only (Windows 10/11).
+*   **Does Live appear in a screen share?** Live hides its answer panel from supported Windows screen capture on Windows 10 (2004+) and Windows 11.
+*   **Is Apply Sarthi really free?** Yes, it is free every week (20 applications in week one, then 15 a week) with no card required.
+*   **Is my resume uploaded anywhere on the ATS checker?** No. The page reads your file inside your browser tab using PDF.js and Mammoth; it is never uploaded, stored, or recorded.
+*   **Do I need a Gemini key for Prep Sarthi?** Prep's free demo needs none, but paid passes use your own Google Gemini key.
 
 ## Content angles suggested by the site's own pages
-*   **Technical Truths of Auto-Apply**: Explain why server-side tools fail on Indian boards like Naukri and Foundit while browser extensions succeed.
-*   **Quality vs. Volume**: Content showing why 20 tailored, aimed applications produce higher interview call rates than 200 generic automated submissions.
-*   **Debunking ATS Myths**: Educational content detailing single-column resume formatting and removing unnecessary personal fields (photo, marital status, declaration lines) from Indian CVs.
-*   **Bilingual Technical Preparation**: Tips for handling Indian technical interviews that shift between English, Hindi, and Hinglish.
-*   **Ethical AI Rehearsal**: Best practices for grounding AI responses in real resume facts and checking interview permission rules.
+*   How to bypass technical blocks on Indian job portals (Naukri/Foundit) using local browser automation.
+*   The hidden dangers of high-volume auto-apply tools (account bans and recruiter deduplication).
+*   Formatting your CV for ATS systems in India (single-column layouts and avoiding common Indian CV conventions like photos or marital status).
 
 ## Open questions the owner should confirm
-*   What are the exact published USD prices for 2-Day and Prep Sarthi passes outside India (only the $29.99 30-day Live Sarthi pass is explicitly stated)?
-*   Are there plans to support macOS for Live Sarthi in future releases?
-*   What specific conditions trigger Autopilot to pause when automated form submission is enabled?
+*   Are the Microsoft Store launch timelines for Apply Sarthi finalized for all users?
+*   Are international pricing tiers (outside India) fully active and structured identically across all four apps?
