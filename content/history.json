@@ -30081,6 +30081,50 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-01 20:40 IST"
+    },
+    {
+      "id": "20261201-2140-reel",
+      "format": "reel",
+      "pillar": "prep_pushback",
+      "slot": "night",
+      "series": null,
+      "product": "prep_sarthi",
+      "topic": "Junior backend engineer orphan file cleanup claim challenged",
+      "language": "english",
+      "hook": "Claimed a daily cron job cleans up cloud files? Interview Sarthi asks what happens when it crashes.",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "17931932592439446",
+          "url": "https://www.instagram.com/reel/DgaYMt-Q_C9/"
+        },
+        "youtube": {
+          "id": "fPV4Zka6r6s",
+          "url": "https://youtube.com/shorts/fPV4Zka6r6s",
+          "privacy": "public"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Claiming you clean up orphan cloud storage files with a daily cron job invites an interviewer to ask what happens when the job crashes mid-deletion.",
+      "persona": "An early-career backend engineer preparing for cloud architecture rounds who needs to defend cron job logic under live interview questioning.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-woman",
+      "face": null,
+      "visual_theme": "blue",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261201-2140-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-01 21:41 IST"
     }
   ]
 }
