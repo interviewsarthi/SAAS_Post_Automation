@@ -30647,6 +30647,50 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-02 18:36 IST"
+    },
+    {
+      "id": "20261202-1923-reel",
+      "format": "reel",
+      "pillar": "prep_pushback",
+      "slot": "night",
+      "series": null,
+      "product": "prep_sarthi",
+      "topic": "Junior backend engineer orphan S3 part cleanup question scored",
+      "language": "english",
+      "hook": "Claimed automated S3 cleanup on your CV? Here is how the interviewer pushes back.",
+      "market": "global",
+      "posted": {
+        "instagram": {
+          "id": "18135177553830789",
+          "url": "https://www.instagram.com/reel/DgctUYttQgR/"
+        },
+        "youtube": {
+          "id": "MAR3WhN44pc",
+          "url": "https://youtube.com/shorts/MAR3WhN44pc",
+          "privacy": "public"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Claiming automated S3 multipart cleanup on your CV gets challenged when the interviewer asks about incomplete upload tracking.",
+      "persona": "Junior backend developers preparing for remote video interviews in international markets",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-man",
+      "face": null,
+      "visual_theme": "jade",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261202-1923-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-02 19:24 IST"
     }
   ]
 }
