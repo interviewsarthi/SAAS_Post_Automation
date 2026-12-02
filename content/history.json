@@ -30208,6 +30208,50 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-02 09:52 IST"
+    },
+    {
+      "id": "20261202-1038-reel",
+      "format": "reel",
+      "pillar": "company_round",
+      "slot": "late-morning",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "Infosys HR asks about handling teamwork conflicts, answered live",
+      "language": "english",
+      "hook": "Infosys HR asks how you resolve a team conflict? Interview Sarthi shows what to say live.",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "18115802201156378",
+          "url": "https://www.instagram.com/reel/DgbxV5kTMc1/"
+        },
+        "youtube": {
+          "id": "DABZ2wIubhM",
+          "url": "https://youtube.com/shorts/DABZ2wIubhM",
+          "privacy": "public"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "When Infosys HR asks how you resolve team conflicts, Interview Sarthi displays a resume-grounded answer immediately on screen.",
+      "persona": "Early-career professional facing an Infosys HR interview round on a Windows laptop",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-woman",
+      "face": null,
+      "visual_theme": "violet",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261202-1038-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-02 10:40 IST"
     }
   ]
 }
