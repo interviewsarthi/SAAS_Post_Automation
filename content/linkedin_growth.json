@@ -5922,6 +5922,21 @@
       "status": "accepted",
       "buffer_id": "6b0fcd1543b88a018ed7c0ae",
       "accepted_at": "2026-12-02T13:17:43.699985+05:30"
+    },
+    {
+      "id": "li-20261202-jobs-skill-accounting-remote-midday",
+      "day": "2026-12-02",
+      "slot": "midday",
+      "scheduled_time_ist": "16:17",
+      "topic": "jobs-skill-accounting-remote",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "371 new remote Accounting jobs this week.",
+      "url": "https://apply.interviewsarthi.com/skills/accounting/remote?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261202-jobs-skill-accounting-remote-midday",
+      "owner_run": "46864645363",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
