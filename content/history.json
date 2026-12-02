@@ -30330,6 +30330,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-02 11:41 IST"
+    },
+    {
+      "id": "20261202-1224-reel",
+      "format": "reel",
+      "pillar": "prep_pushback",
+      "slot": "early-afternoon",
+      "series": null,
+      "product": "prep_sarthi",
+      "topic": "Junior backend engineer orphan process termination question scored",
+      "language": "english",
+      "hook": "Claimed process cleanup on your CV? Interview Sarthi tests your edge cases.",
+      "market": "global",
+      "posted": {
+        "instagram": {
+          "id": "18101944832537402",
+          "url": "https://www.instagram.com/reel/Dgb9cdBpEgS/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "When you claim automatic orphan process cleanup on your resume, Interview Sarthi's mock interview pushes back until your explanation handles edge cases.",
+      "persona": "Entry-level software engineers preparing for backend technical rounds online.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-woman",
+      "face": null,
+      "visual_theme": "jade",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261202-1224-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-02 12:26 IST"
     }
   ]
 }
