@@ -30730,6 +30730,50 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-02 19:43 IST"
+    },
+    {
+      "id": "20261202-2139-reel",
+      "format": "reel",
+      "pillar": "prep_pushback",
+      "slot": "night",
+      "series": null,
+      "product": "prep_sarthi",
+      "topic": "Junior backend engineer database index bloat question scored",
+      "language": "english",
+      "hook": "Claiming you added database indexes without checking table bloat gets your answer challenged.",
+      "market": "global",
+      "posted": {
+        "instagram": {
+          "id": "17919973329556550",
+          "url": "https://www.instagram.com/reel/Dgc81ongjaZ/"
+        },
+        "youtube": {
+          "id": "sUnhwt-GMwU",
+          "url": "https://youtube.com/shorts/sUnhwt-GMwU",
+          "privacy": "public"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Claiming you added database indexes without checking table bloat gets your answer challenged instantly.",
+      "persona": "Entry-level software engineers interviewing for backend roles in North America and Europe.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-man",
+      "face": null,
+      "visual_theme": "jade",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261202-2139-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-02 21:40 IST"
     }
   ]
 }
