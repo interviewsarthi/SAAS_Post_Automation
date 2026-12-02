@@ -30413,6 +30413,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-02 12:41 IST"
+    },
+    {
+      "id": "20261202-1425-reel",
+      "format": "reel",
+      "pillar": "say_this",
+      "slot": "afternoon",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "Answering salary expectation as a fresher live on screen",
+      "language": "english",
+      "hook": "Asked about your salary expectation in an HR round? Here is what to say.",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "18030884372926545",
+          "url": "https://www.instagram.com/reel/DgcLL5ghPtF/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Show how Interview Sarthi drafts a professional salary expectation answer live on screen grounded in industry standards and candidate resume.",
+      "persona": "Freshers and early-career job seekers in HR interview rounds who freeze when asked about salary expectations.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-man",
+      "face": null,
+      "visual_theme": "blue",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261202-1425-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-02 14:26 IST"
     }
   ]
 }
