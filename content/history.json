@@ -30691,6 +30691,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-02 19:24 IST"
+    },
+    {
+      "id": "20261202-1942-reel",
+      "format": "reel",
+      "pillar": "company_round",
+      "slot": "evening",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "Capgemini HR asks about handling teamwork friction, answered live",
+      "language": "english",
+      "hook": "Capgemini HR asks about teamwork friction? Interview Sarthi shows what to say live.",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "18131504165301562",
+          "url": "https://www.instagram.com/reel/Dgcvg7lse-f/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "When Capgemini HR asks about resolving team friction, Interview Sarthi displays a professional conflict resolution answer grounded in your own project experience right on your screen.",
+      "persona": "Freshers and early-career job seekers facing online HR rounds on Windows laptops.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-woman",
+      "face": null,
+      "visual_theme": "blue",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261202-1942-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-02 19:43 IST"
     }
   ]
 }
