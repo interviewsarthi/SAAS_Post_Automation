@@ -6075,6 +6075,21 @@
       },
       "metrics_updated_at": "2026-12-02T13:47:35.271Z",
       "checked_at": "2026-12-02T20:35:45.500653+05:30"
+    },
+    {
+      "id": "li-20261203-jobs-skill-gcp-remote-morning",
+      "day": "2026-12-03",
+      "slot": "morning",
+      "scheduled_time_ist": "09:47",
+      "topic": "jobs-skill-gcp-remote",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "318 new remote GCP jobs this week.",
+      "url": "https://apply.interviewsarthi.com/skills/gcp/remote?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261203-jobs-skill-gcp-remote-morning",
+      "owner_run": "47034072684",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
