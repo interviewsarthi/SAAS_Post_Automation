@@ -31057,6 +31057,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-03 14:57 IST"
+    },
+    {
+      "id": "20261203-1648-reel",
+      "format": "reel",
+      "pillar": "company_round",
+      "slot": "afternoon",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "TCS HR asks about team relocation flexibility, answered live",
+      "language": "hindi",
+      "hook": "TCS HR asks about relocation? Interview Sarthi shows the answer live.",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "18120957730818637",
+          "url": "https://www.instagram.com/reel/DgfAZf7B6ve/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "When TCS HR asks if you are open to shifting locations, Interview Sarthi displays a clear and professional answer drawn straight from your background.",
+      "persona": "Freshers and campus candidates facing TCS HR rounds on video calls",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "gemini",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "project-discussion",
+      "face": null,
+      "visual_theme": "violet",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261203-1648-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-03 16:49 IST"
     }
   ]
 }
