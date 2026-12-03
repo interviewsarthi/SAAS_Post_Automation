@@ -30813,6 +30813,45 @@
       "quality_passed": null,
       "substituted_for": "reel",
       "date": "2026-12-03 08:34 IST"
+    },
+    {
+      "id": "20261203-0909-jobs",
+      "format": "reel",
+      "pillar": "jobs",
+      "slot": "morning",
+      "series": "apply_workflow",
+      "product": "apply_sarthi",
+      "topic": "skill:supply-chain@remote",
+      "language": "english",
+      "hook": "434 new remote supply chain jobs this week",
+      "market": "global",
+      "posted": {
+        "instagram": {
+          "id": "17911632090597659",
+          "url": "https://www.instagram.com/reel/DgeLyEToA8U/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": null,
+      "persona": null,
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": null,
+      "face": null,
+      "visual_theme": null,
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261203-0909-jobs",
+      "quality_passed": null,
+      "substituted_for": "reel",
+      "date": "2026-12-03 09:10 IST"
     }
   ]
 }
