@@ -31262,6 +31262,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-04 10:41 IST"
+    },
+    {
+      "id": "20261204-1139-reel",
+      "format": "reel",
+      "pillar": "prep_pushback",
+      "slot": "prep-morning",
+      "series": "prep_question",
+      "product": "prep_sarthi",
+      "topic": "Junior backend engineer database connection leak question scored",
+      "language": "english",
+      "hook": "Claimed connection pooling on your backend CV? Get ready for the follow-up.",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "18081563999427466",
+          "url": "https://www.instagram.com/reel/DghBxVTyqyF/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Claiming connection pooling on your CV invites deep follow-ups when leaked connections exhaust available resources, scored instantly by Interview Sarthi's free mock interview.",
+      "persona": "Junior backend developer with 0 to 3 years of experience preparing for technical screening rounds",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-man",
+      "face": null,
+      "visual_theme": "jade",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261204-1139-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-04 11:40 IST"
     }
   ]
 }
