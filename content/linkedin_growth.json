@@ -6241,6 +6241,21 @@
       "status": "accepted",
       "buffer_id": "6b123edd2171fcbd6b0c4485",
       "accepted_at": "2026-12-04T09:47:43.613543+05:30"
+    },
+    {
+      "id": "li-20261204-jobs-skill-javascript-remote-lunch",
+      "day": "2026-12-04",
+      "slot": "lunch",
+      "scheduled_time_ist": "13:17",
+      "topic": "jobs-skill-javascript-remote",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "265 new remote JavaScript jobs this week.",
+      "url": "https://apply.interviewsarthi.com/skills/javascript/remote?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261204-jobs-skill-javascript-remote-lunch",
+      "owner_run": "47291996427",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
