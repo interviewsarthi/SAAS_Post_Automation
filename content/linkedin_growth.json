@@ -6224,6 +6224,21 @@
       },
       "metrics_updated_at": "2026-12-03T18:24:49.902Z",
       "checked_at": "2026-12-04T01:00:35.936168+05:30"
+    },
+    {
+      "id": "li-20261204-jobs-skill-talent-acquisition-remote-morning",
+      "day": "2026-12-04",
+      "slot": "morning",
+      "scheduled_time_ist": "09:47",
+      "topic": "jobs-skill-talent-acquisition-remote",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "297 new remote talent acquisition jobs this week.",
+      "url": "https://apply.interviewsarthi.com/skills/talent-acquisition/remote?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261204-jobs-skill-talent-acquisition-remote-morning",
+      "owner_run": "47265418826",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
