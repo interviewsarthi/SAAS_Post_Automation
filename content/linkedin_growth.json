@@ -6275,6 +6275,21 @@
       "status": "accepted",
       "buffer_id": "6b128c385deb8d32c13a468a",
       "accepted_at": "2026-12-04T15:17:46.573377+05:30"
+    },
+    {
+      "id": "li-20261204-prep-project-evening",
+      "day": "2026-12-04",
+      "slot": "evening",
+      "scheduled_time_ist": "17:17",
+      "topic": "prep-project",
+      "series": "prep",
+      "product": "prep_sarthi",
+      "format": "document",
+      "creative_version": "examples-v2",
+      "hook": "'I worked on the backend' leaves your interviewer guessing.",
+      "url": "https://interviewsarthi.com/prep/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261204-prep-project-evening",
+      "owner_run": "47328285710",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
