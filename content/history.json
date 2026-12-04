@@ -31301,6 +31301,50 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-04 11:40 IST"
+    },
+    {
+      "id": "20261204-1238-reel",
+      "format": "reel",
+      "pillar": "say_this",
+      "slot": "midday",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "Answering why you chose your degree live on screen",
+      "language": "english",
+      "hook": "Asked why you chose your degree? Interview Sarthi shows what to say, live from your resume.",
+      "market": "global",
+      "posted": {
+        "instagram": {
+          "id": "17969728593249821",
+          "url": "https://www.instagram.com/reel/DghIkVRCkji/"
+        },
+        "youtube": {
+          "id": "XHGJEEk91JQ",
+          "url": "https://youtube.com/shorts/XHGJEEk91JQ",
+          "privacy": "public"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Show entry-level candidates how to connect their academic background to the role live during an interview.",
+      "persona": "New graduate interviewing online for an entry-level professional role",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-woman",
+      "face": null,
+      "visual_theme": "violet",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261204-1238-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-04 12:39 IST"
     }
   ]
 }
