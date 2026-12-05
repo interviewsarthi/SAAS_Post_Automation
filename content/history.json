@@ -32023,6 +32023,50 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-05 20:39 IST"
+    },
+    {
+      "id": "20261205-2145-reel",
+      "format": "reel",
+      "pillar": "prep_pushback",
+      "slot": "night",
+      "series": null,
+      "product": "prep_sarthi",
+      "topic": "Interviewer pushes back on message queue order processing claim",
+      "language": "english",
+      "hook": "Claimed strict queue ordering on your backend resume?",
+      "market": "global",
+      "posted": {
+        "instagram": {
+          "id": "18068484536799124",
+          "url": "https://www.instagram.com/reel/Dgkr830S8PA/"
+        },
+        "youtube": {
+          "id": "qWgtQ7cPrTc",
+          "url": "https://youtube.com/shorts/qWgtQ7cPrTc",
+          "privacy": "public"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Shows how Interview Sarthi's mock interview catches vague concurrency answers and pushes for exact partition failure handling before real tech screens.",
+      "persona": "Junior and entry-level backend engineers interviewing for remote tech roles in the US, UK, Canada, and Europe.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "project-discussion",
+      "face": null,
+      "visual_theme": "jade",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261205-2145-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-05 21:46 IST"
     }
   ]
 }
