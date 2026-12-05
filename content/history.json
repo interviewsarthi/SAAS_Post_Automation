@@ -31906,6 +31906,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-05 16:44 IST"
+    },
+    {
+      "id": "20261205-1809-reel",
+      "format": "reel",
+      "pillar": "apply_match",
+      "slot": "early-evening",
+      "series": "apply_workflow",
+      "product": "apply_sarthi",
+      "topic": "Tailoring CV bullet points for job descriptions with Interview Sarthi",
+      "language": "english",
+      "hook": "Tired of rewriting your CV for every single job posting?",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "18144926947622546",
+          "url": "https://www.instagram.com/reel/DgkTMQtBBD7/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Show how Interview Sarthi rewrites your CV bullet points to match each open role using only your real experience, before filling the Chrome form for you to review.",
+      "persona": "Indian tech and corporate job seekers tired of manually customizing their CV for dozens of job applications.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "project-discussion",
+      "face": null,
+      "visual_theme": "violet",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261205-1809-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-05 18:10 IST"
     }
   ]
 }
