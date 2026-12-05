@@ -31623,6 +31623,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-04 21:42 IST"
+    },
+    {
+      "id": "20261205-0909-reel",
+      "format": "reel",
+      "pillar": "apply_match",
+      "slot": "morning",
+      "series": "apply_workflow",
+      "product": "apply_sarthi",
+      "topic": "Autofilling GitHub and portfolio links in Chrome job forms",
+      "language": "english",
+      "hook": "Tired of pasting your GitHub and portfolio links into every single job application form?",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "18056026841602910",
+          "url": "https://www.instagram.com/reel/DgjVZoPAH6A/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Interview Sarthi maps your project links and portfolio directly into Chrome application forms so you simply review and submit.",
+      "persona": "Early-career tech candidates and freshers tired of pasting project and portfolio links into dozens of job application portals.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-woman",
+      "face": null,
+      "visual_theme": "violet",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261205-0909-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-05 09:10 IST"
     }
   ]
 }
