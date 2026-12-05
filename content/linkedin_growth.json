@@ -6424,6 +6424,21 @@
       "status": "accepted",
       "buffer_id": "6b13ac85791eaf0af2597c03",
       "accepted_at": "2026-12-05T11:47:52.286326+05:30"
+    },
+    {
+      "id": "li-20261205-jobs-skill-erp-remote-lunch",
+      "day": "2026-12-05",
+      "slot": "lunch",
+      "scheduled_time_ist": "13:17",
+      "topic": "jobs-skill-erp-remote",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "265 new remote ERP jobs this week.",
+      "url": "https://apply.interviewsarthi.com/skills/erp/remote?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261205-jobs-skill-erp-remote-lunch",
+      "owner_run": "47495771722",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
