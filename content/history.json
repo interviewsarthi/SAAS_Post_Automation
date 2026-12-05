@@ -31867,6 +31867,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-05 14:42 IST"
+    },
+    {
+      "id": "20261205-1643-reel",
+      "format": "reel",
+      "pillar": "product",
+      "slot": "afternoon",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "How Interview Sarthi answers from your resume during live calls",
+      "language": "english",
+      "hook": "Asked to walk through your previous project live? Interview Sarthi drafts from your resume.",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "18112159417968246",
+          "url": "https://www.instagram.com/reel/DgkJZCgMWKH/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "When asked to walk through your previous project, Interview Sarthi drafts from your uploaded resume rather than generating generic AI templates.",
+      "persona": "Engineering freshers and job switchers worried about blanking or receiving generic AI answers during online rounds.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-woman",
+      "face": null,
+      "visual_theme": "jade",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261205-1643-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-05 16:44 IST"
     }
   ]
 }
