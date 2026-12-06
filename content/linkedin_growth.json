@@ -6604,7 +6604,9 @@
       "hook": "240 new remote PostgreSQL jobs this week.",
       "url": "https://apply.interviewsarthi.com/skills/postgresql/remote?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261206-jobs-skill-postgresql-remote-evening",
       "owner_run": "47675125360",
-      "status": "reserved"
+      "status": "accepted",
+      "buffer_id": "6b1591a71c3199c0f2b0a5cc",
+      "accepted_at": "2026-12-06T22:17:45.783670+05:30"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
