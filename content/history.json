@@ -32389,6 +32389,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-06 18:19 IST"
+    },
+    {
+      "id": "20261206-1947-reel",
+      "format": "reel",
+      "pillar": "say_this",
+      "slot": "evening",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "Answering 'Tell me about a mistake at work' live",
+      "language": "english",
+      "hook": "Asked about a mistake at work? Interview Sarthi shows what to say live.",
+      "market": "global",
+      "posted": {
+        "instagram": {
+          "id": "18035021024862296",
+          "url": "https://www.instagram.com/reel/DgnDNwshAUB/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Demonstrate how Interview Sarthi drafts a structured, accountability-focused answer grounded in your own resume while the interviewer asks.",
+      "persona": "Entry-level job candidates and early-career professionals in the US, UK, Canada, and Europe interviewing online via Zoom or Teams.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "project-discussion",
+      "face": null,
+      "visual_theme": "blue",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261206-1947-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-06 19:48 IST"
     }
   ]
 }
