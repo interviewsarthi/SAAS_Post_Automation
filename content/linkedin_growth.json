@@ -3700,7 +3700,7 @@
       "status": "sent",
       "buffer_id": "6aeda23af3498efda783fb83",
       "accepted_at": "2026-11-06T15:17:49.053608+05:30",
-      "last_check_attempt_at": "2026-12-04T01:00:35.383727+05:30",
+      "last_check_attempt_at": "2026-12-06T05:30:02.686678+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7524407229597442048",
       "metrics": {
         "reactions": 0,
@@ -3711,7 +3711,7 @@
         "shares": 0
       },
       "metrics_updated_at": "2026-11-28T18:22:49.581Z",
-      "checked_at": "2026-12-04T01:00:36.333666+05:30",
+      "checked_at": "2026-12-06T05:30:20.721159+05:30",
       "one_day_metrics": {
         "observed_at": "2026-11-08T03:17:36.853719+05:30",
         "source_updated_at": "2026-11-07T18:11:16.151Z",
@@ -3751,7 +3751,7 @@
       "status": "sent",
       "buffer_id": "6aedbe5464d4343f608b6678",
       "accepted_at": "2026-11-06T17:17:42.699522+05:30",
-      "last_check_attempt_at": "2026-12-04T01:00:35.383727+05:30",
+      "last_check_attempt_at": "2026-12-06T05:30:02.686678+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7524437401604210688",
       "metrics": {
         "reactions": 0,
@@ -3762,7 +3762,7 @@
         "shares": 0
       },
       "metrics_updated_at": "2026-11-28T18:22:49.631Z",
-      "checked_at": "2026-12-04T01:00:36.435890+05:30",
+      "checked_at": "2026-12-06T05:30:21.174971+05:30",
       "one_day_metrics": {
         "observed_at": "2026-11-08T03:17:36.985001+05:30",
         "source_updated_at": "2026-11-07T18:11:16.107Z",
@@ -3904,7 +3904,7 @@
       "status": "sent",
       "buffer_id": "6aefc6a051492b796e0c5f4a",
       "accepted_at": "2026-11-08T06:17:39.184419+05:30",
-      "last_check_attempt_at": "2026-11-16T02:47:37.878888+05:30",
+      "last_check_attempt_at": "2026-12-06T05:30:02.686678+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7524996067906478081",
       "metrics": {
         "reactions": 0,
@@ -3914,8 +3914,8 @@
         "reach": 0,
         "shares": 0
       },
-      "metrics_updated_at": "2026-11-15T18:14:36.961Z",
-      "checked_at": "2026-11-16T02:47:39.095494+05:30",
+      "metrics_updated_at": "2026-11-29T18:23:02.172Z",
+      "checked_at": "2026-12-06T05:30:12.107801+05:30",
       "one_day_metrics": {
         "observed_at": "2026-11-10T03:08:17.990120+05:30",
         "source_updated_at": "2026-11-09T18:11:38.562Z",
@@ -3955,7 +3955,7 @@
       "status": "sent",
       "buffer_id": "6af0a7afd6bbae6fa1fd5418",
       "accepted_at": "2026-11-08T22:17:53.512731+05:30",
-      "last_check_attempt_at": "2026-11-16T02:47:37.878888+05:30",
+      "last_check_attempt_at": "2026-12-06T05:30:02.686678+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7525237720256917504",
       "metrics": {
         "reactions": 0,
@@ -3965,8 +3965,8 @@
         "reach": 0,
         "shares": 0
       },
-      "metrics_updated_at": "2026-11-15T18:14:36.965Z",
-      "checked_at": "2026-11-16T02:47:39.241951+05:30",
+      "metrics_updated_at": "2026-11-29T18:23:02.042Z",
+      "checked_at": "2026-12-06T05:30:13.681382+05:30",
       "one_day_metrics": {
         "observed_at": "2026-11-10T03:08:18.085755+05:30",
         "source_updated_at": "2026-11-09T18:11:38.547Z",
@@ -5006,7 +5006,7 @@
       "status": "error",
       "buffer_id": "6b0017373409fcd68aa0432f",
       "accepted_at": "2026-11-20T15:17:36.432212+05:30",
-      "last_check_attempt_at": "2026-12-04T01:00:35.383727+05:30",
+      "last_check_attempt_at": "2026-12-06T05:30:02.686678+05:30",
       "post_url": null,
       "metrics": {
         "reactions": 0,
@@ -5017,7 +5017,7 @@
         "shares": 0
       },
       "metrics_updated_at": "2026-11-20T09:47:35.275Z",
-      "checked_at": "2026-12-04T01:00:37.152934+05:30"
+      "checked_at": "2026-12-06T05:30:23.274220+05:30"
     },
     {
       "id": "li-20261120-prep-api-evening",
@@ -5268,7 +5268,7 @@
       "status": "sent",
       "buffer_id": "6b0966b6049983dcfbb2d499",
       "accepted_at": "2026-11-27T16:47:20.875750+05:30",
-      "last_check_attempt_at": "2026-12-04T01:00:35.383727+05:30",
+      "last_check_attempt_at": "2026-12-06T05:30:02.686678+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7532039905665925120",
       "metrics": {
         "reactions": 2,
@@ -5278,12 +5278,23 @@
         "reach": 3,
         "shares": 0
       },
-      "metrics_updated_at": "2026-12-03T18:24:49.863Z",
-      "checked_at": "2026-12-04T01:00:36.552430+05:30",
+      "metrics_updated_at": "2026-12-05T18:27:25.907Z",
+      "checked_at": "2026-12-06T05:30:23.762287+05:30",
       "one_day_metrics": {
         "observed_at": "2026-11-28T06:56:14.277697+05:30",
         "source_updated_at": "2026-11-27T20:29:37.756Z",
         "age_days": 1,
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 40,
+        "impressions": 5,
+        "reach": 3,
+        "shares": 0
+      },
+      "seven_day_metrics": {
+        "observed_at": "2026-12-06T05:30:23.762287+05:30",
+        "source_updated_at": "2026-12-05T18:27:25.907Z",
+        "age_days": 8,
         "reactions": 2,
         "comments": 0,
         "engagementRate": 40,
@@ -5308,7 +5319,7 @@
       "status": "sent",
       "buffer_id": "6b096dde1fd46e62e73d9163",
       "accepted_at": "2026-11-27T17:17:52.472416+05:30",
-      "last_check_attempt_at": "2026-12-04T01:00:35.383727+05:30",
+      "last_check_attempt_at": "2026-12-06T05:30:02.686678+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532047586606727168",
       "metrics": {
         "reactions": 0,
@@ -5318,12 +5329,23 @@
         "reach": 1,
         "shares": 0
       },
-      "metrics_updated_at": "2026-12-03T18:24:49.857Z",
-      "checked_at": "2026-12-04T01:00:36.644997+05:30",
+      "metrics_updated_at": "2026-12-05T18:27:25.913Z",
+      "checked_at": "2026-12-06T05:30:24.566916+05:30",
       "one_day_metrics": {
         "observed_at": "2026-11-28T06:56:14.360389+05:30",
         "source_updated_at": "2026-11-27T20:29:37.756Z",
         "age_days": 1,
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 2,
+        "reach": 1,
+        "shares": 0
+      },
+      "seven_day_metrics": {
+        "observed_at": "2026-12-06T05:30:24.566916+05:30",
+        "source_updated_at": "2026-12-05T18:27:25.913Z",
+        "age_days": 8,
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
@@ -5348,7 +5370,7 @@
       "status": "sent",
       "buffer_id": "6b09b4ffbb117e5ba7631169",
       "accepted_at": "2026-11-27T22:21:21.531417+05:30",
-      "last_check_attempt_at": "2026-12-04T01:00:35.383727+05:30",
+      "last_check_attempt_at": "2026-12-06T05:30:02.686678+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7532123962219356161",
       "metrics": {
         "reactions": 0,
@@ -5358,12 +5380,23 @@
         "reach": 10,
         "shares": 0
       },
-      "metrics_updated_at": "2026-12-03T18:24:49.911Z",
-      "checked_at": "2026-12-04T01:00:36.752791+05:30",
+      "metrics_updated_at": "2026-12-05T18:27:25.885Z",
+      "checked_at": "2026-12-06T05:30:24.715594+05:30",
       "one_day_metrics": {
         "observed_at": "2026-11-28T06:56:14.455758+05:30",
         "source_updated_at": "2026-11-27T20:29:37.756Z",
         "age_days": 1,
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 11,
+        "reach": 10,
+        "shares": 0
+      },
+      "seven_day_metrics": {
+        "observed_at": "2026-12-06T05:30:24.715594+05:30",
+        "source_updated_at": "2026-12-05T18:27:25.885Z",
+        "age_days": 8,
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
@@ -5548,7 +5581,7 @@
       "status": "sent",
       "buffer_id": "6b0b7624c2c05b6cf4b5bedb",
       "accepted_at": "2026-11-29T06:17:42.747880+05:30",
-      "last_check_attempt_at": "2026-12-01T14:02:00.536911+05:30",
+      "last_check_attempt_at": "2026-12-06T05:30:02.686678+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532606228875857921",
       "metrics": {
         "reactions": 0,
@@ -5558,8 +5591,8 @@
         "reach": 1,
         "shares": 0
       },
-      "metrics_updated_at": "2026-11-30T18:23:16.343Z",
-      "checked_at": "2026-12-01T14:02:03.665803+05:30",
+      "metrics_updated_at": "2026-12-05T18:27:25.917Z",
+      "checked_at": "2026-12-06T05:30:15.521276+05:30",
       "one_day_metrics": {
         "observed_at": "2026-12-01T14:02:03.665803+05:30",
         "source_updated_at": "2026-11-30T18:23:16.343Z",
@@ -5588,7 +5621,7 @@
       "status": "sent",
       "buffer_id": "6b0bb56c64285fb337655005",
       "accepted_at": "2026-11-29T10:47:42.730962+05:30",
-      "last_check_attempt_at": "2026-12-01T14:02:00.536911+05:30",
+      "last_check_attempt_at": "2026-12-06T05:30:02.686678+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7532674175816347648",
       "metrics": {
         "reactions": 0,
@@ -5598,8 +5631,8 @@
         "reach": 1,
         "shares": 0
       },
-      "metrics_updated_at": "2026-11-30T18:23:16.271Z",
-      "checked_at": "2026-12-01T14:02:03.883378+05:30",
+      "metrics_updated_at": "2026-12-05T18:27:25.901Z",
+      "checked_at": "2026-12-06T05:30:16.349338+05:30",
       "one_day_metrics": {
         "observed_at": "2026-12-01T14:02:03.883378+05:30",
         "source_updated_at": "2026-11-30T18:23:16.271Z",
@@ -5628,7 +5661,7 @@
       "status": "sent",
       "buffer_id": "6b0bd89726fc92a50f099cab",
       "accepted_at": "2026-11-29T13:17:45.945438+05:30",
-      "last_check_attempt_at": "2026-12-01T14:02:00.536911+05:30",
+      "last_check_attempt_at": "2026-12-06T05:30:02.686678+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7532711937718243330",
       "metrics": {
         "reactions": 0,
@@ -5638,8 +5671,8 @@
         "reach": 0,
         "shares": 0
       },
-      "metrics_updated_at": "2026-11-30T18:23:16.296Z",
-      "checked_at": "2026-12-01T14:02:04.150416+05:30",
+      "metrics_updated_at": "2026-12-05T18:27:25.938Z",
+      "checked_at": "2026-12-06T05:30:17.205854+05:30",
       "one_day_metrics": {
         "observed_at": "2026-12-01T14:02:04.150416+05:30",
         "source_updated_at": "2026-11-30T18:23:16.296Z",
@@ -5668,7 +5701,7 @@
       "status": "sent",
       "buffer_id": "6b0c5725fdca5b4894e60539",
       "accepted_at": "2026-11-29T22:17:43.873536+05:30",
-      "last_check_attempt_at": "2026-12-02T20:35:44.470921+05:30",
+      "last_check_attempt_at": "2026-12-06T05:30:02.686678+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7532847824984604672",
       "metrics": {
         "reactions": 0,
@@ -5678,8 +5711,8 @@
         "reach": 1,
         "shares": 0
       },
-      "metrics_updated_at": "2026-12-01T18:24:27.212Z",
-      "checked_at": "2026-12-02T20:35:45.795058+05:30",
+      "metrics_updated_at": "2026-12-05T18:27:25.928Z",
+      "checked_at": "2026-12-06T05:30:19.768899+05:30",
       "one_day_metrics": {
         "observed_at": "2026-12-02T20:35:45.795058+05:30",
         "source_updated_at": "2026-12-01T18:24:27.212Z",
@@ -6404,9 +6437,21 @@
       "hook": "What does ApplySarthi do when it fills an application?",
       "url": "https://interviewsarthi.com/apply/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261205-apply-form-boundary-midday",
       "owner_run": "47475133231",
-      "status": "accepted",
+      "status": "sent",
       "buffer_id": "6b13894fa9e9f3efc0fb0dec",
-      "accepted_at": "2026-12-05T09:17:37.484442+05:30"
+      "accepted_at": "2026-12-05T09:17:37.484442+05:30",
+      "last_check_attempt_at": "2026-12-06T05:30:02.686678+05:30",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7534825831228092416",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 2,
+        "reach": 2,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-05T18:27:25.897Z",
+      "checked_at": "2026-12-06T05:30:05.191277+05:30"
     },
     {
       "id": "li-20261205-jobs-skill-generative-ai-remote-morning",
@@ -6421,9 +6466,21 @@
       "hook": "279 new remote Generative AI jobs this week.",
       "url": "https://apply.interviewsarthi.com/skills/generative-ai/remote?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261205-jobs-skill-generative-ai-remote-morning",
       "owner_run": "47488110823",
-      "status": "accepted",
+      "status": "sent",
       "buffer_id": "6b13ac85791eaf0af2597c03",
-      "accepted_at": "2026-12-05T11:47:52.286326+05:30"
+      "accepted_at": "2026-12-05T11:47:52.286326+05:30",
+      "last_check_attempt_at": "2026-12-06T05:30:02.686678+05:30",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7534863641460887554",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 4,
+        "reach": 2,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-05T18:27:25.871Z",
+      "checked_at": "2026-12-06T05:30:05.900441+05:30"
     },
     {
       "id": "li-20261205-jobs-skill-erp-remote-lunch",
@@ -6438,9 +6495,21 @@
       "hook": "265 new remote ERP jobs this week.",
       "url": "https://apply.interviewsarthi.com/skills/erp/remote?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261205-jobs-skill-erp-remote-lunch",
       "owner_run": "47495771722",
-      "status": "accepted",
+      "status": "sent",
       "buffer_id": "6b13c195791eaf0af2626a0d",
-      "accepted_at": "2026-12-05T13:17:43.744532+05:30"
+      "accepted_at": "2026-12-05T13:17:43.744532+05:30",
+      "last_check_attempt_at": "2026-12-06T05:30:02.686678+05:30",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7534886255449509888",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 9,
+        "reach": 7,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-05T18:27:25.922Z",
+      "checked_at": "2026-12-06T05:30:09.762101+05:30"
     },
     {
       "id": "li-20261205-live-resume-evening",
@@ -6455,9 +6524,21 @@
       "hook": "A suggested interview answer should start with your experience.",
       "url": "https://interviewsarthi.com/live/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261205-live-resume-evening",
       "owner_run": "47521483158",
-      "status": "accepted",
+      "status": "sent",
       "buffer_id": "6b1407e44720f928013db971",
-      "accepted_at": "2026-12-05T18:17:42.870858+05:30"
+      "accepted_at": "2026-12-05T18:17:42.870858+05:30",
+      "last_check_attempt_at": "2026-12-06T05:30:02.686678+05:30",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7534961749331017728",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 5,
+        "reach": 4,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-05T18:27:25.904Z",
+      "checked_at": "2026-12-06T05:30:10.363199+05:30"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
