@@ -32272,6 +32272,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-06 13:39 IST"
+    },
+    {
+      "id": "20261206-1443-reel",
+      "format": "reel",
+      "pillar": "prep_free",
+      "slot": "early-afternoon",
+      "series": null,
+      "product": "prep_sarthi",
+      "topic": "Free voice mock interview on phone with zero installation",
+      "language": "english",
+      "hook": "Need a voice mock interview on your phone before tomorrow?",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "17998290057051106",
+          "url": "https://www.instagram.com/reel/DgmgdjntkQ_/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Show candidates how to practice answering out loud from their CV on their mobile browser in seven minutes.",
+      "persona": "Freshers and early-career job seekers preparing for online screening calls who want to test their spoken answers on a phone.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "project-discussion",
+      "face": null,
+      "visual_theme": "blue",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261206-1443-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-06 14:44 IST"
     }
   ]
 }
