@@ -6556,6 +6556,21 @@
       "status": "accepted",
       "buffer_id": "6b14b0ab1835e1e9e90048f2",
       "accepted_at": "2026-12-06T06:17:49.415181+05:30"
+    },
+    {
+      "id": "li-20261206-jobs-skill-python-remote-morning",
+      "day": "2026-12-06",
+      "slot": "morning",
+      "scheduled_time_ist": "10:47",
+      "topic": "jobs-skill-python-remote",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "753 new remote Python jobs this week.",
+      "url": "https://apply.interviewsarthi.com/skills/python/remote?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261206-jobs-skill-python-remote-morning",
+      "owner_run": "47612309987",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
