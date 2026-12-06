@@ -6539,6 +6539,21 @@
       },
       "metrics_updated_at": "2026-12-05T18:27:25.904Z",
       "checked_at": "2026-12-06T05:30:10.363199+05:30"
+    },
+    {
+      "id": "li-20261206-prep-tradeoff-midday",
+      "day": "2026-12-06",
+      "slot": "midday",
+      "scheduled_time_ist": "06:17",
+      "topic": "prep-tradeoff",
+      "series": "prep",
+      "product": "prep_sarthi",
+      "format": "document",
+      "creative_version": "examples-v2",
+      "hook": "Your project answer needs a reason for the decision.",
+      "url": "https://interviewsarthi.com/prep/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261206-prep-tradeoff-midday",
+      "owner_run": "47589599206",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
