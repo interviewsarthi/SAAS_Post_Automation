@@ -32911,6 +32911,50 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-07 20:39 IST"
+    },
+    {
+      "id": "20261207-2141-reel",
+      "format": "reel",
+      "pillar": "prep_pushback",
+      "slot": "night",
+      "series": null,
+      "product": "prep_sarthi",
+      "topic": "Feature flag rollback claim challenged in mock interview",
+      "language": "english",
+      "hook": "Claimed feature flag rollbacks on your CV? Interview Sarthi tests your technical answers.",
+      "market": "global",
+      "posted": {
+        "instagram": {
+          "id": "18111607025203676",
+          "url": "https://www.instagram.com/reel/Dgp1E4Wxby_/"
+        },
+        "youtube": {
+          "id": "N41uaNGCh1w",
+          "url": "https://youtube.com/shorts/N41uaNGCh1w",
+          "privacy": "public"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Interview Sarthi's free mock interview pushes back when candidates claim feature flags ensure instant rollbacks without handling database schema changes.",
+      "persona": "Entry-level software engineers in the US, UK, and Canada preparing for technical screening calls.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "project-discussion",
+      "face": null,
+      "visual_theme": "jade",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261207-2141-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-07 21:42 IST"
     }
   ]
 }
