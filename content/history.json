@@ -32833,6 +32833,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-07 18:13 IST"
+    },
+    {
+      "id": "20261207-1946-reel",
+      "format": "reel",
+      "pillar": "company_round",
+      "slot": "evening",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "TCS HR asks about readiness for client side service roles",
+      "language": "english",
+      "hook": "TCS HR asking about client locations? Interview Sarthi shows you what to say, live on screen.",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "18156718309528960",
+          "url": "https://www.instagram.com/reel/Dgpn6apBp-0/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "TCS HR asking about client-side deployment readiness gets answered live from your real project history on screen.",
+      "persona": "Freshers and early career engineers facing TCS online HR rounds",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-man",
+      "face": null,
+      "visual_theme": "blue",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261207-1946-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-07 19:47 IST"
     }
   ]
 }
