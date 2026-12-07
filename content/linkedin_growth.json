@@ -6747,7 +6747,9 @@
       "hook": "Your CV says Python. The job asks what you built with it.",
       "url": "https://interviewsarthi.com/apply/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261207-apply-evidence-midday",
       "owner_run": "47813496723",
-      "status": "reserved"
+      "status": "accepted",
+      "buffer_id": "6b169cd388378321a59f63db",
+      "accepted_at": "2026-12-07T17:17:42.179118+05:30"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
