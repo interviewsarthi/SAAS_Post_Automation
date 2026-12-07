@@ -32594,6 +32594,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-07 10:45 IST"
+    },
+    {
+      "id": "20261207-1139-reel",
+      "format": "reel",
+      "pillar": "prep_pushback",
+      "slot": "prep-morning",
+      "series": "prep_question",
+      "product": "prep_sarthi",
+      "topic": "Junior backend engineer soft delete index uniqueness question scored",
+      "language": "english",
+      "hook": "Claimed soft deletes on your resume? Interview Sarthi tests your unique constraint handling.",
+      "market": "global",
+      "posted": {
+        "instagram": {
+          "id": "18112754711357775",
+          "url": "https://www.instagram.com/reel/DgowJqxvUBA/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "When you claim soft deletes with unique fields on your resume, Interview Sarthi's free mock interview tests your unique constraint handling before real technical rounds.",
+      "persona": "Entry-level backend developers preparing for remote software engineering screening calls in Western tech markets.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-woman",
+      "face": null,
+      "visual_theme": "jade",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261207-1139-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-07 11:40 IST"
     }
   ]
 }
