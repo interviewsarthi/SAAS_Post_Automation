@@ -32716,6 +32716,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-07 13:39 IST"
+    },
+    {
+      "id": "20261207-1450-reel",
+      "format": "reel",
+      "pillar": "prep_report",
+      "slot": "early-afternoon",
+      "series": null,
+      "product": "prep_sarthi",
+      "topic": "Weak career gap explanation scored in Interview Sarthi's mock report",
+      "language": "english",
+      "hook": "Struggling to explain a career gap in your next interview?",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "18124496411002684",
+          "url": "https://www.instagram.com/reel/DgpGCQGhdiA/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Show how Interview Sarthi's free mock report flags a vague career gap answer and rewrites it using your actual CV experience.",
+      "persona": "Job seekers with a career gap who want to test and refine their spoken explanation before real interviews.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-man",
+      "face": null,
+      "visual_theme": "blue",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261207-1450-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-07 14:51 IST"
     }
   ]
 }
