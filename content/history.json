@@ -32794,6 +32794,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-07 16:53 IST"
+    },
+    {
+      "id": "20261207-1812-reel",
+      "format": "reel",
+      "pillar": "apply_match",
+      "slot": "early-evening",
+      "series": "apply_workflow",
+      "product": "apply_sarthi",
+      "topic": "Autofilling university graduation year fields in Chrome job forms",
+      "language": "english",
+      "hook": "Tired of typing your graduation year on every single job application form?",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "18049624136829972",
+          "url": "https://www.instagram.com/reel/DgpdL8_oVWW/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Eliminate repetitive typing by letting Interview Sarthi autofill your graduation year on job forms in Chrome, leaving you to review and submit.",
+      "persona": "Freshers and recent graduates applying to multiple corporate jobs online via Chrome",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-woman",
+      "face": null,
+      "visual_theme": "violet",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261207-1812-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-07 18:13 IST"
     }
   ]
 }
