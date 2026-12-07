@@ -6750,6 +6750,21 @@
       "status": "accepted",
       "buffer_id": "6b169cd388378321a59f63db",
       "accepted_at": "2026-12-07T17:17:42.179118+05:30"
+    },
+    {
+      "id": "li-20261207-prep-intro-evening",
+      "day": "2026-12-07",
+      "slot": "evening",
+      "scheduled_time_ist": "22:17",
+      "topic": "prep-intro",
+      "series": "prep",
+      "product": "prep_sarthi",
+      "format": "document",
+      "creative_version": "examples-v2",
+      "hook": "'Tell me about yourself' needs a route to this role.",
+      "url": "https://interviewsarthi.com/prep/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261207-prep-intro-evening",
+      "owner_run": "47870692249",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
