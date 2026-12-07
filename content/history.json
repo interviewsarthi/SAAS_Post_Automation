@@ -32755,6 +32755,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-07 14:51 IST"
+    },
+    {
+      "id": "20261207-1652-reel",
+      "format": "reel",
+      "pillar": "say_this",
+      "slot": "afternoon",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "Answering 'Tell me about a time you took initiative' live",
+      "language": "english",
+      "hook": "Asked when you took initiative in an online interview? Here is how to answer live.",
+      "market": "global",
+      "posted": {
+        "instagram": {
+          "id": "18656103001015573",
+          "url": "https://www.instagram.com/reel/DgpT8z_hgLO/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Show how Interview Sarthi drafts a clear STAR-style response from your own resume while the interviewer is asking.",
+      "persona": "New graduates and early-career job seekers in international markets interviewing online.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "project-discussion",
+      "face": null,
+      "visual_theme": "jade",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261207-1652-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-07 16:53 IST"
     }
   ]
 }
