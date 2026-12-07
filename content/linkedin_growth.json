@@ -6699,6 +6699,21 @@
       },
       "metrics_updated_at": "2026-12-06T18:27:51.552Z",
       "checked_at": "2026-12-07T05:40:43.572175+05:30"
+    },
+    {
+      "id": "li-20261207-jobs-skill-terraform-remote-morning",
+      "day": "2026-12-07",
+      "slot": "morning",
+      "scheduled_time_ist": "09:47",
+      "topic": "jobs-skill-terraform-remote",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "236 new remote Terraform jobs this week.",
+      "url": "https://apply.interviewsarthi.com/skills/terraform/remote?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261207-jobs-skill-terraform-remote-morning",
+      "owner_run": "47748163121",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
