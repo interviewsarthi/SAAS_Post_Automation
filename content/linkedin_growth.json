@@ -6716,6 +6716,21 @@
       "status": "accepted",
       "buffer_id": "6b16335dc54b0ff2c9835fb1",
       "accepted_at": "2026-12-07T09:47:43.818906+05:30"
+    },
+    {
+      "id": "li-20261207-jobs-skill-java-remote-lunch",
+      "day": "2026-12-07",
+      "slot": "lunch",
+      "scheduled_time_ist": "13:17",
+      "topic": "jobs-skill-java-remote",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "228 new remote Java jobs this week.",
+      "url": "https://apply.interviewsarthi.com/skills/java/remote?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261207-jobs-skill-java-remote-lunch",
+      "owner_run": "47774642286",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
