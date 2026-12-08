@@ -6767,6 +6767,21 @@
       "status": "accepted",
       "buffer_id": "6b16e31eab7aa782acb02b5b",
       "accepted_at": "2026-12-07T22:17:37.161862+05:30"
+    },
+    {
+      "id": "li-20261208-jobs-skill-sap-remote-morning",
+      "day": "2026-12-08",
+      "slot": "morning",
+      "scheduled_time_ist": "09:47",
+      "topic": "jobs-skill-sap-remote",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "208 new remote SAP jobs this week.",
+      "url": "https://apply.interviewsarthi.com/skills/sap/remote?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261208-jobs-skill-sap-remote-morning",
+      "owner_run": "47985352513",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
