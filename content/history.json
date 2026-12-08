@@ -33194,6 +33194,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-08 16:49 IST"
+    },
+    {
+      "id": "20261208-1822-reel",
+      "format": "reel",
+      "pillar": "apply_match",
+      "slot": "early-evening",
+      "series": "apply_workflow",
+      "product": "apply_sarthi",
+      "topic": "Autofilling current address and city fields in Chrome job forms",
+      "language": "hindi",
+      "hook": "Tired of retyping your home address in job forms? Interview Sarthi fills them in Chrome.",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "18649683643034967",
+          "url": "https://www.instagram.com/reel/DgsDNswzgEV/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Stop retyping your home address and pincode into repetitive corporate job portals; Interview Sarthi fills the form inside Chrome so you can review and click submit.",
+      "persona": "Job seekers filling out tedious candidate details across multiple job portals and company career pages.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "gemini",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-man",
+      "face": null,
+      "visual_theme": "blue",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261208-1822-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-08 18:24 IST"
     }
   ]
 }
