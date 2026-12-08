@@ -32994,6 +32994,50 @@
       "quality_passed": null,
       "substituted_for": "reel",
       "date": "2026-12-08 09:14 IST"
+    },
+    {
+      "id": "20261208-1039-reel",
+      "format": "reel",
+      "pillar": "say_this",
+      "slot": "late-morning",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "Answering 'Do you have any questions for us?' live",
+      "language": "english",
+      "hook": "Asked do you have any questions for us? Here is what appeared live.",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "18114525409929349",
+          "url": "https://www.instagram.com/reel/DgrOHREvskR/"
+        },
+        "youtube": {
+          "id": "FptxtuCudLY",
+          "url": "https://youtube.com/shorts/FptxtuCudLY",
+          "privacy": "public"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Asking a relevant question at the end of the call shows high intent, and Interview Sarthi drafts a grounded question directly from the transcript on screen.",
+      "persona": "Indian job seekers and freshers who struggle to come up with thoughtful questions when asked 'Do you have any questions for us?' at the end of an interview.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-woman",
+      "face": null,
+      "visual_theme": "violet",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261208-1039-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-08 10:40 IST"
     }
   ]
 }
