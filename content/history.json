@@ -33755,6 +33755,50 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-09 20:39 IST"
+    },
+    {
+      "id": "20261209-2148-reel",
+      "format": "reel",
+      "pillar": "prep_pushback",
+      "slot": "night",
+      "series": null,
+      "product": "prep_sarthi",
+      "topic": "Idempotency key claim pushed back in mock interview",
+      "language": "english",
+      "hook": "Claimed payment API retry handling on your CV? Here is how to explain it.",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "17960453070297556",
+          "url": "https://www.instagram.com/reel/Dgu_cEYhX20/"
+        },
+        "youtube": {
+          "id": "g3oG1yiJvXM",
+          "url": "https://youtube.com/shorts/g3oG1yiJvXM",
+          "privacy": "public"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "When you claim payment API retry handling on your CV, Interview Sarthi's voice mock interviewer pushes back on how duplicate charges are prevented.",
+      "persona": "Junior backend developers preparing for technical screening and system design interviews.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-woman",
+      "face": null,
+      "visual_theme": "violet",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261209-2148-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-09 21:49 IST"
     }
   ]
 }
