@@ -7064,6 +7064,21 @@
       "status": "accepted",
       "buffer_id": "6b19079b638e076e19acbb49",
       "accepted_at": "2026-12-09T13:17:50.017621+05:30"
+    },
+    {
+      "id": "li-20261209-jobs-skill-docker-remote-midday",
+      "day": "2026-12-09",
+      "slot": "midday",
+      "scheduled_time_ist": "16:17",
+      "topic": "jobs-skill-docker-remote",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "203 new remote Docker jobs this week.",
+      "url": "https://apply.interviewsarthi.com/skills/docker/remote?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261209-jobs-skill-docker-remote-midday",
+      "owner_run": "48284670572",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
