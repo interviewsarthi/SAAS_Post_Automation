@@ -7030,6 +7030,21 @@
       },
       "metrics_updated_at": "2026-12-08T18:28:38.124Z",
       "checked_at": "2026-12-09T09:14:31.883780+05:30"
+    },
+    {
+      "id": "li-20261209-jobs-skill-salesforce-remote-morning",
+      "day": "2026-12-09",
+      "slot": "morning",
+      "scheduled_time_ist": "09:47",
+      "topic": "jobs-skill-salesforce-remote",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "530 new remote Salesforce jobs this week.",
+      "url": "https://apply.interviewsarthi.com/skills/salesforce/remote?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261209-jobs-skill-salesforce-remote-morning",
+      "owner_run": "48227289069",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
