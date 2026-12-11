@@ -34365,6 +34365,50 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-11 11:39 IST"
+    },
+    {
+      "id": "20261211-1242-reel",
+      "format": "reel",
+      "pillar": "say_this",
+      "slot": "midday",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "Answering why you want to switch jobs live on screen",
+      "language": "hindi",
+      "hook": "HR asks why you are leaving? Interview Sarthi drafts the answer from your resume instantly.",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "18125204665947351",
+          "url": "https://www.instagram.com/reel/DgzKhZvK6KA/"
+        },
+        "youtube": {
+          "id": "AdF2t4OsAOU",
+          "url": "https://youtube.com/shorts/AdF2t4OsAOU",
+          "privacy": "public"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "When HR asks why you are leaving your current company, Interview Sarthi drafts a professional career progression answer from your resume instantly.",
+      "persona": "Early-career professionals with zero to five years of experience switching jobs through online interview rounds",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "gemini",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-woman",
+      "face": null,
+      "visual_theme": "violet",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261211-1242-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-11 12:43 IST"
     }
   ]
 }
