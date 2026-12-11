@@ -7464,6 +7464,21 @@
       },
       "metrics_updated_at": "2026-12-11T07:47:27.744Z",
       "checked_at": "2026-12-11T14:43:08.581166+05:30"
+    },
+    {
+      "id": "li-20261211-live-product-fit-midday",
+      "day": "2026-12-11",
+      "slot": "midday",
+      "scheduled_time_ist": "15:17",
+      "topic": "live-product-fit",
+      "series": "live",
+      "product": "interview_sarthi",
+      "format": "image",
+      "creative_version": "examples-v2",
+      "hook": "Practising before an interview and getting live assistance are different tasks.",
+      "url": "https://interviewsarthi.com/live/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261211-live-product-fit-midday",
+      "owner_run": "48757356008",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
