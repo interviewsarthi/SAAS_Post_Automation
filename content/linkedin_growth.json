@@ -7276,6 +7276,21 @@
       "status": "accepted",
       "buffer_id": "6b1ac996f0b514f2d4490242",
       "accepted_at": "2026-12-10T21:17:44.520885+05:30"
+    },
+    {
+      "id": "li-20261211-jobs-skill-go-remote-morning",
+      "day": "2026-12-11",
+      "slot": "morning",
+      "scheduled_time_ist": "09:47",
+      "topic": "jobs-skill-go-remote",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "187 new remote Go jobs this week.",
+      "url": "https://apply.interviewsarthi.com/skills/go/remote?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261211-jobs-skill-go-remote-morning",
+      "owner_run": "48712053082",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
