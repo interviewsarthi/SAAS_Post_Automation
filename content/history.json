@@ -35048,6 +35048,50 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-12 20:39 IST"
+    },
+    {
+      "id": "20261212-2139-reel",
+      "format": "reel",
+      "pillar": "prep_pushback",
+      "slot": "night",
+      "series": null,
+      "product": "prep_sarthi",
+      "topic": "Kafka consumer lag claim pushed back in mock interview",
+      "language": "english",
+      "hook": "Claimed a Kafka consumer lag fix on your CV? Expect follow up questions.",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "18120919124139846",
+          "url": "https://www.instagram.com/reel/Dg2swdXSgY2/"
+        },
+        "youtube": {
+          "id": "RolBj2GWZ1s",
+          "url": "https://youtube.com/shorts/RolBj2GWZ1s",
+          "privacy": "public"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "When candidates vaguely claim they solved Kafka consumer lag by adding consumers, Interview Sarthi's free mock interview challenges them on partition allocation and rebalancing overhead.",
+      "persona": "Junior backend and data engineers claiming event streaming experience on their resumes.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "project-discussion",
+      "face": null,
+      "visual_theme": "blue",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261212-2139-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-12 21:39 IST"
     }
   ]
 }
