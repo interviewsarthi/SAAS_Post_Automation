@@ -7512,7 +7512,9 @@
       "hook": "An autofilled application still needs your judgement.",
       "url": "https://interviewsarthi.com/apply/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261212-apply-human-review-midday",
       "owner_run": "48927046358",
-      "status": "reserved"
+      "status": "accepted",
+      "buffer_id": "6b1cc3cfeb81417f37e9ef2b",
+      "accepted_at": "2026-12-12T09:17:37.971675+05:30"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
