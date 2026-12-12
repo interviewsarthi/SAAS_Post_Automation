@@ -7515,6 +7515,21 @@
       "status": "accepted",
       "buffer_id": "6b1cc3cfeb81417f37e9ef2b",
       "accepted_at": "2026-12-12T09:17:37.971675+05:30"
+    },
+    {
+      "id": "li-20261212-jobs-skill-hubspot-remote-morning",
+      "day": "2026-12-12",
+      "slot": "morning",
+      "scheduled_time_ist": "11:47",
+      "topic": "jobs-skill-hubspot-remote",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "203 new remote HubSpot jobs this week.",
+      "url": "https://apply.interviewsarthi.com/skills/hubspot/remote?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261212-jobs-skill-hubspot-remote-morning",
+      "owner_run": "48940703104",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
