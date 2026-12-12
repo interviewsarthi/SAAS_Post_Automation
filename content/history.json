@@ -34809,6 +34809,50 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-12 11:42 IST"
+    },
+    {
+      "id": "20261212-1238-reel",
+      "format": "reel",
+      "pillar": "company_round",
+      "slot": "midday",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "Accenture HR asks how you handle unexpected project scope changes",
+      "language": "english",
+      "hook": "Accenture HR asks how you handle sudden scope changes? Here is what to say.",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "18129258035291837",
+          "url": "https://www.instagram.com/reel/Dg1u68vxniV/"
+        },
+        "youtube": {
+          "id": "zK8qZzePuEk",
+          "url": "https://youtube.com/shorts/zK8qZzePuEk",
+          "privacy": "public"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Demonstrate how Interview Sarthi drafts a structured, calm response grounded in your resume when Accenture HR tests your adaptability.",
+      "persona": "Freshers and early-career IT professionals appearing for Accenture online HR rounds.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "project-discussion",
+      "face": null,
+      "visual_theme": "violet",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261212-1238-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-12 12:39 IST"
     }
   ]
 }
