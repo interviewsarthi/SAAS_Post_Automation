@@ -7886,6 +7886,21 @@
       "status": "accepted",
       "buffer_id": "6b1e4d8fbee0e9daaec86487",
       "accepted_at": "2026-12-13T13:17:37.898779+05:30"
+    },
+    {
+      "id": "li-20261213-jobs-title-product-manager-remote-evening",
+      "day": "2026-12-13",
+      "slot": "evening",
+      "scheduled_time_ist": "22:17",
+      "topic": "jobs-title-product-manager-remote",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "145 new remote Product Manager jobs this week.",
+      "url": "https://apply.interviewsarthi.com/remote-jobs/product-manager?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261213-jobs-title-product-manager-remote-evening",
+      "owner_run": "49136236260",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
