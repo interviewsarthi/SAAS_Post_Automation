@@ -35214,6 +35214,50 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-13 11:44 IST"
+    },
+    {
+      "id": "20261213-1243-reel",
+      "format": "reel",
+      "pillar": "say_this",
+      "slot": "midday",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "Answering 'Why should we hire you?' live on screen",
+      "language": "hindi",
+      "hook": "Asked why they should hire you? Interview Sarthi drafts the answer live.",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "18080479415470442",
+          "url": "https://www.instagram.com/reel/Dg4UOLbB9nI/"
+        },
+        "youtube": {
+          "id": "d56weOGjiDM",
+          "url": "https://youtube.com/shorts/d56weOGjiDM",
+          "privacy": "public"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Show how Interview Sarthi drafts a confident, resume-grounded value pitch instantly when the classic hiring question drops.",
+      "persona": "Early-career job seekers interviewing online who freeze on open-ended value questions.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "gemini",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-man",
+      "face": null,
+      "visual_theme": "jade",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261213-1243-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-13 12:44 IST"
     }
   ]
 }
