@@ -7869,6 +7869,21 @@
       },
       "metrics_updated_at": "2026-12-13T05:17:34.155Z",
       "checked_at": "2026-12-13T13:02:09.940225+05:30"
+    },
+    {
+      "id": "li-20261213-jobs-skill-paid-media-remote-lunch",
+      "day": "2026-12-13",
+      "slot": "lunch",
+      "scheduled_time_ist": "13:17",
+      "topic": "jobs-skill-paid-media-remote",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "154 new remote paid media jobs this week.",
+      "url": "https://apply.interviewsarthi.com/skills/paid-media/remote?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261213-jobs-skill-paid-media-remote-lunch",
+      "owner_run": "49083587890",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
