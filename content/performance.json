@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T13:38:27.110369+05:30",
+  "checked_at": "2026-12-13T14:38:16.271976+05:30",
   "posts": {
     "youtube:h0EsyOzk-dM": {
       "checked_at": "2026-09-16T12:38:00.013162+05:30",
@@ -35409,7 +35409,7 @@
       }
     },
     "instagram:18380790127212873": {
-      "checked_at": "2026-12-08T14:38:07.284131+05:30",
+      "checked_at": "2026-12-13T14:38:16.271976+05:30",
       "likes": 0,
       "comments": 0,
       "views": 81,
@@ -35421,6 +35421,17 @@
       "snapshots": {
         "48h": {
           "checked_at": "2026-12-08T14:38:07.284131+05:30",
+          "likes": 0,
+          "comments": 0,
+          "views": 81,
+          "reach": 72,
+          "saved": 0,
+          "shares": 0,
+          "avg_watch_seconds": 1.0,
+          "total_watch_seconds": 73.8
+        },
+        "7d": {
+          "checked_at": "2026-12-13T14:38:16.271976+05:30",
           "likes": 0,
           "comments": 0,
           "views": 81,
@@ -36937,7 +36948,7 @@
       }
     },
     "instagram:18131782489667143": {
-      "checked_at": "2026-12-12T13:38:31.268482+05:30",
+      "checked_at": "2026-12-13T14:38:16.271976+05:30",
       "likes": 0,
       "comments": 0,
       "views": 9,
@@ -36946,7 +36957,19 @@
       "shares": 0,
       "avg_watch_seconds": 0.8,
       "total_watch_seconds": 7.2,
-      "snapshots": {}
+      "snapshots": {
+        "48h": {
+          "checked_at": "2026-12-13T14:38:16.271976+05:30",
+          "likes": 0,
+          "comments": 0,
+          "views": 9,
+          "reach": 10,
+          "saved": 0,
+          "shares": 0,
+          "avg_watch_seconds": 0.8,
+          "total_watch_seconds": 7.2
+        }
+      }
     },
     "instagram:17969974524213989": {
       "checked_at": "2026-12-12T14:38:22.037800+05:30",
@@ -37102,31 +37125,31 @@
       "snapshots": {}
     },
     "instagram:18125403598976037": {
-      "checked_at": "2026-12-13T13:38:27.110369+05:30",
+      "checked_at": "2026-12-13T14:38:16.271976+05:30",
       "likes": 0,
       "comments": 0,
       "views": 45,
-      "reach": 37,
+      "reach": 38,
       "saved": 0,
       "shares": 0,
-      "avg_watch_seconds": 2.5,
-      "total_watch_seconds": 96.8,
+      "avg_watch_seconds": 2.4,
+      "total_watch_seconds": 97.7,
       "snapshots": {}
     },
     "instagram:18608569645070243": {
-      "checked_at": "2026-12-13T13:38:27.110369+05:30",
+      "checked_at": "2026-12-13T14:38:16.271976+05:30",
       "likes": 0,
       "comments": 0,
-      "views": 23,
-      "reach": 20,
+      "views": 24,
+      "reach": 21,
       "saved": 0,
       "shares": 0,
       "avg_watch_seconds": 2.0,
-      "total_watch_seconds": 40.6,
+      "total_watch_seconds": 41.5,
       "snapshots": {}
     },
     "instagram:18135789760768614": {
-      "checked_at": "2026-12-13T13:38:27.110369+05:30",
+      "checked_at": "2026-12-13T14:38:16.271976+05:30",
       "likes": 0,
       "comments": 0,
       "views": 37,
@@ -37138,26 +37161,26 @@
       "snapshots": {}
     },
     "instagram:18647239312065351": {
-      "checked_at": "2026-12-13T13:38:27.110369+05:30",
+      "checked_at": "2026-12-13T14:38:16.271976+05:30",
       "likes": 0,
       "comments": 0,
-      "views": 10,
-      "reach": 9,
+      "views": 11,
+      "reach": 10,
       "saved": 0,
       "shares": 0,
       "avg_watch_seconds": 1.2,
-      "total_watch_seconds": 11.1,
+      "total_watch_seconds": 11.9,
       "snapshots": {}
     },
     "youtube:RolBj2GWZ1s": {
-      "checked_at": "2026-12-13T13:38:27.110369+05:30",
+      "checked_at": "2026-12-13T14:38:16.271976+05:30",
       "views": 0,
       "likes": 0,
       "comments": 0,
       "snapshots": {}
     },
     "instagram:18120919124139846": {
-      "checked_at": "2026-12-13T13:38:27.110369+05:30",
+      "checked_at": "2026-12-13T14:38:16.271976+05:30",
       "likes": 0,
       "comments": 0,
       "views": 33,
@@ -37169,57 +37192,57 @@
       "snapshots": {}
     },
     "instagram:18140691601678488": {
-      "checked_at": "2026-12-13T13:38:27.110369+05:30",
+      "checked_at": "2026-12-13T14:38:16.271976+05:30",
       "likes": 0,
       "comments": 0,
-      "views": 7,
-      "reach": 4,
+      "views": 8,
+      "reach": 5,
       "saved": 0,
       "shares": 0,
       "avg_watch_seconds": 0.8,
-      "total_watch_seconds": 4.9,
+      "total_watch_seconds": 5.3,
       "snapshots": {}
     },
     "youtube:tTFoH5qRRlI": {
-      "checked_at": "2026-12-13T13:38:27.110369+05:30",
+      "checked_at": "2026-12-13T14:38:16.271976+05:30",
       "views": 0,
       "likes": 0,
       "comments": 0,
       "snapshots": {}
     },
     "instagram:17985144624131432": {
-      "checked_at": "2026-12-13T13:38:27.110369+05:30",
+      "checked_at": "2026-12-13T14:38:16.271976+05:30",
       "likes": 0,
       "comments": 0,
-      "views": 7,
+      "views": 13,
+      "reach": 9,
+      "saved": 0,
+      "shares": 0,
+      "avg_watch_seconds": 1.0,
+      "total_watch_seconds": 8.2,
+      "snapshots": {}
+    },
+    "instagram:17920815123509636": {
+      "checked_at": "2026-12-13T14:38:16.271976+05:30",
+      "likes": 0,
+      "comments": 0,
+      "views": 9,
       "reach": 5,
       "saved": 0,
       "shares": 0,
       "avg_watch_seconds": 0.9,
-      "total_watch_seconds": 3.8,
-      "snapshots": {}
-    },
-    "instagram:17920815123509636": {
-      "checked_at": "2026-12-13T13:38:27.110369+05:30",
-      "likes": 0,
-      "comments": 0,
-      "views": 7,
-      "reach": 3,
-      "saved": 0,
-      "shares": 0,
-      "avg_watch_seconds": 1.0,
-      "total_watch_seconds": 4.1,
+      "total_watch_seconds": 6.3,
       "snapshots": {}
     },
     "youtube:d56weOGjiDM": {
-      "checked_at": "2026-12-13T13:38:27.110369+05:30",
+      "checked_at": "2026-12-13T14:38:16.271976+05:30",
       "views": 0,
       "likes": 0,
       "comments": 0,
       "snapshots": {}
     },
     "instagram:18080479415470442": {
-      "checked_at": "2026-12-13T13:38:27.110369+05:30",
+      "checked_at": "2026-12-13T14:38:16.271976+05:30",
       "likes": 0,
       "comments": 0,
       "views": 3,
@@ -37228,6 +37251,18 @@
       "shares": 0,
       "avg_watch_seconds": 1.5,
       "total_watch_seconds": 3.0,
+      "snapshots": {}
+    },
+    "instagram:18137920831706605": {
+      "checked_at": "2026-12-13T14:38:16.271976+05:30",
+      "likes": 0,
+      "comments": 0,
+      "views": 4,
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "avg_watch_seconds": 1.9,
+      "total_watch_seconds": 3.7,
       "snapshots": {}
     }
   },
