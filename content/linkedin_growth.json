@@ -7712,6 +7712,22 @@
       "url": "https://interviewsarthi.com/live/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261212-live-screen-evening",
       "owner_run": "48975979245",
       "status": "unknown"
+    },
+    {
+      "id": "li-20261213-prep-question-midday",
+      "day": "2026-12-13",
+      "slot": "midday",
+      "scheduled_time_ist": "06:17",
+      "topic": "prep-question",
+      "series": "prep",
+      "product": "prep_sarthi",
+      "format": "document",
+      "creative_version": "examples-v2",
+      "hook": "The second interview question is where a memorised answer can break.",
+      "url": "https://interviewsarthi.com/prep/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261213-prep-question-midday",
+      "owner_run": "49047516097",
+      "status": "reserved"
     }
-  ]
+  ],
+  "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
 }
