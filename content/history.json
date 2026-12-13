@@ -35175,6 +35175,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-13 10:46 IST"
+    },
+    {
+      "id": "20261213-1144-reel",
+      "format": "reel",
+      "pillar": "prep_report",
+      "slot": "prep-morning",
+      "series": "prep_question",
+      "product": "prep_sarthi",
+      "topic": "Serverless cold start question scored in Interview Sarthi mock report",
+      "language": "english",
+      "hook": "Telling an interviewer you fix cold starts with cron jobs scores low.",
+      "market": "global",
+      "posted": {
+        "instagram": {
+          "id": "17920815123509636",
+          "url": "https://www.instagram.com/reel/Dg4Nd7mPi22/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Saying you fix serverless cold starts by pinging endpoints with cron jobs scores low in technical rounds, and the report rewrites it from your resume.",
+      "persona": "Junior cloud and backend job seekers outside India interviewing for entry-level cloud developer roles.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "project-discussion",
+      "face": null,
+      "visual_theme": "blue",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261213-1144-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-13 11:44 IST"
     }
   ]
 }
