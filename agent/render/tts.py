@@ -90,14 +90,66 @@ def _retry_after(message: str) -> float | None:
     return min(float(m.group(1)) + 1.0, MAX_WAIT) if m else None
 
 
+GA_SPEECH_URL = "https://generativelanguage.googleapis.com/v1beta/interactions"
+
+
+def speech_style(language: str) -> str:
+    """The direction without its "Read the following aloud in ... Text:" frame, for the GA models' style field."""
+    direction = DIRECTIONS.get(language, DIRECTIONS["english"])
+    style = re.sub(r"^Read the following aloud in\s+", "", direction.strip())
+    return re.sub(r"\s*Text:\s*$", "", style)
+
+
+def _gemini_ga(text: str, out: pathlib.Path, language: str, model: str, voice: str, key: str) -> pathlib.Path:
+    """GA speech models (3.8+) read every word of the text aloud, so the direction goes in speech_metadata.style
+    on the Interactions endpoint, never in front of the text. The reply is a complete WAV (24 kHz mono)."""
+    body = {"model": model,
+            "input": [{"type": "user_input", "content": [{"type": "text", "text": text, "annotations": [
+                {"type": "speech_metadata", "style": speech_style(language)}]}]}],
+            "response_format": {"type": "audio"},
+            "generation_config": {"speech_config": [{"voice": voice}]}}
+    resp = requests.post(GA_SPEECH_URL, json=body, timeout=120,
+                         headers={"x-goog-api-key": key, "Content-Type": "application/json"})
+    if resp.status_code != 200:
+        # The body names the reason (429 + retryDelay, bad model); it never carries the key.
+        raise TTSError(f"{model} HTTP {resp.status_code}: {' '.join(resp.text.split())[:300]}")
+    parts = [part for step in resp.json().get("steps") or [] for part in step.get("content") or []]
+    audio = next((part for part in parts if part.get("type") == "audio" and part.get("data")), None)
+    if audio is None:
+        raise TTSError(f"{model} returned no audio")
+    raw = base64.b64decode(audio["data"])
+    wav = out.with_suffix(".gemini.wav")
+    if raw[:4] == b"RIFF":
+        wav.write_bytes(raw)
+    else:  # asked-for or streamed raw 16-bit PCM
+        with wave.open(str(wav), "wb") as handle:
+            handle.setnchannels(1)
+            handle.setsampwidth(2)
+            handle.setframerate(24000)
+            handle.writeframes(raw)
+    proc = subprocess.run([_ffmpeg(), "-y", "-loglevel", "error", "-i", str(wav), "-b:a", "128k", str(out)],
+                          capture_output=True, text=True, encoding="utf-8", errors="replace")
+    wav.unlink(missing_ok=True)
+    if proc.returncode or not out.exists() or out.stat().st_size < 1000:
+        raise TTSError(f"could not encode the Gemini audio: {proc.stderr[-200:]}")
+    return out
+
+
 def _gemini_once(text: str, out: pathlib.Path, language: str) -> pathlib.Path:
     global _last_gemini_call
     key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not key:
         raise TTSError("no GEMINI_API_KEY in the environment")
     cfg = brand()["voices"]
-    model = cfg.get("gemini_model", "gemini-3.1-flash-tts-preview")
+    # gemini-3.1-flash-tts-preview shut down 18 Dec 2026; the GA 3.8 model replaced it.
+    model = cfg.get("gemini_model", "gemini-3.8-flash-tts")
     voice = cfg.get("gemini_voice", "Achird")
+    gap = PACE - (time.time() - _last_gemini_call)
+    if "preview" not in model.lower():
+        if gap > 0:
+            time.sleep(gap)
+        _last_gemini_call = time.time()
+        return _gemini_ga(text, out, language, model, voice, key)
     from google import genai
     from google.genai import types
 

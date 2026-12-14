@@ -103,8 +103,9 @@ class GeminiVoiceApiVersionTest(unittest.TestCase):
             made.update(kw)
             raise StopHere
 
+        preview = {"voices": {"gemini_model": "gemini-3.1-flash-tts-preview", "gemini_voice": "Achird"}}
         with patch.dict(os.environ, {"GEMINI_API_KEY": "test-key"}), patch.object(genai, "Client", fake_client), \
-             patch.object(tts, "PACE", 0):
+             patch.object(tts, "PACE", 0), patch.object(tts, "brand", lambda: preview):
             with self.assertRaises(StopHere):
                 tts._gemini_once("नमस्ते", tts.pathlib.Path("/tmp/never-written.mp3"), "hindi")
         self.assertEqual(made["http_options"].api_version, "v1beta")

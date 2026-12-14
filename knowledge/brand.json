@@ -130,7 +130,7 @@
     "hindi": "hi-IN-SwaraNeural",
     "rate": "+0%",
     "engine": "gemini",
-    "gemini_model": "gemini-3.1-flash-tts-preview",
+    "gemini_model": "gemini-3.8-flash-tts",
     "gemini_voice": "Achird",
     "_comment": "Human voices in order, then Edge as the last resort. Chirp 3 HD first: same Achird voice, about 1s per line, no 10-a-day quota (billed to the Veo project, first 1M chars/month free). Gemini second: takes a style direction but its free tier allows 10 calls a day and a reel needs 4. Set engine to 'edge' to disable both. gemini_voice/chirp_voice: Achird (friendly), Sadaltager, Charon, Sulafat (female).",
     "engine_order": [
