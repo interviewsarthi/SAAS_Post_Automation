@@ -4572,7 +4572,7 @@
       "status": "sent",
       "buffer_id": "6af7d9d481e1228421dfbef8",
       "accepted_at": "2026-11-14T09:17:42.418344+05:30",
-      "last_check_attempt_at": "2026-12-13T13:02:09.471313+05:30",
+      "last_check_attempt_at": "2026-12-14T13:19:55.503131+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7527215707739271168",
       "metrics": {
         "reactions": 0,
@@ -4583,7 +4583,7 @@
         "shares": 0
       },
       "metrics_updated_at": "2026-12-02T18:24:38.964Z",
-      "checked_at": "2026-12-13T13:02:12.215675+05:30",
+      "checked_at": "2026-12-14T13:19:58.357119+05:30",
       "one_day_metrics": {
         "observed_at": "2026-11-16T02:47:39.413204+05:30",
         "source_updated_at": "2026-11-15T18:14:36.969Z",
@@ -4623,7 +4623,7 @@
       "status": "sent",
       "buffer_id": "6af8597676c23bf1c716b7cc",
       "accepted_at": "2026-11-14T18:22:16.950547+05:30",
-      "last_check_attempt_at": "2026-12-13T13:02:09.471313+05:30",
+      "last_check_attempt_at": "2026-12-14T13:19:55.503131+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7527352754198138880",
       "metrics": {
         "reactions": 0,
@@ -4634,7 +4634,7 @@
         "shares": 0
       },
       "metrics_updated_at": "2026-12-02T18:24:38.998Z",
-      "checked_at": "2026-12-13T13:02:12.396225+05:30",
+      "checked_at": "2026-12-14T13:19:58.531300+05:30",
       "one_day_metrics": {
         "observed_at": "2026-11-16T02:47:39.580975+05:30",
         "source_updated_at": "2026-11-15T18:14:36.941Z",
@@ -4725,7 +4725,7 @@
       "status": "sent",
       "buffer_id": "6afaed4f0b49b20d0d0eb3ec",
       "accepted_at": "2026-11-16T17:17:37.884151+05:30",
-      "last_check_attempt_at": "2026-11-25T19:17:37.439897+05:30",
+      "last_check_attempt_at": "2026-12-14T13:19:55.503131+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7528061260731621376",
       "metrics": {
         "reactions": 0,
@@ -4735,8 +4735,8 @@
         "reach": 0,
         "shares": 0
       },
-      "metrics_updated_at": "2026-11-22T18:17:25.652Z",
-      "checked_at": "2026-11-23T03:31:48.040378+05:30",
+      "metrics_updated_at": "2026-12-02T18:24:39.018Z",
+      "checked_at": "2026-12-14T13:19:56.622551+05:30",
       "one_day_metrics": {
         "observed_at": "2026-11-18T00:55:56.604848+05:30",
         "source_updated_at": "2026-11-17T18:15:15.292Z",
@@ -4747,8 +4747,7 @@
         "impressions": 0,
         "reach": 0,
         "shares": 0
-      },
-      "metrics_error": "RuntimeError"
+      }
     },
     {
       "id": "li-20261116-prep-clarify-evening",
@@ -4766,7 +4765,7 @@
       "status": "sent",
       "buffer_id": "6afb33a15491724158314459",
       "accepted_at": "2026-11-16T22:17:39.471945+05:30",
-      "last_check_attempt_at": "2026-11-25T19:17:37.439897+05:30",
+      "last_check_attempt_at": "2026-12-14T13:19:55.503131+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528136766386671616",
       "metrics": {
         "reactions": 0,
@@ -4776,8 +4775,8 @@
         "reach": 0,
         "shares": 0
       },
-      "metrics_updated_at": "2026-11-22T18:17:25.644Z",
-      "checked_at": "2026-11-23T03:31:48.199148+05:30",
+      "metrics_updated_at": "2026-12-03T18:24:49.880Z",
+      "checked_at": "2026-12-14T13:19:56.781217+05:30",
       "one_day_metrics": {
         "observed_at": "2026-11-18T00:55:56.827635+05:30",
         "source_updated_at": "2026-11-17T18:15:15.336Z",
@@ -4788,8 +4787,7 @@
         "impressions": 0,
         "reach": 0,
         "shares": 0
-      },
-      "metrics_error": "RuntimeError"
+      }
     },
     {
       "id": "li-20261117-prep-failure-midday",
@@ -5053,7 +5051,7 @@
       "status": "error",
       "buffer_id": "6b0017373409fcd68aa0432f",
       "accepted_at": "2026-11-20T15:17:36.432212+05:30",
-      "last_check_attempt_at": "2026-12-12T14:59:46.341796+05:30",
+      "last_check_attempt_at": "2026-12-14T13:19:55.503131+05:30",
       "post_url": null,
       "metrics": {
         "reactions": 0,
@@ -5064,7 +5062,7 @@
         "shares": 0
       },
       "metrics_updated_at": "2026-11-20T09:47:35.275Z",
-      "checked_at": "2026-12-12T14:59:47.701314+05:30"
+      "checked_at": "2026-12-14T13:19:57.652691+05:30"
     },
     {
       "id": "li-20261120-prep-api-evening",
@@ -7038,7 +7036,7 @@
       "status": "sent",
       "buffer_id": "6b16335dc54b0ff2c9835fb1",
       "accepted_at": "2026-12-07T09:47:43.818906+05:30",
-      "last_check_attempt_at": "2026-12-08T11:35:43.143442+05:30",
+      "last_check_attempt_at": "2026-12-14T13:19:55.503131+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7535558183155830784",
       "metrics": {
         "reactions": 2,
@@ -7048,8 +7046,19 @@
         "reach": 10,
         "shares": 0
       },
-      "metrics_updated_at": "2026-12-07T18:28:25.967Z",
-      "checked_at": "2026-12-08T11:35:43.464552+05:30"
+      "metrics_updated_at": "2026-12-14T02:57:47.911Z",
+      "checked_at": "2026-12-14T13:19:56.956650+05:30",
+      "seven_day_metrics": {
+        "observed_at": "2026-12-14T13:19:56.956650+05:30",
+        "source_updated_at": "2026-12-14T02:57:47.911Z",
+        "age_days": 7,
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 14.285714285714285,
+        "impressions": 14,
+        "reach": 10,
+        "shares": 0
+      }
     },
     {
       "id": "li-20261207-jobs-skill-java-remote-lunch",
@@ -7067,7 +7076,7 @@
       "status": "sent",
       "buffer_id": "6b166492171fd13e2f797bae",
       "accepted_at": "2026-12-07T13:17:40.890910+05:30",
-      "last_check_attempt_at": "2026-12-08T11:35:43.143442+05:30",
+      "last_check_attempt_at": "2026-12-14T13:19:55.503131+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7535611019033853952",
       "metrics": {
         "reactions": 0,
@@ -7077,8 +7086,19 @@
         "reach": 4,
         "shares": 0
       },
-      "metrics_updated_at": "2026-12-07T18:28:25.976Z",
-      "checked_at": "2026-12-08T11:35:43.688454+05:30"
+      "metrics_updated_at": "2026-12-14T02:57:47.911Z",
+      "checked_at": "2026-12-14T13:19:57.152995+05:30",
+      "seven_day_metrics": {
+        "observed_at": "2026-12-14T13:19:57.152995+05:30",
+        "source_updated_at": "2026-12-14T02:57:47.911Z",
+        "age_days": 7,
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 6,
+        "reach": 4,
+        "shares": 0
+      }
     },
     {
       "id": "li-20261207-apply-evidence-midday",
@@ -7096,7 +7116,7 @@
       "status": "sent",
       "buffer_id": "6b169cd388378321a59f63db",
       "accepted_at": "2026-12-07T17:17:42.179118+05:30",
-      "last_check_attempt_at": "2026-12-08T11:35:43.143442+05:30",
+      "last_check_attempt_at": "2026-12-14T13:19:55.503131+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7535671422472470528",
       "metrics": {
         "reactions": 0,
@@ -7106,8 +7126,19 @@
         "reach": 2,
         "shares": 0
       },
-      "metrics_updated_at": "2026-12-07T18:28:25.923Z",
-      "checked_at": "2026-12-08T11:35:43.856930+05:30"
+      "metrics_updated_at": "2026-12-14T02:57:47.910Z",
+      "checked_at": "2026-12-14T13:19:57.322306+05:30",
+      "seven_day_metrics": {
+        "observed_at": "2026-12-14T13:19:57.322306+05:30",
+        "source_updated_at": "2026-12-14T02:57:47.910Z",
+        "age_days": 7,
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 3,
+        "reach": 2,
+        "shares": 0
+      }
     },
     {
       "id": "li-20261207-prep-intro-evening",
@@ -7125,18 +7156,29 @@
       "status": "sent",
       "buffer_id": "6b16e31eab7aa782acb02b5b",
       "accepted_at": "2026-12-07T22:17:37.161862+05:30",
-      "last_check_attempt_at": "2026-12-08T11:35:43.143442+05:30",
+      "last_check_attempt_at": "2026-12-14T13:19:55.503131+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535746898402459648",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "impressions": 0,
-        "reach": 0,
+        "impressions": 27,
+        "reach": 2,
         "shares": 0
       },
-      "metrics_updated_at": "2026-12-07T18:28:25.925Z",
-      "checked_at": "2026-12-08T11:35:44.023481+05:30"
+      "metrics_updated_at": "2026-12-14T02:57:47.911Z",
+      "checked_at": "2026-12-14T13:19:57.498122+05:30",
+      "seven_day_metrics": {
+        "observed_at": "2026-12-14T13:19:57.498122+05:30",
+        "source_updated_at": "2026-12-14T02:57:47.911Z",
+        "age_days": 7,
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 27,
+        "reach": 2,
+        "shares": 0
+      }
     },
     {
       "id": "li-20261208-jobs-skill-sap-remote-morning",
@@ -7726,18 +7768,29 @@
       "status": "sent",
       "buffer_id": "6b1cc3cfeb81417f37e9ef2b",
       "accepted_at": "2026-12-12T09:17:37.971675+05:30",
-      "last_check_attempt_at": "2026-12-12T14:59:46.341796+05:30",
+      "last_check_attempt_at": "2026-12-14T13:19:55.503131+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7537362547705012224",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "impressions": 3,
-        "reach": 3,
+        "impressions": 28,
+        "reach": 24,
         "shares": 0
       },
-      "metrics_updated_at": "2026-12-12T05:57:41.900Z",
-      "checked_at": "2026-12-12T14:59:46.692698+05:30"
+      "metrics_updated_at": "2026-12-14T02:57:47.912Z",
+      "checked_at": "2026-12-14T13:19:57.826938+05:30",
+      "one_day_metrics": {
+        "observed_at": "2026-12-14T13:19:57.826938+05:30",
+        "source_updated_at": "2026-12-14T02:57:47.912Z",
+        "age_days": 2,
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 28,
+        "reach": 24,
+        "shares": 0
+      }
     },
     {
       "id": "li-20261212-jobs-skill-hubspot-remote-morning",
@@ -7755,7 +7808,7 @@
       "status": "sent",
       "buffer_id": "6b1ce6fe6424bceeb2fec20a",
       "accepted_at": "2026-12-12T11:47:44.709113+05:30",
-      "last_check_attempt_at": "2026-12-12T14:59:46.341796+05:30",
+      "last_check_attempt_at": "2026-12-14T13:19:55.503131+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7537400324077166592",
       "metrics": {
         "reactions": 0,
@@ -7765,8 +7818,19 @@
         "reach": 0,
         "shares": 0
       },
-      "metrics_updated_at": "2026-12-12T06:17:34.283Z",
-      "checked_at": "2026-12-12T14:59:46.765681+05:30"
+      "metrics_updated_at": "2026-12-13T18:32:14.732Z",
+      "checked_at": "2026-12-14T13:19:57.995258+05:30",
+      "one_day_metrics": {
+        "observed_at": "2026-12-14T13:19:57.995258+05:30",
+        "source_updated_at": "2026-12-13T18:32:14.732Z",
+        "age_days": 2,
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0
+      }
     },
     {
       "id": "li-20261212-jobs-skill-lead-generation-remote-lunch",
@@ -7784,18 +7848,29 @@
       "status": "sent",
       "buffer_id": "6b1cfc1eeb81417f37f77a2c",
       "accepted_at": "2026-12-12T13:17:52.674742+05:30",
-      "last_check_attempt_at": "2026-12-12T14:59:46.341796+05:30",
+      "last_check_attempt_at": "2026-12-14T13:19:55.503131+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7537423008643129344",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "impressions": 0,
-        "reach": 0,
+        "impressions": 10,
+        "reach": 7,
         "shares": 0
       },
-      "metrics_updated_at": "2026-12-12T07:47:42.508Z",
-      "checked_at": "2026-12-12T14:59:46.837710+05:30"
+      "metrics_updated_at": "2026-12-14T02:57:47.911Z",
+      "checked_at": "2026-12-14T13:19:58.191371+05:30",
+      "one_day_metrics": {
+        "observed_at": "2026-12-14T13:19:58.191371+05:30",
+        "source_updated_at": "2026-12-14T02:57:47.911Z",
+        "age_days": 2,
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 10,
+        "reach": 7,
+        "shares": 0
+      }
     },
     {
       "id": "li-20261212-live-screen-evening",
@@ -7883,9 +7958,32 @@
       "hook": "154 new remote paid media jobs this week.",
       "url": "https://apply.interviewsarthi.com/skills/paid-media/remote?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261213-jobs-skill-paid-media-remote-lunch",
       "owner_run": "49083587890",
-      "status": "accepted",
+      "status": "sent",
       "buffer_id": "6b1e4d8fbee0e9daaec86487",
-      "accepted_at": "2026-12-13T13:17:37.898779+05:30"
+      "accepted_at": "2026-12-13T13:17:37.898779+05:30",
+      "last_check_attempt_at": "2026-12-14T13:19:55.503131+05:30",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7537785333610897408",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-13T18:32:14.654Z",
+      "checked_at": "2026-12-14T13:19:55.773865+05:30",
+      "one_day_metrics": {
+        "observed_at": "2026-12-14T13:19:55.773865+05:30",
+        "source_updated_at": "2026-12-13T18:32:14.654Z",
+        "age_days": 1,
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0
+      }
     },
     {
       "id": "li-20261213-jobs-title-product-manager-remote-evening",
@@ -7900,9 +7998,32 @@
       "hook": "145 new remote Product Manager jobs this week.",
       "url": "https://apply.interviewsarthi.com/remote-jobs/product-manager?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261213-jobs-title-product-manager-remote-evening",
       "owner_run": "49136236260",
-      "status": "accepted",
+      "status": "sent",
       "buffer_id": "6b1ecc23bee0e9daaef0eb6f",
-      "accepted_at": "2026-12-13T22:17:41.801758+05:30"
+      "accepted_at": "2026-12-13T22:17:41.801758+05:30",
+      "last_check_attempt_at": "2026-12-14T13:19:55.503131+05:30",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7537921245841891328",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-13T18:32:14.682Z",
+      "checked_at": "2026-12-14T13:19:55.944212+05:30",
+      "one_day_metrics": {
+        "observed_at": "2026-12-14T13:19:55.944212+05:30",
+        "source_updated_at": "2026-12-13T18:32:14.682Z",
+        "age_days": 1,
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0
+      }
     },
     {
       "id": "li-20261214-jobs-skill-aws-bengaluru-morning",
@@ -7917,9 +8038,21 @@
       "hook": "89 new AWS jobs in Bengaluru this week.",
       "url": "https://apply.interviewsarthi.com/skills/aws/bengaluru?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261214-jobs-skill-aws-bengaluru-morning",
       "owner_run": "49211178329",
-      "status": "accepted",
+      "status": "sent",
       "buffer_id": "6b1f6ddb409ff95798ae5d70",
-      "accepted_at": "2026-12-14T09:47:41.447388+05:30"
+      "accepted_at": "2026-12-14T09:47:41.447388+05:30",
+      "last_check_attempt_at": "2026-12-14T13:19:55.503131+05:30",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7538094889885122560",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-14T04:17:31.210Z",
+      "checked_at": "2026-12-14T13:19:56.113226+05:30"
     },
     {
       "id": "li-20261214-jobs-skill-sql-bengaluru-lunch",
@@ -7934,9 +8067,21 @@
       "hook": "91 new SQL jobs in Bengaluru this week.",
       "url": "https://apply.interviewsarthi.com/skills/sql/bengaluru?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261214-jobs-skill-sql-bengaluru-lunch",
       "owner_run": "49238166548",
-      "status": "accepted",
+      "status": "sent",
       "buffer_id": "6b1f9f13cc218f1d97f5463b",
-      "accepted_at": "2026-12-14T13:17:42.054784+05:30"
+      "accepted_at": "2026-12-14T13:17:42.054784+05:30",
+      "last_check_attempt_at": "2026-12-14T13:19:55.503131+05:30",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7538147738799206400",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-14T07:47:31.781Z",
+      "checked_at": "2026-12-14T13:19:56.282226+05:30"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
