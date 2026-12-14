@@ -35575,6 +35575,48 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-14 09:12 IST"
+    },
+    {
+      "id": "20261214-1042-reel",
+      "format": "reel",
+      "pillar": "company_round",
+      "slot": "late-morning",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "TCS HR asks why TCS over other IT companies, answered live",
+      "language": "english",
+      "hook": "TCS HR asks why TCS instead of Infosys or Wipro? Say this.",
+      "market": "india",
+      "posted": {
+        "youtube": {
+          "id": "HnaXSx_ZyI0",
+          "url": "https://youtube.com/shorts/HnaXSx_ZyI0",
+          "privacy": "public"
+        }
+      },
+      "errors": {
+        "instagram": "MetaError: OAuthException 1/None: An unknown error has occurred."
+      },
+      "warnings": null,
+      "story": null,
+      "angle": "Show how Interview Sarthi drafts a structured live answer highlighting TCS scale and training programs instead of generic praise.",
+      "persona": "Engineering freshers and final-year students facing TCS NQT or campus HR rounds on their Windows laptop.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-woman",
+      "face": null,
+      "visual_theme": "violet",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261214-1042-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-14 10:44 IST"
     }
   ]
 }
