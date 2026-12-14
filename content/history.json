@@ -35856,6 +35856,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-14 19:52 IST"
+    },
+    {
+      "id": "20261214-2038-jobs",
+      "format": "reel",
+      "pillar": "jobs",
+      "slot": "apply-night",
+      "series": "job_list",
+      "product": "apply_sarthi",
+      "topic": "skill:sap@delhi-ncr",
+      "language": "english",
+      "hook": "39 new SAP jobs in Delhi NCR this week",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "18127888217316647",
+          "url": "https://www.instagram.com/reel/Dg7vbY-MiZ7/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": null,
+      "persona": null,
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": null,
+      "face": null,
+      "visual_theme": null,
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261214-2038-jobs",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-14 20:39 IST"
     }
   ]
 }
