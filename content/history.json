@@ -36295,6 +36295,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-15 16:42 IST"
+    },
+    {
+      "id": "20261215-1659-reel",
+      "format": "reel",
+      "pillar": "say_this",
+      "slot": "evening",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "Answering 'Tell me about a time you adapted to a sudden change' live",
+      "language": "hindi",
+      "hook": "Sudden change question in your interview? Interview Sarthi shows what to say from your resume.",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "18025332311728917",
+          "url": "https://www.instagram.com/reel/Dg97I2WvAyD/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Demonstrates how Interview Sarthi instantly drafts a structured answer using your real project experience when asked an unexpected adaptability question during an online call.",
+      "persona": "Early career job seekers facing behavioral questions in online HR and technical interviews.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "gemini",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "project-discussion",
+      "face": null,
+      "visual_theme": "jade",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261215-1659-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-15 17:00 IST"
     }
   ]
 }
