@@ -8313,6 +8313,21 @@
       },
       "metrics_updated_at": "2026-12-15T10:48:02.001Z",
       "checked_at": "2026-12-15T19:22:57.892789+05:30"
+    },
+    {
+      "id": "li-20261215-live-what-you-see-evening",
+      "day": "2026-12-15",
+      "slot": "evening",
+      "scheduled_time_ist": "22:17",
+      "topic": "live-what-you-see",
+      "series": "live",
+      "product": "interview_sarthi",
+      "format": "video",
+      "creative_version": "examples-v2",
+      "hook": "What does Interview Sarthi show during a call?",
+      "url": "https://interviewsarthi.com/live/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261215-live-what-you-see-evening",
+      "owner_run": "49593735809",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
