@@ -8133,6 +8133,21 @@
       "status": "accepted",
       "buffer_id": "6b20bf5b68aa17b8659a037b",
       "accepted_at": "2026-12-15T09:47:42.102811+05:30"
+    },
+    {
+      "id": "li-20261215-jobs-skill-python-bengaluru-lunch",
+      "day": "2026-12-15",
+      "slot": "lunch",
+      "scheduled_time_ist": "13:17",
+      "topic": "jobs-skill-python-bengaluru",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "91 new Python jobs in Bengaluru this week.",
+      "url": "https://apply.interviewsarthi.com/skills/python/bengaluru?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261215-jobs-skill-python-bengaluru-lunch",
+      "owner_run": "49491098058",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
