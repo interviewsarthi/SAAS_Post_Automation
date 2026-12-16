@@ -36495,6 +36495,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-16 10:40 IST"
+    },
+    {
+      "id": "20261216-1139-reel",
+      "format": "reel",
+      "pillar": "prep_pushback",
+      "slot": "prep-morning",
+      "series": "prep_question",
+      "product": "prep_sarthi",
+      "topic": "Junior backend engineer SQL injection prevention claim challenged",
+      "language": "english",
+      "hook": "Claimed SQL injection prevention on your CV? Interview Sarthi tests your actual code.",
+      "market": "global",
+      "posted": {
+        "instagram": {
+          "id": "17920043250556987",
+          "url": "https://www.instagram.com/reel/Dg_7XtDhQnI/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "When you claim parameterized queries on your CV, Interview Sarthi's voice mock interview pushes past buzzwords to test your actual implementation details.",
+      "persona": "Entry-level software engineers preparing for online technical screening calls.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-woman",
+      "face": null,
+      "visual_theme": "violet",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261216-1139-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-16 11:40 IST"
     }
   ]
 }
