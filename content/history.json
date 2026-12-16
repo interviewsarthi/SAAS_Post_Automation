@@ -36734,6 +36734,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-16 18:17 IST"
+    },
+    {
+      "id": "20261216-1942-reel",
+      "format": "reel",
+      "pillar": "product",
+      "slot": "evening",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "Line-by-line answer formatting with highlighted key phrases",
+      "language": "english",
+      "hook": "Worried about sounding like you are reading a script during your interview?",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "18419750164088247",
+          "url": "https://www.instagram.com/reel/DhAyib6MumO/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Explain how Interview Sarthi streams line-by-line spoken answers with highlighted key phrases so candidates can pause naturally during live calls.",
+      "persona": "Indian freshers and job seekers interviewing online on Windows laptops who worry about sounding like they are reading a script",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "project-discussion",
+      "face": null,
+      "visual_theme": "jade",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261216-1942-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-16 19:42 IST"
     }
   ]
 }
