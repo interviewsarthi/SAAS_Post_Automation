@@ -8489,6 +8489,21 @@
       },
       "metrics_updated_at": "2026-12-16T07:47:38.889Z",
       "checked_at": "2026-12-16T14:00:20.117959+05:30"
+    },
+    {
+      "id": "li-20261216-jobs-skill-ci-cd-bengaluru-midday",
+      "day": "2026-12-16",
+      "slot": "midday",
+      "scheduled_time_ist": "16:17",
+      "topic": "jobs-skill-ci-cd-bengaluru",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "77 new CI/CD jobs in Bengaluru this week.",
+      "url": "https://apply.interviewsarthi.com/skills/ci-cd/bengaluru?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261216-jobs-skill-ci-cd-bengaluru-midday",
+      "owner_run": "49778587810",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
