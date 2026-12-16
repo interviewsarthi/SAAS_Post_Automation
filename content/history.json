@@ -36656,6 +36656,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-16 14:45 IST"
+    },
+    {
+      "id": "20261216-1652-reel",
+      "format": "reel",
+      "pillar": "say_this",
+      "slot": "afternoon",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "Answering 'Walk me through a bottleneck you solved' live",
+      "language": "english",
+      "hook": "Asked to walk through a project bottleneck? Here is what Interview Sarthi showed.",
+      "market": "global",
+      "posted": {
+        "instagram": {
+          "id": "18132968461873233",
+          "url": "https://www.instagram.com/reel/DhAfFPngId8/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Demonstrates how Interview Sarthi drafts a natural, resume-grounded response live on screen when asked about resolving a project bottleneck.",
+      "persona": "Entry-level professionals and recent graduates outside India interviewing for remote tech roles.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-man",
+      "face": null,
+      "visual_theme": "violet",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261216-1652-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-16 16:52 IST"
     }
   ]
 }
