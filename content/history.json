@@ -37061,6 +37061,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-17 13:39 IST"
+    },
+    {
+      "id": "20261217-1442-reel",
+      "format": "reel",
+      "pillar": "prep_free",
+      "slot": "early-afternoon",
+      "series": null,
+      "product": "prep_sarthi",
+      "topic": "Free browser voice mock interview testing your spoken CV answers",
+      "language": "english",
+      "hook": "Sound confident reading your CV until you have to explain it out loud?",
+      "market": "global",
+      "posted": {
+        "instagram": {
+          "id": "17904285162680908",
+          "url": "https://www.instagram.com/reel/DhC1C8Qu4My/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Silent reading gives false confidence until you have to explain your resume out loud to an interviewer who interrupts you.",
+      "persona": "New graduate or entry-level professional in the US or UK preparing for an upcoming remote screening call.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "project-discussion",
+      "face": null,
+      "visual_theme": "jade",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261217-1442-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-17 14:43 IST"
     }
   ]
 }
