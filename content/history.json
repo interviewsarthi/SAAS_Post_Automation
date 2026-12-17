@@ -37178,6 +37178,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-17 18:17 IST"
+    },
+    {
+      "id": "20261217-1951-reel",
+      "format": "reel",
+      "pillar": "say_this",
+      "slot": "evening",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "Answering 'Tell me about a tight deadline you met' live",
+      "language": "english",
+      "hook": "HR asked about a tight deadline you met? Here is how to answer live.",
+      "market": "india",
+      "posted": {
+        "instagram": {
+          "id": "18124997522052212",
+          "url": "https://www.instagram.com/reel/DhDYcH6sutM/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Shows how Interview Sarthi drafts a specific project delivery example from your resume when HR asks about tight deadlines.",
+      "persona": "Early-career professional interviewing online who struggles with recall under pressure.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "project-discussion",
+      "face": null,
+      "visual_theme": "jade",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261217-1951-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-17 19:52 IST"
     }
   ]
 }
