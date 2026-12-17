@@ -36939,6 +36939,45 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-17 10:47 IST"
+    },
+    {
+      "id": "20261217-1140-reel",
+      "format": "reel",
+      "pillar": "prep_free",
+      "slot": "prep-morning",
+      "series": "prep_question",
+      "product": "prep_sarthi",
+      "topic": "Junior full stack developer handling third party API downtime question scored",
+      "language": "english",
+      "hook": "Struggling with technical questions about API downtime? Try Interview Sarthi's free mock interview.",
+      "market": "global",
+      "posted": {
+        "instagram": {
+          "id": "18005689716020089",
+          "url": "https://www.instagram.com/reel/DhCgO9sBB4v/"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Demonstrate how a vague answer about handling third-party API outages scores poorly, and how Interview Sarthi's free phone-accessible browser mock interview rewrites it from your CV.",
+      "persona": "Entry-level developers and computer science graduates in the US, UK, Canada, and Europe preparing for online technical screening calls.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-man",
+      "face": null,
+      "visual_theme": "violet",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261217-1140-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-17 11:41 IST"
     }
   ]
 }
