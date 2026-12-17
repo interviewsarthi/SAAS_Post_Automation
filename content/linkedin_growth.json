@@ -8656,6 +8656,21 @@
         "totalTimeWatched": 0.25,
         "viewers": 2
       }
+    },
+    {
+      "id": "li-20261217-jobs-skill-figma-remote-morning",
+      "day": "2026-12-17",
+      "slot": "morning",
+      "scheduled_time_ist": "09:47",
+      "topic": "jobs-skill-figma-remote",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "136 new remote Figma jobs this week.",
+      "url": "https://apply.interviewsarthi.com/skills/figma/remote?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261217-jobs-skill-figma-remote-morning",
+      "owner_run": "49974432349",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
