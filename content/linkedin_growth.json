@@ -8690,6 +8690,21 @@
       "status": "accepted",
       "buffer_id": "6b23939e9e2b71323a23b982",
       "accepted_at": "2026-12-17T13:17:52.316278+05:30"
+    },
+    {
+      "id": "li-20261217-prep-listen-midday",
+      "day": "2026-12-17",
+      "slot": "midday",
+      "scheduled_time_ist": "17:17",
+      "topic": "prep-listen",
+      "series": "prep",
+      "product": "prep_sarthi",
+      "format": "video",
+      "creative_version": "examples-v2",
+      "hook": "Before improving an interview answer, check which question you answered.",
+      "url": "https://interviewsarthi.com/prep/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261217-prep-listen-midday",
+      "owner_run": "50045517211",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
