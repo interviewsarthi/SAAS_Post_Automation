@@ -8964,6 +8964,21 @@
       "status": "accepted",
       "buffer_id": "6b25014cd38ef6b5392f14f7",
       "accepted_at": "2026-12-18T15:18:06.438054+05:30"
+    },
+    {
+      "id": "li-20261218-prep-clarify-evening",
+      "day": "2026-12-18",
+      "slot": "evening",
+      "scheduled_time_ist": "17:17",
+      "topic": "prep-clarify",
+      "series": "prep",
+      "product": "prep_sarthi",
+      "format": "document",
+      "creative_version": "examples-v2",
+      "hook": "An unclear interview question is a good moment to clarify.",
+      "url": "https://interviewsarthi.com/prep/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261218-prep-clarify-evening",
+      "owner_run": "50288777830",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
