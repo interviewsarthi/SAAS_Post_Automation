@@ -1,7 +1,9 @@
 name: Dispatch extra reels on time
 
 # The account's cron-job.org jobs already dispatch the 10:37, 12:37 and 19:37 slots on time.
-# Use their completed workflow runs to dispatch the 11:37 and 20:37 reels and the 13:37 jobs post.
+# Use their completed workflow runs to dispatch the 13:37 and 20:37 job lists. The 11:37 prep-morning
+# reel is retired since 18 Dec 2026 (Instagram only). The 19:37 evening slot is retired too, but its
+# outside dispatch stays: its skipped run still starts the 20:37 job list here.
 # GitHub's own crons in post.yml remain the backup when an outside run never arrives.
 on:
   workflow_run:
@@ -15,8 +17,7 @@ jobs:
   dispatch:
     if: >-
       github.event.workflow_run.event == 'workflow_dispatch' &&
-      (github.event.workflow_run.display_title == 'Post to social: late-morning' ||
-       github.event.workflow_run.display_title == 'Post to social: midday' ||
+      (github.event.workflow_run.display_title == 'Post to social: midday' ||
        github.event.workflow_run.display_title == 'Post to social: evening')
     runs-on: ubuntu-latest
     timeout-minutes: 80
@@ -27,10 +28,7 @@ jobs:
           GH_REPO: ${{ github.repository }}
           PARENT_TITLE: ${{ github.event.workflow_run.display_title }}
         run: |
-          if [ "$PARENT_TITLE" = 'Post to social: late-morning' ]; then
-            SLOT=prep-morning
-            TARGET_UTC=06:07:00
-          elif [ "$PARENT_TITLE" = 'Post to social: midday' ]; then
+          if [ "$PARENT_TITLE" = 'Post to social: midday' ]; then
             SLOT=jobs
             TARGET_UTC=08:07:00
           else

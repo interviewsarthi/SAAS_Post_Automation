@@ -36,19 +36,17 @@ on:
     # like apply-night: an ApplySarthi reel without it is never told to label its sample CV "Fictional CV",
     # fails validate() every time, and the slot posts nothing (dry run, 1 Oct 2026).
     #
+    # 18 Dec 2026 (owner): the Instagram-only slots (morning, prep-morning, early-afternoon, afternoon,
+    # early-evening, evening) are retired and lost their backup crons below. The outside 19:37 "evening"
+    # dispatch is kept on purpose: its finished (skipped) run is what starts the 20:37 job list on time.
+    #
     # On time vs backup (15 Sep 2026): GitHub started scheduled runs 3 to 7 hours late, so
     # cron-job.org starts each slot on time through workflow_dispatch with `slot` set. These crons
     # stay as a backup: when one finally fires, the guard job skips it if the outside run of that
     # slot succeeded or is still going, and posts if it failed or never came.
-    - cron: "37 3 * 1-12 *"
     - cron: "7 5 * 1-12 *"
-    - cron: "7 6 * 1-12 *"
     - cron: "7 7 * 1-12 *"
     - cron: "7 8 * 1-12 *"
-    - cron: "7 9 * 1-12 *"
-    - cron: "7 11 * 1-12 *"
-    - cron: "37 12 * 1-12 *"
-    - cron: "7 14 * 1-12 *"
     - cron: "7 15 * 1-12 *"
     - cron: "7 16 * 1-12 *"
   workflow_dispatch:
