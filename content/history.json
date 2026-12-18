@@ -37422,6 +37422,50 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-18 11:43 IST"
+    },
+    {
+      "id": "20261218-1244-reel",
+      "format": "reel",
+      "pillar": "say_this",
+      "slot": "midday",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "Answering 'Tell me about a time you worked with a difficult colleague' live",
+      "language": "english",
+      "hook": "Stuck on how to answer about a difficult colleague? Interview Sarthi shows what to say live.",
+      "market": "global",
+      "posted": {
+        "instagram": {
+          "id": "18103013390689993",
+          "url": "https://www.instagram.com/reel/DhFMT9QhUHN/"
+        },
+        "youtube": {
+          "id": "zggOChwspcs",
+          "url": "https://youtube.com/shorts/zggOChwspcs",
+          "privacy": "public"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Show how Interview Sarthi drafts a balanced, professional conflict-resolution answer live on screen without freezing.",
+      "persona": "Early-career professionals interviewing online who struggle with behavioral conflict questions",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-man",
+      "face": null,
+      "visual_theme": "violet",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261218-1244-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-18 12:45 IST"
     }
   ]
 }
