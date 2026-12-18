@@ -14,27 +14,20 @@
     "english"
   ],
   "_facebook_note": "Facebook is off since 26 Sep 2026 (owner): Meta blocked the Page for spam (OAuthException 368) on every post that day, and its reels had reached 0 people. Posting into the block risked the Instagram account on the same Meta login. Add facebook back to the lists below once the Page has a profile photo and some ordinary posts.",
+  "_instagram_note": "Instagram is off since 18 Dec 2026 (owner): the Instagram account now gets its posts from a separate scheduling tool, so this agent no longer posts there (two sources would double-post). YouTube and LinkedIn continue. To restore, add instagram back to the lists below and remove retired slots in post.yml.",
   "platforms_by_format": {
-    "image": [
-      "instagram"
-    ],
-    "carousel": [
-      "instagram"
-    ],
+    "image": [],
+    "carousel": [],
     "reel": [
-      "instagram",
       "youtube"
     ],
     "film": [
-      "instagram",
       "youtube"
     ],
     "demo": [
-      "instagram",
       "youtube"
     ],
     "sales": [
-      "instagram",
       "youtube"
     ]
   },

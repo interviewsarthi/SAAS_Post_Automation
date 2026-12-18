@@ -96,7 +96,7 @@ jobs:
     timeout-minutes: 5
     outputs:
       slot: ${{ steps.slot.outputs.slot }}
-      skip: ${{ steps.check.outputs.skip }}
+      skip: ${{ steps.slot.outputs.retired == 'true' && 'true' || steps.check.outputs.skip }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -127,12 +127,21 @@ jobs:
           esac
           echo "slot=$SLOT" >> "$GITHUB_OUTPUT"
           echo "slot: $SLOT (trigger: ${{ github.event_name }} ${{ github.event.schedule }})"
+          # 18 Dec 2026 (owner): Instagram is no longer posted from here (see _instagram_note in
+          # knowledge/schedule.json). These slots posted only to Instagram, so they are skipped before
+          # any writing or rendering starts. YouTube (late-morning, midday, night) and the LinkedIn
+          # job lists (jobs, apply-night) continue.
+          case "$SLOT" in
+            morning|prep-morning|early-afternoon|afternoon|early-evening|evening)
+              echo "retired=true" >> "$GITHUB_OUTPUT"
+              echo "slot $SLOT is retired (Instagram only); nothing to post" ;;
+          esac
 
       - name: Skip if the outside scheduler already posted this slot
         id: check
         # A dry run publishes nothing, so it never needs the guard (and the guard's 12-hour rule would stop a test
         # of a slot outside its hour).
-        if: (github.event_name == 'schedule' || inputs.slot == 'prep-morning' || inputs.slot == 'apply-night' || inputs.slot == 'jobs') && !inputs.dry_run
+        if: steps.slot.outputs.retired != 'true' && (github.event_name == 'schedule' || inputs.slot == 'prep-morning' || inputs.slot == 'apply-night' || inputs.slot == 'jobs') && !inputs.dry_run
         env:
           SLOT: ${{ steps.slot.outputs.slot }}
           GITHUB_TOKEN: ${{ github.token }}
