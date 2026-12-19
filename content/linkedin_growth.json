@@ -9117,6 +9117,21 @@
         "reach": 0,
         "shares": 0
       }
+    },
+    {
+      "id": "li-20261219-apply-scope-midday",
+      "day": "2026-12-19",
+      "slot": "midday",
+      "scheduled_time_ist": "09:17",
+      "topic": "apply-scope",
+      "series": "apply",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "examples-v2",
+      "hook": "A familiar job title can hide very different work.",
+      "url": "https://interviewsarthi.com/apply/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261219-apply-scope-midday",
+      "owner_run": "50439547439",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
