@@ -9134,6 +9134,21 @@
       "status": "accepted",
       "buffer_id": "6b25fe5b26775268ff24c2d3",
       "accepted_at": "2026-12-19T09:17:49.589203+05:30"
+    },
+    {
+      "id": "li-20261219-jobs-skill-supply-chain-bengaluru-morning",
+      "day": "2026-12-19",
+      "slot": "morning",
+      "scheduled_time_ist": "11:47",
+      "topic": "jobs-skill-supply-chain-bengaluru",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "69 new supply chain jobs in Bengaluru this week.",
+      "url": "https://apply.interviewsarthi.com/skills/supply-chain/bengaluru?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261219-jobs-skill-supply-chain-bengaluru-morning",
+      "owner_run": "50453411889",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
