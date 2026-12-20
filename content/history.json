@@ -37860,6 +37860,46 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-19 21:45 IST"
+    },
+    {
+      "id": "20261220-1047-reel",
+      "format": "reel",
+      "pillar": "company_round",
+      "slot": "late-morning",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "Wipro HR asks about working under minimal supervision live",
+      "language": "english",
+      "hook": "Wipro HR asks how you work under minimal supervision? Here is what to say.",
+      "market": "india",
+      "posted": {
+        "youtube": {
+          "id": "_k2nvUq26PU",
+          "url": "https://youtube.com/shorts/_k2nvUq26PU",
+          "privacy": "public"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Demonstrate how Interview Sarthi shows a clear, grounded answer on screen when Wipro HR asks how you manage tasks independently.",
+      "persona": "Freshers and early-career candidates interviewing for Wipro HR rounds on Windows laptops.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "project-discussion",
+      "face": null,
+      "visual_theme": "violet",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261220-1047-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-20 10:48 IST"
     }
   ]
 }
