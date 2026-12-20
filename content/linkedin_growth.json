@@ -9360,6 +9360,21 @@
       "status": "accepted",
       "buffer_id": "6b2725aec7a6e541bdfe0921",
       "accepted_at": "2026-12-20T06:17:52.537196+05:30"
+    },
+    {
+      "id": "li-20261220-jobs-skill-sql-remote-morning",
+      "day": "2026-12-20",
+      "slot": "morning",
+      "scheduled_time_ist": "10:47",
+      "topic": "jobs-skill-sql-remote",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "603 new remote SQL jobs this week.",
+      "url": "https://apply.interviewsarthi.com/skills/sql/remote?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261220-jobs-skill-sql-remote-morning",
+      "owner_run": "50585096498",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
