@@ -37900,6 +37900,46 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-20 10:48 IST"
+    },
+    {
+      "id": "20261220-1247-reel",
+      "format": "reel",
+      "pillar": "say_this",
+      "slot": "midday",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "Answering 'Tell me about a time you simplified a complex process' live",
+      "language": "english",
+      "hook": "Asked to explain a complex process you simplified? Interview Sarthi shows what to say.",
+      "market": "global",
+      "posted": {
+        "youtube": {
+          "id": "FKg7QPjWdsg",
+          "url": "https://youtube.com/shorts/FKg7QPjWdsg",
+          "privacy": "public"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Show how Interview Sarthi drafts a structured, step-by-step spoken answer grounded in your own resume the moment the behavioral question is asked.",
+      "persona": "International new graduates and early-career job seekers interviewing online for remote or corporate roles in English.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-woman",
+      "face": null,
+      "visual_theme": "blue",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261220-1247-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-20 12:48 IST"
     }
   ]
 }
