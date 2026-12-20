@@ -9394,6 +9394,21 @@
       "status": "accepted",
       "buffer_id": "6b2788178853afb10b17185b",
       "accepted_at": "2026-12-20T13:17:45.525773+05:30"
+    },
+    {
+      "id": "li-20261220-jobs-skill-excel-delhi-ncr-evening",
+      "day": "2026-12-20",
+      "slot": "evening",
+      "scheduled_time_ist": "22:17",
+      "topic": "jobs-skill-excel-delhi-ncr",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "58 new Excel jobs in Delhi NCR this week.",
+      "url": "https://apply.interviewsarthi.com/skills/excel/delhi-ncr?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261220-jobs-skill-excel-delhi-ncr-evening",
+      "owner_run": "50652393627",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
