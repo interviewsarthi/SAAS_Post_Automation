@@ -9603,6 +9603,21 @@
       "status": "accepted",
       "buffer_id": "6b28d99de5e3a1422b5b02d2",
       "accepted_at": "2026-12-21T13:17:51.546463+05:30"
+    },
+    {
+      "id": "li-20261221-apply-project-order-midday",
+      "day": "2026-12-21",
+      "slot": "midday",
+      "scheduled_time_ist": "17:17",
+      "topic": "apply-project-order",
+      "series": "apply",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "examples-v2",
+      "hook": "Which project should a recruiter see first on your CV?",
+      "url": "https://interviewsarthi.com/apply/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261221-apply-project-order-midday",
+      "owner_run": "50793700992",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
