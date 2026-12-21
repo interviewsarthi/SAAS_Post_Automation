@@ -9617,7 +9617,9 @@
       "hook": "Which project should a recruiter see first on your CV?",
       "url": "https://interviewsarthi.com/apply/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261221-apply-project-order-midday",
       "owner_run": "50793700992",
-      "status": "reserved"
+      "status": "accepted",
+      "buffer_id": "6b2911d9757db72e6df68298",
+      "accepted_at": "2026-12-21T17:17:47.736977+05:30"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
