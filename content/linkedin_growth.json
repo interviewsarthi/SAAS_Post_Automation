@@ -9773,6 +9773,21 @@
         "reach": 0,
         "shares": 0
       }
+    },
+    {
+      "id": "li-20261222-jobs-skill-data-modelling-remote-morning",
+      "day": "2026-12-22",
+      "slot": "morning",
+      "scheduled_time_ist": "09:47",
+      "topic": "jobs-skill-data-modelling-remote",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "131 new remote data modelling jobs this week.",
+      "url": "https://apply.interviewsarthi.com/skills/data-modelling/remote?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261222-jobs-skill-data-modelling-remote-morning",
+      "owner_run": "50970613924",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
