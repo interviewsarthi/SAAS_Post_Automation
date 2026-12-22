@@ -9807,6 +9807,21 @@
       "status": "accepted",
       "buffer_id": "6b2a2b1bb3fbd43a63c3e540",
       "accepted_at": "2026-12-22T13:17:49.417083+05:30"
+    },
+    {
+      "id": "li-20261222-prep-api-midday",
+      "day": "2026-12-22",
+      "slot": "midday",
+      "scheduled_time_ist": "16:17",
+      "topic": "prep-api",
+      "series": "prep",
+      "product": "prep_sarthi",
+      "format": "document",
+      "creative_version": "examples-v2",
+      "hook": "Explaining an API project? Start with what the caller needs.",
+      "url": "https://interviewsarthi.com/prep/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261222-prep-api-midday",
+      "owner_run": "51037849718",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
