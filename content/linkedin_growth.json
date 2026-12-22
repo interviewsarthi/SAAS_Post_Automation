@@ -8614,7 +8614,7 @@
       "status": "sent",
       "buffer_id": "6b20bf5b68aa17b8659a037b",
       "accepted_at": "2026-12-15T09:47:42.102811+05:30",
-      "last_check_attempt_at": "2026-12-17T05:31:45.547487+05:30",
+      "last_check_attempt_at": "2026-12-22T06:00:00.425465+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7538457278862213120",
       "metrics": {
         "reactions": 0,
@@ -8624,12 +8624,23 @@
         "reach": 0,
         "shares": 0
       },
-      "metrics_updated_at": "2026-12-16T18:35:40.599Z",
-      "checked_at": "2026-12-17T05:31:47.241970+05:30",
+      "metrics_updated_at": "2026-12-21T18:40:04.716Z",
+      "checked_at": "2026-12-22T06:00:10.045007+05:30",
       "one_day_metrics": {
         "observed_at": "2026-12-17T05:31:47.241970+05:30",
         "source_updated_at": "2026-12-16T18:35:40.599Z",
         "age_days": 2,
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0
+      },
+      "seven_day_metrics": {
+        "observed_at": "2026-12-22T06:00:10.045007+05:30",
+        "source_updated_at": "2026-12-21T18:40:04.716Z",
+        "age_days": 7,
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
@@ -8654,7 +8665,7 @@
       "status": "sent",
       "buffer_id": "6b20f09780293ebbbd426dd7",
       "accepted_at": "2026-12-15T13:17:45.566473+05:30",
-      "last_check_attempt_at": "2026-12-17T05:31:45.547487+05:30",
+      "last_check_attempt_at": "2026-12-22T06:00:00.425465+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7538510140849938432",
       "metrics": {
         "reactions": 0,
@@ -8664,12 +8675,23 @@
         "reach": 0,
         "shares": 0
       },
-      "metrics_updated_at": "2026-12-16T18:35:40.544Z",
-      "checked_at": "2026-12-17T05:31:47.458303+05:30",
+      "metrics_updated_at": "2026-12-21T18:40:04.749Z",
+      "checked_at": "2026-12-22T06:00:11.823772+05:30",
       "one_day_metrics": {
         "observed_at": "2026-12-17T05:31:47.458303+05:30",
         "source_updated_at": "2026-12-16T18:35:40.544Z",
         "age_days": 2,
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0
+      },
+      "seven_day_metrics": {
+        "observed_at": "2026-12-22T06:00:11.823772+05:30",
+        "source_updated_at": "2026-12-21T18:40:04.749Z",
+        "age_days": 7,
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
@@ -8694,7 +8716,7 @@
       "status": "sent",
       "buffer_id": "6b211ae286da2d3c3667df5b",
       "accepted_at": "2026-12-15T16:18:12.344130+05:30",
-      "last_check_attempt_at": "2026-12-17T05:31:45.547487+05:30",
+      "last_check_attempt_at": "2026-12-22T06:00:00.425465+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538555552180621312",
       "metrics": {
         "reactions": 0,
@@ -8704,12 +8726,23 @@
         "reach": 1,
         "shares": 0
       },
-      "metrics_updated_at": "2026-12-16T18:35:40.553Z",
-      "checked_at": "2026-12-17T05:31:47.662252+05:30",
+      "metrics_updated_at": "2026-12-21T20:49:34.051Z",
+      "checked_at": "2026-12-22T06:00:13.511324+05:30",
       "one_day_metrics": {
         "observed_at": "2026-12-17T05:31:47.662252+05:30",
         "source_updated_at": "2026-12-16T18:35:40.553Z",
         "age_days": 2,
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 2,
+        "reach": 1,
+        "shares": 0
+      },
+      "seven_day_metrics": {
+        "observed_at": "2026-12-22T06:00:13.511324+05:30",
+        "source_updated_at": "2026-12-21T20:49:34.051Z",
+        "age_days": 7,
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
@@ -8734,7 +8767,7 @@
       "status": "sent",
       "buffer_id": "6b216f290d561e904c0fbd64",
       "accepted_at": "2026-12-15T22:17:47.926842+05:30",
-      "last_check_attempt_at": "2026-12-16T14:00:17.317864+05:30",
+      "last_check_attempt_at": "2026-12-22T06:00:00.425465+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538646047485603840",
       "metrics": {
         "reactions": 0,
@@ -8744,12 +8777,23 @@
         "reach": 1,
         "shares": 0
       },
-      "metrics_updated_at": "2026-12-16T03:32:30.880Z",
-      "checked_at": "2026-12-16T14:00:17.792573+05:30",
+      "metrics_updated_at": "2026-12-21T20:49:34.051Z",
+      "checked_at": "2026-12-22T06:00:07.650149+05:30",
       "one_day_metrics": {
         "observed_at": "2026-12-16T14:00:17.792573+05:30",
         "source_updated_at": "2026-12-16T03:32:30.880Z",
         "age_days": 1,
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 1,
+        "reach": 1,
+        "shares": 0
+      },
+      "seven_day_metrics": {
+        "observed_at": "2026-12-22T06:00:07.650149+05:30",
+        "source_updated_at": "2026-12-21T20:49:34.051Z",
+        "age_days": 7,
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
@@ -9583,9 +9627,32 @@
       "hook": "51 new Generative AI jobs in Bengaluru this week.",
       "url": "https://apply.interviewsarthi.com/skills/generative-ai/bengaluru?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261221-jobs-skill-generative-ai-bengaluru-morning",
       "owner_run": "50726950136",
-      "status": "accepted",
+      "status": "sent",
       "buffer_id": "6b28a86e0a2e7b2b42bb0795",
-      "accepted_at": "2026-12-21T09:48:00.978409+05:30"
+      "accepted_at": "2026-12-21T09:48:00.978409+05:30",
+      "last_check_attempt_at": "2026-12-22T06:00:00.425465+05:30",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7540631685562867712",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 33.33333333333333,
+        "impressions": 3,
+        "reach": 3,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-21T20:49:34.052Z",
+      "checked_at": "2026-12-22T06:00:00.934851+05:30",
+      "one_day_metrics": {
+        "observed_at": "2026-12-22T06:00:00.934851+05:30",
+        "source_updated_at": "2026-12-21T20:49:34.052Z",
+        "age_days": 1,
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 33.33333333333333,
+        "impressions": 3,
+        "reach": 3,
+        "shares": 0
+      }
     },
     {
       "id": "li-20261221-jobs-skill-machine-learning-bengaluru-lunch",
@@ -9600,9 +9667,32 @@
       "hook": "49 new machine learning jobs in Bengaluru this week.",
       "url": "https://apply.interviewsarthi.com/skills/machine-learning/bengaluru?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261221-jobs-skill-machine-learning-bengaluru-lunch",
       "owner_run": "50754159288",
-      "status": "accepted",
+      "status": "sent",
       "buffer_id": "6b28d99de5e3a1422b5b02d2",
-      "accepted_at": "2026-12-21T13:17:51.546463+05:30"
+      "accepted_at": "2026-12-21T13:17:51.546463+05:30",
+      "last_check_attempt_at": "2026-12-22T06:00:00.425465+05:30",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7540684493616070656",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 7.6923076923076925,
+        "impressions": 13,
+        "reach": 10,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-21T20:49:34.052Z",
+      "checked_at": "2026-12-22T06:00:01.431540+05:30",
+      "one_day_metrics": {
+        "observed_at": "2026-12-22T06:00:01.431540+05:30",
+        "source_updated_at": "2026-12-21T20:49:34.052Z",
+        "age_days": 1,
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 7.6923076923076925,
+        "impressions": 13,
+        "reach": 10,
+        "shares": 0
+      }
     },
     {
       "id": "li-20261221-apply-project-order-midday",
@@ -9617,9 +9707,32 @@
       "hook": "Which project should a recruiter see first on your CV?",
       "url": "https://interviewsarthi.com/apply/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261221-apply-project-order-midday",
       "owner_run": "50793700992",
-      "status": "accepted",
+      "status": "sent",
       "buffer_id": "6b2911d9757db72e6df68298",
-      "accepted_at": "2026-12-21T17:17:47.736977+05:30"
+      "accepted_at": "2026-12-21T17:17:47.736977+05:30",
+      "last_check_attempt_at": "2026-12-22T06:00:00.425465+05:30",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7540744875042914304",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-21T18:40:04.633Z",
+      "checked_at": "2026-12-22T06:00:02.229097+05:30",
+      "one_day_metrics": {
+        "observed_at": "2026-12-22T06:00:02.229097+05:30",
+        "source_updated_at": "2026-12-21T18:40:04.633Z",
+        "age_days": 1,
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0
+      }
     },
     {
       "id": "li-20261221-prep-testing-evening",
@@ -9634,9 +9747,32 @@
       "hook": "\"I tested it\" is an opening for a more specific answer.",
       "url": "https://interviewsarthi.com/prep/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261221-prep-testing-evening",
       "owner_run": "50849989214",
-      "status": "accepted",
+      "status": "sent",
       "buffer_id": "6b29582985150c57a8fba828",
-      "accepted_at": "2026-12-21T22:17:47.921299+05:30"
+      "accepted_at": "2026-12-21T22:17:47.921299+05:30",
+      "last_check_attempt_at": "2026-12-22T06:00:00.425465+05:30",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540820375736168448",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-21T18:40:04.640Z",
+      "checked_at": "2026-12-22T06:00:05.454356+05:30",
+      "one_day_metrics": {
+        "observed_at": "2026-12-22T06:00:05.454356+05:30",
+        "source_updated_at": "2026-12-21T18:40:04.640Z",
+        "age_days": 1,
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0
+      }
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
