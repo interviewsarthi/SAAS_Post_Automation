@@ -9824,6 +9824,21 @@
       "status": "accepted",
       "buffer_id": "6b2a55434922e6db937e3d22",
       "accepted_at": "2026-12-22T16:17:41.300344+05:30"
+    },
+    {
+      "id": "li-20261222-live-context-evening",
+      "day": "2026-12-22",
+      "slot": "evening",
+      "scheduled_time_ist": "22:17",
+      "topic": "live-context",
+      "series": "live",
+      "product": "interview_sarthi",
+      "format": "video",
+      "creative_version": "examples-v2",
+      "hook": "An old resume gives your interview assistant old context.",
+      "url": "https://interviewsarthi.com/live/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261222-live-context-evening",
+      "owner_run": "51113964831",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
