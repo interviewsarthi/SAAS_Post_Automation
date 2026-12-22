@@ -9790,6 +9790,21 @@
       "status": "accepted",
       "buffer_id": "6b29f9f58ce2727aa11d6c9b",
       "accepted_at": "2026-12-22T09:48:08.355129+05:30"
+    },
+    {
+      "id": "li-20261222-jobs-skill-accounting-delhi-ncr-lunch",
+      "day": "2026-12-22",
+      "slot": "lunch",
+      "scheduled_time_ist": "13:17",
+      "topic": "jobs-skill-accounting-delhi-ncr",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "138 new Accounting jobs in Delhi NCR this week.",
+      "url": "https://apply.interviewsarthi.com/skills/accounting/delhi-ncr?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261222-jobs-skill-accounting-delhi-ncr-lunch",
+      "owner_run": "51003597455",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
