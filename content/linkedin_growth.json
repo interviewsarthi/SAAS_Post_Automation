@@ -10051,7 +10051,9 @@
       "hook": "Remote on a job listing is the start of the location check.",
       "url": "https://interviewsarthi.com/apply/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261223-apply-remote-evening",
       "owner_run": "51347661485",
-      "status": "reserved"
+      "status": "accepted",
+      "buffer_id": "6b2bd1012753ca5a6806ffdb",
+      "accepted_at": "2026-12-23T19:17:55.878387+05:30"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
