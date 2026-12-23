@@ -9031,7 +9031,7 @@
       "status": "sent",
       "buffer_id": "6b2362627f34d5a51fd50183",
       "accepted_at": "2026-12-17T09:47:49.075072+05:30",
-      "last_check_attempt_at": "2026-12-18T03:30:53.874711+05:30",
+      "last_check_attempt_at": "2026-12-24T04:23:42.170889+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7539182084137869312",
       "metrics": {
         "reactions": 0,
@@ -9041,12 +9041,23 @@
         "reach": 3,
         "shares": 0
       },
-      "metrics_updated_at": "2026-12-17T18:36:40.660Z",
-      "checked_at": "2026-12-18T03:30:54.163139+05:30",
+      "metrics_updated_at": "2026-12-23T19:31:09.377Z",
+      "checked_at": "2026-12-24T04:23:43.260029+05:30",
       "one_day_metrics": {
         "observed_at": "2026-12-18T03:30:54.163139+05:30",
         "source_updated_at": "2026-12-17T18:36:40.660Z",
         "age_days": 1,
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 3,
+        "reach": 3,
+        "shares": 0
+      },
+      "seven_day_metrics": {
+        "observed_at": "2026-12-24T04:23:43.260029+05:30",
+        "source_updated_at": "2026-12-23T19:31:09.377Z",
+        "age_days": 7,
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
@@ -9071,7 +9082,7 @@
       "status": "sent",
       "buffer_id": "6b23939e9e2b71323a23b982",
       "accepted_at": "2026-12-17T13:17:52.316278+05:30",
-      "last_check_attempt_at": "2026-12-18T03:30:53.874711+05:30",
+      "last_check_attempt_at": "2026-12-24T04:23:42.170889+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7539234945987264512",
       "metrics": {
         "reactions": 0,
@@ -9081,12 +9092,23 @@
         "reach": 0,
         "shares": 0
       },
-      "metrics_updated_at": "2026-12-17T18:36:40.665Z",
-      "checked_at": "2026-12-18T03:30:54.400595+05:30",
+      "metrics_updated_at": "2026-12-23T18:43:51.852Z",
+      "checked_at": "2026-12-24T04:23:43.428953+05:30",
       "one_day_metrics": {
         "observed_at": "2026-12-18T03:30:54.400595+05:30",
         "source_updated_at": "2026-12-17T18:36:40.665Z",
         "age_days": 1,
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0
+      },
+      "seven_day_metrics": {
+        "observed_at": "2026-12-24T04:23:43.428953+05:30",
+        "source_updated_at": "2026-12-23T18:43:51.852Z",
+        "age_days": 7,
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
@@ -9111,7 +9133,7 @@
       "status": "sent",
       "buffer_id": "6b23cbd54e080d02477928f4",
       "accepted_at": "2026-12-17T17:17:43.992940+05:30",
-      "last_check_attempt_at": "2026-12-18T03:30:53.874711+05:30",
+      "last_check_attempt_at": "2026-12-24T04:23:42.170889+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539295310163111937",
       "metrics": {
         "reactions": 0,
@@ -9120,12 +9142,12 @@
         "impressions": 1,
         "reach": 1,
         "shares": 0,
-        "views": 2,
-        "totalTimeWatched": 0.21,
-        "viewers": 2
+        "views": 6,
+        "totalTimeWatched": 0.88,
+        "viewers": 6
       },
-      "metrics_updated_at": "2026-12-17T18:36:40.652Z",
-      "checked_at": "2026-12-18T03:30:54.787375+05:30",
+      "metrics_updated_at": "2026-12-23T19:31:09.377Z",
+      "checked_at": "2026-12-24T04:23:43.594843+05:30",
       "one_day_metrics": {
         "observed_at": "2026-12-18T03:30:54.787375+05:30",
         "source_updated_at": "2026-12-17T18:36:40.652Z",
@@ -9139,6 +9161,20 @@
         "views": 2,
         "totalTimeWatched": 0.21,
         "viewers": 2
+      },
+      "seven_day_metrics": {
+        "observed_at": "2026-12-24T04:23:43.594843+05:30",
+        "source_updated_at": "2026-12-23T19:31:09.377Z",
+        "age_days": 7,
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 1,
+        "reach": 1,
+        "shares": 0,
+        "views": 6,
+        "totalTimeWatched": 0.88,
+        "viewers": 6
       }
     },
     {
@@ -9157,18 +9193,18 @@
       "status": "sent",
       "buffer_id": "6b24041c587a33582949ff29",
       "accepted_at": "2026-12-17T21:17:50.816067+05:30",
-      "last_check_attempt_at": "2026-12-18T03:30:53.874711+05:30",
+      "last_check_attempt_at": "2026-12-24T04:23:42.170889+05:30",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7539355735932030976",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "impressions": 0,
-        "reach": 0,
+        "impressions": 10,
+        "reach": 7,
         "shares": 0
       },
-      "metrics_updated_at": "2026-12-17T18:36:40.672Z",
-      "checked_at": "2026-12-18T03:30:55.019315+05:30",
+      "metrics_updated_at": "2026-12-23T19:31:09.377Z",
+      "checked_at": "2026-12-24T04:23:43.780688+05:30",
       "one_day_metrics": {
         "observed_at": "2026-12-18T03:30:55.019315+05:30",
         "source_updated_at": "2026-12-17T18:36:40.672Z",
@@ -9178,6 +9214,17 @@
         "engagementRate": 0,
         "impressions": 0,
         "reach": 0,
+        "shares": 0
+      },
+      "seven_day_metrics": {
+        "observed_at": "2026-12-24T04:23:43.780688+05:30",
+        "source_updated_at": "2026-12-23T19:31:09.377Z",
+        "age_days": 7,
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 10,
+        "reach": 7,
         "shares": 0
       }
     },
@@ -10000,9 +10047,32 @@
       "hook": "55 new ERP jobs in Delhi NCR this week.",
       "url": "https://apply.interviewsarthi.com/skills/erp/delhi-ncr?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261223-jobs-skill-erp-delhi-ncr-morning",
       "owner_run": "51245464195",
-      "status": "accepted",
+      "status": "sent",
       "buffer_id": "6b2b4b6b0e2d6912eccfcd16",
-      "accepted_at": "2026-12-23T09:47:57.682226+05:30"
+      "accepted_at": "2026-12-23T09:47:57.682226+05:30",
+      "last_check_attempt_at": "2026-12-24T04:23:42.170889+05:30",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7541356447507525632",
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 33.33333333333333,
+        "impressions": 6,
+        "reach": 6,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-23T19:31:09.378Z",
+      "checked_at": "2026-12-24T04:23:42.516227+05:30",
+      "one_day_metrics": {
+        "observed_at": "2026-12-24T04:23:42.516227+05:30",
+        "source_updated_at": "2026-12-23T19:31:09.378Z",
+        "age_days": 1,
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 33.33333333333333,
+        "impressions": 6,
+        "reach": 6,
+        "shares": 0
+      }
     },
     {
       "id": "li-20261223-jobs-skill-accounting-hyderabad-lunch",
@@ -10017,9 +10087,32 @@
       "hook": "56 new Accounting jobs in Hyderabad this week.",
       "url": "https://apply.interviewsarthi.com/skills/accounting/hyderabad?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261223-jobs-skill-accounting-hyderabad-lunch",
       "owner_run": "51279398501",
-      "status": "accepted",
+      "status": "sent",
       "buffer_id": "6b2b7c9557461fe6141fc8a8",
-      "accepted_at": "2026-12-23T13:17:44.300420+05:30"
+      "accepted_at": "2026-12-23T13:17:44.300420+05:30",
+      "last_check_attempt_at": "2026-12-24T04:23:42.170889+05:30",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7541409239160827904",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 2,
+        "reach": 2,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-23T19:31:09.378Z",
+      "checked_at": "2026-12-24T04:23:42.697499+05:30",
+      "one_day_metrics": {
+        "observed_at": "2026-12-24T04:23:42.697499+05:30",
+        "source_updated_at": "2026-12-23T19:31:09.378Z",
+        "age_days": 1,
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 2,
+        "reach": 2,
+        "shares": 0
+      }
     },
     {
       "id": "li-20261223-jobs-skill-gcp-bengaluru-midday",
@@ -10034,9 +10127,32 @@
       "hook": "46 new GCP jobs in Bengaluru this week.",
       "url": "https://apply.interviewsarthi.com/skills/gcp/bengaluru?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261223-jobs-skill-gcp-bengaluru-midday",
       "owner_run": "51313108787",
-      "status": "accepted",
+      "status": "sent",
       "buffer_id": "6b2ba6c7b205fc5c2e3996dc",
-      "accepted_at": "2026-12-23T16:17:45.328272+05:30"
+      "accepted_at": "2026-12-23T16:17:45.328272+05:30",
+      "last_check_attempt_at": "2026-12-24T04:23:42.170889+05:30",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7541454542299779073",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 9,
+        "reach": 8,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-23T19:31:09.378Z",
+      "checked_at": "2026-12-24T04:23:42.876713+05:30",
+      "one_day_metrics": {
+        "observed_at": "2026-12-24T04:23:42.876713+05:30",
+        "source_updated_at": "2026-12-23T19:31:09.378Z",
+        "age_days": 1,
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 9,
+        "reach": 8,
+        "shares": 0
+      }
     },
     {
       "id": "li-20261223-apply-remote-evening",
@@ -10051,9 +10167,38 @@
       "hook": "Remote on a job listing is the start of the location check.",
       "url": "https://interviewsarthi.com/apply/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261223-apply-remote-evening",
       "owner_run": "51347661485",
-      "status": "accepted",
+      "status": "sent",
       "buffer_id": "6b2bd1012753ca5a6806ffdb",
-      "accepted_at": "2026-12-23T19:17:55.878387+05:30"
+      "accepted_at": "2026-12-23T19:17:55.878387+05:30",
+      "last_check_attempt_at": "2026-12-24T04:23:42.170889+05:30",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541499885141835776",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 30,
+        "reach": 21,
+        "shares": 0,
+        "views": 6,
+        "totalTimeWatched": 1.2,
+        "viewers": 6
+      },
+      "metrics_updated_at": "2026-12-23T19:31:09.378Z",
+      "checked_at": "2026-12-24T04:23:43.055956+05:30",
+      "one_day_metrics": {
+        "observed_at": "2026-12-24T04:23:43.055956+05:30",
+        "source_updated_at": "2026-12-23T19:31:09.378Z",
+        "age_days": 1,
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 30,
+        "reach": 21,
+        "shares": 0,
+        "views": 6,
+        "totalTimeWatched": 1.2,
+        "viewers": 6
+      }
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
