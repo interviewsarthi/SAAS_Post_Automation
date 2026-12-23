@@ -9986,6 +9986,21 @@
         "totalTimeWatched": 0.77,
         "viewers": 4
       }
+    },
+    {
+      "id": "li-20261223-jobs-skill-erp-delhi-ncr-morning",
+      "day": "2026-12-23",
+      "slot": "morning",
+      "scheduled_time_ist": "09:47",
+      "topic": "jobs-skill-erp-delhi-ncr",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "55 new ERP jobs in Delhi NCR this week.",
+      "url": "https://apply.interviewsarthi.com/skills/erp/delhi-ncr?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261223-jobs-skill-erp-delhi-ncr-morning",
+      "owner_run": "51245464195",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
