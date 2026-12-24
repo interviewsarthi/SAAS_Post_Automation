@@ -10216,6 +10216,21 @@
       "status": "accepted",
       "buffer_id": "6b2c9cf6fbf01ead73ec597e",
       "accepted_at": "2026-12-24T09:48:08.346887+05:30"
+    },
+    {
+      "id": "li-20261224-jobs-skill-azure-hyderabad-lunch",
+      "day": "2026-12-24",
+      "slot": "lunch",
+      "scheduled_time_ist": "13:17",
+      "topic": "jobs-skill-azure-hyderabad",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "46 new Azure jobs in Hyderabad this week.",
+      "url": "https://apply.interviewsarthi.com/skills/azure/hyderabad?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261224-jobs-skill-azure-hyderabad-lunch",
+      "owner_run": "51539058445",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
