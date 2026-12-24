@@ -10233,6 +10233,21 @@
       "status": "accepted",
       "buffer_id": "6b2cce162880381f1940e7de",
       "accepted_at": "2026-12-24T13:17:44.713146+05:30"
+    },
+    {
+      "id": "li-20261224-prep-data-midday",
+      "day": "2026-12-24",
+      "slot": "midday",
+      "scheduled_time_ist": "17:17",
+      "topic": "prep-data",
+      "series": "prep",
+      "product": "prep_sarthi",
+      "format": "video",
+      "creative_version": "examples-v2",
+      "hook": "For a data project, explain the question before the chart.",
+      "url": "https://interviewsarthi.com/prep/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261224-prep-data-midday",
+      "owner_run": "51578425158",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
