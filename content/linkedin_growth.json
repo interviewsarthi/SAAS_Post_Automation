@@ -10487,6 +10487,21 @@
       "status": "accepted",
       "buffer_id": "6b2e3bc66a8dfd2bf7b74024",
       "accepted_at": "2026-12-25T15:18:00.919750+05:30"
+    },
+    {
+      "id": "li-20261225-prep-prioritise-evening",
+      "day": "2026-12-25",
+      "slot": "evening",
+      "scheduled_time_ist": "17:17",
+      "topic": "prep-prioritise",
+      "series": "prep",
+      "product": "prep_sarthi",
+      "format": "document",
+      "creative_version": "examples-v2",
+      "hook": "A prioritisation answer needs a reason for what came first.",
+      "url": "https://interviewsarthi.com/prep/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261225-prep-prioritise-evening",
+      "owner_run": "51780123411",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
