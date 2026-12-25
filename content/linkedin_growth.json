@@ -10436,6 +10436,21 @@
         "reach": 0,
         "shares": 0
       }
+    },
+    {
+      "id": "li-20261225-jobs-skill-customer-success-remote-morning",
+      "day": "2026-12-25",
+      "slot": "morning",
+      "scheduled_time_ist": "09:47",
+      "topic": "jobs-skill-customer-success-remote",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "529 new remote customer success jobs this week.",
+      "url": "https://apply.interviewsarthi.com/skills/customer-success/remote?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261225-jobs-skill-customer-success-remote-morning",
+      "owner_run": "51723179029",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
