@@ -10484,7 +10484,9 @@
       "hook": "Before using a suggestion, check the question it answers.",
       "url": "https://interviewsarthi.com/live/?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261225-live-question-match-midday",
       "owner_run": "51765400510",
-      "status": "reserved"
+      "status": "accepted",
+      "buffer_id": "6b2e3bc66a8dfd2bf7b74024",
+      "accepted_at": "2026-12-25T15:18:00.919750+05:30"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
