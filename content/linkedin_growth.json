@@ -10453,6 +10453,21 @@
       "status": "accepted",
       "buffer_id": "6b2dee709150bd720a197bd2",
       "accepted_at": "2026-12-25T09:48:02.977835+05:30"
+    },
+    {
+      "id": "li-20261225-jobs-skill-microservices-remote-lunch",
+      "day": "2026-12-25",
+      "slot": "lunch",
+      "scheduled_time_ist": "13:17",
+      "topic": "jobs-skill-microservices-remote",
+      "series": "jobs",
+      "product": "apply_sarthi",
+      "format": "image",
+      "creative_version": "jobs-prep-v1",
+      "hook": "104 new remote Microservices jobs this week.",
+      "url": "https://apply.interviewsarthi.com/skills/microservices/remote?utm_source=linkedin&utm_medium=social&utm_campaign=linkedin_product_growth&utm_content=li-20261225-jobs-skill-microservices-remote-lunch",
+      "owner_run": "51749956311",
+      "status": "reserved"
     }
   ],
   "buffer_channel_id": "6aba42a6ea19ca0bde112f0d"
