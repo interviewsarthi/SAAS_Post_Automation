@@ -38500,6 +38500,46 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-25 10:50 IST"
+    },
+    {
+      "id": "20261225-1242-reel",
+      "format": "reel",
+      "pillar": "say_this",
+      "slot": "midday",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "Answering how you handle unexpected delays caused by another team live",
+      "language": "english",
+      "hook": "Interviewer asks how you handle delays caused by another team?",
+      "market": "india",
+      "posted": {
+        "youtube": {
+          "id": "kc8tkt5kvu0",
+          "url": "https://youtube.com/shorts/kc8tkt5kvu0",
+          "privacy": "public"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Show ownership and proactive cross-team communication instead of placing blame when another team causes a bottleneck.",
+      "persona": "Early-career IT professionals and freshers interviewing for software or analyst roles.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-woman",
+      "face": null,
+      "visual_theme": "blue",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261225-1242-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-25 12:43 IST"
     }
   ]
 }
