@@ -1,0 +1,12 @@
+{
+  "about": "Rupee prices written in this repository's texts. Kept by the admin panel: change a price there, not here.",
+  "now": {
+    "2d": 149,
+    "30d": 299,
+    "pack": 399,
+    "m30d": 299,
+    "prep": 99,
+    "apply": 99
+  },
+  "coming": {}
+}

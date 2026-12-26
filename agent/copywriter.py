@@ -11,7 +11,7 @@ from __future__ import annotations
 import json
 import re
 
-from .config import SAMPLES, brand, load_json, schedule
+from .config import ROOT, SAMPLES, brand, load_json, schedule
 from .config import product, product_label, product_of
 from . import market as mk
 from .knowledge import brand_json, context_pack
@@ -40,7 +40,7 @@ def narration_budget(language: str | None) -> tuple[int, int]:
 
 SLIDE_TYPES = """SLIDE TYPES (use exactly these field names)
 - {"type":"hook","title":"<under 12 words, may contain one **bold** phrase>","subtitle":"<optional, under 25 words>","tag":"<2 or 3 word label shown top right>","kicker":"<optional 3 word label above the title>"}
-- {"type":"stat","number":"<short, e.g. Rs 99 or 30 min or 2 days>","label":"<under 10 words>","note":"<optional, under 18 words>"}
+- {"type":"stat","number":"<short, e.g. 30 min or 2 days>","label":"<under 10 words>","note":"<optional, under 18 words>"}
 - {"type":"points","title":"<under 9 words>","points":["<3 to 5 items, each under 14 words>"],"tag":"..."}
 - {"type":"qa","question":"<the question or prompt put to the candidate, under 18 words>","answer":"<first person, spoken style, 35 to 60 words, 1 to 3 **bold** key phrases>","tag":"...","label_q":"<optional, default {label_q}>","label_a":"<optional, default {label_a}>"} -- the "tag" on a qa slide must NOT repeat the label; use the topic instead, e.g. "Project round"
 - {"type":"myth","myth":"<under 18 words>","fact":"<under 24 words>","tag":"..."}
@@ -111,7 +111,7 @@ then "Visit interview sarthi dot com"; it never says Prep Sarthi, ApplySarthi or
 such as /prep or /apply, and never "profile link" without the site. On-screen text stays short, but the last
 visible slide must also tell muted viewers where to go ("Try free: interviewsarthi.com"). The narration can
 say a little more.
-In narration write prices as words ("149 rupees" or "149 रुपये" for Live Sarthi's 2 days, "99 rupees" for Prep Sarthi's 30 days),
+In narration write prices as words (Live Sarthi's 2 days: "149 rupees" or "149 रुपये"; Prep Sarthi's 30 days: "99 rupees"),
 never with a currency symbol.
 For hinglish posts the on-screen text is Roman script, but the narration must be written in mixed script:
 Hindi words in Devanagari, English words in Latin letters, because the voice reads Devanagari correctly and
@@ -311,6 +311,7 @@ def _readers(market: str | None) -> str:
 # The rupee prices inside PRODUCT_FIRST, and what a post for viewers abroad says instead.
 ABROAD_PRICES = {
     "passes from Rs 149": "passes from $9.99",
+    # Prep Sarthi
     "then Rs 99 for 30 days": "then $9.99 for 30 days",
 }
 
@@ -373,7 +374,7 @@ def write_post(llm: Gemini, plan: dict, fmt: str, feedback: str | None = None) -
                  "job, app, answer, round, feedback, project, offer), never formal or Sanskritised Hindi. Use mixed "
                  "script: Hindi words in Devanagari, English words in Latin letters, because the voice reads "
                  "Devanagari correctly and Roman Hindi badly. Product names stay in Latin letters and the last "
-                 "slide's narration still ends with \"Visit interview sarthi dot com\". Speak prices as \"149 रुपये\" (Live Sarthi's 2 days) or \"99 रुपये\" (Prep Sarthi's 30 days). "
+                 "slide's narration still ends with \"Visit interview sarthi dot com\". Speak prices like this: Live Sarthi's 2 days \"149 रुपये\", Prep Sarthi's 30 days \"99 रुपये\". "
                  "A product slide uses the English screenshot. Set \"language\": \"hindi\". The Hindi voice reads "
                  f"more slowly, so keep the TOTAL narration between {lo} and {hi} words. Example narration: "
                  "\"HR ने पूछा अपनी weakness बताइए? Hardworking मत बोलिए। एक सच्ची कमज़ोरी बताइए और बताइए कि आप उसे कैसे "
@@ -501,9 +502,19 @@ def _all_text(content: dict) -> str:
     return "\n".join(chunks)
 
 
-# Owner, 29 Oct 2026: from 10 Nov 2026 the Live Sarthi (Interview Sarthi) 2-Day Pass is Rs 149 in India; the Rs 99
-# festive price ended. Older posts in the history still say Rs 99, so a Live post in India that does goes back.
-LIVE_OLD_PRICE = re.compile(r"(₹|\bRs\.?\s?)99(?![\d.])|\b99\s*(rupees?\b|रुपये)|ninety[- ]nine rupees", re.I)
+# The owner's price list for India. The admin panel writes prices.json, and the prices in this repository's texts, when
+# a price changes. Older posts in the history name earlier prices, so a Live post in India that still does goes back.
+PRICES = load_json(ROOT / "prices.json")["now"]
+
+
+def old_live_price(now: dict) -> re.Pattern:
+    old = "|".join(str(n) for n in (99, 149, 199, 299, 399) if n not in (now["2d"], now["30d"], now["pack"]))
+    spoken = {99: "(?<!hundred )(?<!hundred and )ninety[- ]nine", 149: "(?:one )?(?:hundred (?:and )?)?forty[- ]nine"}
+    said = "".join(f"|{w} rupees" for n, w in spoken.items() if n not in (now["2d"], now["30d"], now["pack"]))
+    return re.compile(rf"(₹|\bRs\.?\s?)({old})(?![\d.])|\b({old})\s*(rupees?\b|रुपये){said}", re.I)
+
+
+LIVE_OLD_PRICE = old_live_price(PRICES)
 
 
 def validate(content: dict, fmt: str) -> tuple[dict, list[str]]:
@@ -526,8 +537,8 @@ def validate(content: dict, fmt: str) -> tuple[dict, list[str]]:
     pid = product_of(content)
     own_name = product(pid)["name"]
     if pid == "interview_sarthi" and not mk.is_global(content.get("market")) and LIVE_OLD_PRICE.search(_all_text(content)):
-        problems.append("the 2-Day Pass is Rs 149 in India (say 149 rupees in narration), never Rs 99; "
-                        "the 1-Month Pass is Rs 299")
+        problems.append(f"the 2-Day Pass is Rs {PRICES['2d']} in India (say {PRICES['2d']} rupees in narration), never an older price; "
+                        f"the 1-Month Pass is Rs {PRICES['30d']}")
     slides = content.get("slides") or []
     if not isinstance(slides, list) or not slides:
         return content, ["no slides"]
