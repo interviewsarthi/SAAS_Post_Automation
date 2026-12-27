@@ -38740,6 +38740,46 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-27 10:55 IST"
+    },
+    {
+      "id": "20261227-1246-reel",
+      "format": "reel",
+      "pillar": "say_this",
+      "slot": "midday",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "Answering why you left your previous role live on screen",
+      "language": "english",
+      "hook": "Asked why you are leaving your job? Interview Sarthi shows what to say.",
+      "market": "india",
+      "posted": {
+        "youtube": {
+          "id": "u7HGqblWJ0k",
+          "url": "https://youtube.com/shorts/u7HGqblWJ0k",
+          "privacy": "public"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "When an interviewer asks how you approach testing legacy code without documentation, Interview Sarthi drafts a structured technical answer directly from your resume on screen.",
+      "persona": "Early-career software developers interviewing online and worried about legacy code questions.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-woman",
+      "face": null,
+      "visual_theme": "blue",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261227-1246-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-27 12:46 IST"
     }
   ]
 }
