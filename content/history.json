@@ -38860,6 +38860,46 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-28 10:51 IST"
+    },
+    {
+      "id": "20261228-1244-reel",
+      "format": "reel",
+      "pillar": "say_this",
+      "slot": "midday",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "Answering 'Tell me about a problem solved with incomplete data' live",
+      "language": "english",
+      "hook": "Asked how you solve problems with incomplete data? Here is what to say.",
+      "market": "global",
+      "posted": {
+        "youtube": {
+          "id": "4GYuer38-Yo",
+          "url": "https://youtube.com/shorts/4GYuer38-Yo",
+          "privacy": "public"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "When an interviewer asks how you make decisions without full information, Interview Sarthi drafts a structured, resume-grounded answer directly on your screen.",
+      "persona": "Early-career candidates and international graduates interviewing online in English for tech and business roles.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-woman",
+      "face": null,
+      "visual_theme": "blue",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261228-1244-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-28 12:44 IST"
     }
   ]
 }
