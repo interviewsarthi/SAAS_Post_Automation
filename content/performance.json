@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T21:38:24.974709+05:30",
+  "checked_at": "2026-12-28T10:38:34.039047+05:30",
   "posts": {
     "youtube:h0EsyOzk-dM": {
       "checked_at": "2026-09-16T12:38:00.013162+05:30",
@@ -41109,7 +41109,7 @@
       }
     },
     "youtube:-FsJ_prdo_0": {
-      "checked_at": "2026-12-23T10:38:33.883875+05:30",
+      "checked_at": "2026-12-28T10:38:34.039047+05:30",
       "views": 1,
       "likes": 0,
       "comments": 0,
@@ -41119,8 +41119,20 @@
           "views": 1,
           "likes": 0,
           "comments": 0
+        },
+        "7d": {
+          "checked_at": "2026-12-28T10:38:34.039047+05:30",
+          "views": 1,
+          "likes": 0,
+          "comments": 0,
+          "avg_watch_seconds": 0,
+          "avg_watch_percent": 0,
+          "minutes_watched": 0
         }
-      }
+      },
+      "avg_watch_seconds": 0,
+      "avg_watch_percent": 0,
+      "minutes_watched": 0
     },
     "youtube:m9cs1v3j6m0": {
       "checked_at": "2026-12-23T12:38:37.594317+05:30",
@@ -41337,11 +41349,18 @@
       }
     },
     "youtube:ka_bIyyh8xU": {
-      "checked_at": "2026-12-26T21:38:41.111842+05:30",
+      "checked_at": "2026-12-28T10:38:34.039047+05:30",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "snapshots": {}
+      "snapshots": {
+        "48h": {
+          "checked_at": "2026-12-28T10:38:34.039047+05:30",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      }
     },
     "youtube:BK2D4rWR-Zo": {
       "checked_at": "2026-12-27T10:38:26.165558+05:30",
@@ -41365,14 +41384,21 @@
       "snapshots": {}
     },
     "youtube:NQ56AVfwjuE": {
-      "checked_at": "2026-12-27T21:38:24.974709+05:30",
+      "checked_at": "2026-12-28T10:38:34.039047+05:30",
       "views": 0,
       "likes": 0,
       "comments": 0,
       "snapshots": {}
     },
     "youtube:u7HGqblWJ0k": {
-      "checked_at": "2026-12-27T21:38:24.974709+05:30",
+      "checked_at": "2026-12-28T10:38:34.039047+05:30",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "snapshots": {}
+    },
+    "youtube:MpBzsLOKNUI": {
+      "checked_at": "2026-12-28T10:38:34.039047+05:30",
       "views": 0,
       "likes": 0,
       "comments": 0,
