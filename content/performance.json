@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T10:38:45.677591+05:30",
+  "checked_at": "2026-12-29T12:38:21.303014+05:30",
   "posts": {
     "youtube:h0EsyOzk-dM": {
       "checked_at": "2026-09-16T12:38:00.013162+05:30",
@@ -41219,13 +41219,19 @@
       "minutes_watched": 0
     },
     "youtube:HGW1zCY2YHY": {
-      "checked_at": "2026-12-24T12:38:35.837798+05:30",
+      "checked_at": "2026-12-29T12:38:21.303014+05:30",
       "views": 0,
       "likes": 0,
       "comments": 0,
       "snapshots": {
         "48h": {
           "checked_at": "2026-12-24T12:38:35.837798+05:30",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        "7d": {
+          "checked_at": "2026-12-29T12:38:21.303014+05:30",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -41441,11 +41447,18 @@
       }
     },
     "youtube:NQ56AVfwjuE": {
-      "checked_at": "2026-12-28T10:38:34.039047+05:30",
+      "checked_at": "2026-12-29T12:38:21.303014+05:30",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "snapshots": {}
+      "snapshots": {
+        "48h": {
+          "checked_at": "2026-12-29T12:38:21.303014+05:30",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      }
     },
     "youtube:u7HGqblWJ0k": {
       "checked_at": "2026-12-28T12:38:35.857507+05:30",
@@ -41469,14 +41482,21 @@
       "snapshots": {}
     },
     "youtube:4GYuer38-Yo": {
-      "checked_at": "2026-12-29T10:38:45.677591+05:30",
+      "checked_at": "2026-12-29T12:38:21.303014+05:30",
       "views": 4,
       "likes": 0,
       "comments": 0,
       "snapshots": {}
     },
     "youtube:rKCvlqatBl8": {
-      "checked_at": "2026-12-29T10:38:45.677591+05:30",
+      "checked_at": "2026-12-29T12:38:21.303014+05:30",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "snapshots": {}
+    },
+    "youtube:wNbbbfF22mk": {
+      "checked_at": "2026-12-29T12:38:21.303014+05:30",
       "views": 0,
       "likes": 0,
       "comments": 0,

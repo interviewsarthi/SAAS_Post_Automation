@@ -38980,6 +38980,46 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-29 10:47 IST"
+    },
+    {
+      "id": "20261229-1251-reel",
+      "format": "reel",
+      "pillar": "company_round",
+      "slot": "midday",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "TCS HR asks about night shifts and rotational shifts",
+      "language": "english",
+      "hook": "TCS HR asked about night shifts? Here is how to answer smoothly live.",
+      "market": "india",
+      "posted": {
+        "youtube": {
+          "id": "9atYTchpmDI",
+          "url": "https://youtube.com/shorts/9atYTchpmDI",
+          "privacy": "public"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Show what appeared on screen when TCS HR asked about night shift flexibility, letting candidates answer smoothly without hesitation.",
+      "persona": "Freshers and early-career candidates facing TCS HR rounds on video calls",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-woman",
+      "face": null,
+      "visual_theme": "blue",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261229-1251-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-29 12:52 IST"
     }
   ]
 }
