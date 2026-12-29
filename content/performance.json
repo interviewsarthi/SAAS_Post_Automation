@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T21:38:56.349904+05:30",
+  "checked_at": "2026-12-29T10:38:45.677591+05:30",
   "posts": {
     "youtube:h0EsyOzk-dM": {
       "checked_at": "2026-09-16T12:38:00.013162+05:30",
@@ -41190,8 +41190,8 @@
       "minutes_watched": 0
     },
     "youtube:UKzc1-rou28": {
-      "checked_at": "2026-12-24T10:38:36.636689+05:30",
-      "views": 1,
+      "checked_at": "2026-12-29T10:38:45.677591+05:30",
+      "views": 2,
       "likes": 0,
       "comments": 0,
       "snapshots": {
@@ -41203,10 +41203,19 @@
           "avg_watch_seconds": 0,
           "avg_watch_percent": 0,
           "minutes_watched": 0
+        },
+        "7d": {
+          "checked_at": "2026-12-29T10:38:45.677591+05:30",
+          "views": 2,
+          "likes": 0,
+          "comments": 0,
+          "avg_watch_seconds": 16,
+          "avg_watch_percent": 94.6,
+          "minutes_watched": 0
         }
       },
-      "avg_watch_seconds": 0,
-      "avg_watch_percent": 0,
+      "avg_watch_seconds": 16,
+      "avg_watch_percent": 94.6,
       "minutes_watched": 0
     },
     "youtube:HGW1zCY2YHY": {
@@ -41418,11 +41427,18 @@
       "minutes_watched": 0
     },
     "youtube:1Uo3b54n_MA": {
-      "checked_at": "2026-12-27T21:38:24.974709+05:30",
+      "checked_at": "2026-12-29T10:38:45.677591+05:30",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "snapshots": {}
+      "snapshots": {
+        "48h": {
+          "checked_at": "2026-12-29T10:38:45.677591+05:30",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      }
     },
     "youtube:NQ56AVfwjuE": {
       "checked_at": "2026-12-28T10:38:34.039047+05:30",
@@ -41446,14 +41462,21 @@
       "snapshots": {}
     },
     "youtube:F3my_nMjsos": {
-      "checked_at": "2026-12-28T21:38:56.349904+05:30",
-      "views": 0,
+      "checked_at": "2026-12-29T10:38:45.677591+05:30",
+      "views": 1,
       "likes": 0,
       "comments": 0,
       "snapshots": {}
     },
     "youtube:4GYuer38-Yo": {
-      "checked_at": "2026-12-28T21:38:56.349904+05:30",
+      "checked_at": "2026-12-29T10:38:45.677591+05:30",
+      "views": 4,
+      "likes": 0,
+      "comments": 0,
+      "snapshots": {}
+    },
+    "youtube:rKCvlqatBl8": {
+      "checked_at": "2026-12-29T10:38:45.677591+05:30",
       "views": 0,
       "likes": 0,
       "comments": 0,
