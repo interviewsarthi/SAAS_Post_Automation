@@ -39140,6 +39140,46 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-30 12:50 IST"
+    },
+    {
+      "id": "20261230-2150-reel",
+      "format": "reel",
+      "pillar": "prep_pushback",
+      "slot": "night",
+      "series": null,
+      "product": "prep_sarthi",
+      "topic": "Redis rate limiting failure strategy claim challenged in mock interview",
+      "language": "english",
+      "hook": "Claimed Redis rate limiting on your CV? Here is how interviewers test it.",
+      "market": "global",
+      "posted": {
+        "youtube": {
+          "id": "1yBmO7lSx-E",
+          "url": "https://youtube.com/shorts/1yBmO7lSx-E",
+          "privacy": "public"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Saying you added Redis rate limiting to your API gets challenged instantly when asked if your limiter fails open or fails closed during a cache outage.",
+      "persona": "Junior backend and full-stack developers in the US, UK, Canada, and Europe interviewing for remote software roles.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "interview-man",
+      "face": null,
+      "visual_theme": "jade",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261230-2150-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-30 21:50 IST"
     }
   ]
 }
