@@ -92,7 +92,7 @@ You write:
    words that ends by saying the site: "Visit interview sarthi dot com".
 3. The question line and the answer panel over the footage are the app's own interface, and they are what a
    muted viewer reads, so the question and the answer must make sense with the sound off.
-TOTAL narration across beats and cards: 45 to 65 words. Never pad. Write prices as words ("149 rupees").
+TOTAL narration across beats and cards: 45 to 65 words. Never pad. Write prices as words ("199 rupees").
 If the angle is privacy, the allowed line is exactly this idea: "On your screen. Not in the meeting." Never any
 word from the forbidden list, and never a word that frames the app as preparation.
 Also return "reel": {"youtube_title": "<under 90 characters, ends with #Shorts>", "youtube_description": "<2 to 4 lines>",
@@ -111,7 +111,7 @@ then "Visit interview sarthi dot com"; it never says Prep Sarthi, ApplySarthi or
 such as /prep or /apply, and never "profile link" without the site. On-screen text stays short, but the last
 visible slide must also tell muted viewers where to go ("Try free: interviewsarthi.com"). The narration can
 say a little more.
-In narration write prices as words (Live Sarthi's 2 days: "149 rupees" or "149 रुपये"; Prep Sarthi's 30 days: "99 rupees"),
+In narration write prices as words (Live Sarthi's 2 days: "199 rupees" or "199 रुपये"; Prep Sarthi's 30 days: "99 rupees"),
 never with a currency symbol.
 For hinglish posts the on-screen text is Roman script, but the narration must be written in mixed script:
 Hindi words in Devanagari, English words in Latin letters, because the voice reads Devanagari correctly and
@@ -141,7 +141,7 @@ You write:
 3. Most viewers are muted. The headline plus the panel must make the pitch alone: an app on your screen, during the
    call, showing what to say.
 TOTAL narration across the four lines: 40 to 58 words. Narration is always English, even when the on-screen question
-and answer are Hinglish. Write prices as words ("149 rupees"). The app is used DURING the interview: never describe it
+and answer are Hinglish. Write prices as words ("199 rupees"). The app is used DURING the interview: never describe it
 as preparation, practice, a mock interview or revision. Never any word from the forbidden list.
 Also return "reel": {"youtube_title": "<under 90 characters, ends with #Shorts>", "youtube_description": "<2 to 4 lines>",
 "youtube_tags": ["<8 to 12 short tags>"]}.""",
@@ -284,7 +284,7 @@ PRODUCT_FIRST = {
         "live, while the interview is on (it is not a preparation or practice tool, and is never called one); "
         "(b) the middle shows the app's output for one real interviewer question, in a qa slide whose label_a is "
         "'Interview Sarthi showed', or a product slide; (c) the post ends on a product or cta slide with where it "
-        "runs, 30 minutes free, passes from Rs 149. Frame it as an assistant drafting from the candidate's own "
+        "runs, 30 minutes free, passes from Rs 199. Frame it as an assistant drafting from the candidate's own "
         "resume; never as anything hidden.",
     "prep_sarthi":
         "(a) the hook line and slide 1 name Interview Sarthi and the practice moment, so a stranger knows in three "
@@ -310,7 +310,7 @@ def _readers(market: str | None) -> str:
 
 # The rupee prices inside PRODUCT_FIRST, and what a post for viewers abroad says instead.
 ABROAD_PRICES = {
-    "passes from Rs 149": "passes from $9.99",
+    "passes from Rs 199": "passes from $9.99",
     # Prep Sarthi
     "then Rs 99 for 30 days": "then $9.99 for 30 days",
 }
@@ -374,7 +374,7 @@ def write_post(llm: Gemini, plan: dict, fmt: str, feedback: str | None = None) -
                  "job, app, answer, round, feedback, project, offer), never formal or Sanskritised Hindi. Use mixed "
                  "script: Hindi words in Devanagari, English words in Latin letters, because the voice reads "
                  "Devanagari correctly and Roman Hindi badly. Product names stay in Latin letters and the last "
-                 "slide's narration still ends with \"Visit interview sarthi dot com\". Speak prices like this: Live Sarthi's 2 days \"149 रुपये\", Prep Sarthi's 30 days \"99 रुपये\". "
+                 "slide's narration still ends with \"Visit interview sarthi dot com\". Speak prices like this: Live Sarthi's 2 days \"199 रुपये\", Prep Sarthi's 30 days \"99 रुपये\". "
                  "A product slide uses the English screenshot. Set \"language\": \"hindi\". The Hindi voice reads "
                  f"more slowly, so keep the TOTAL narration between {lo} and {hi} words. Example narration: "
                  "\"HR ने पूछा अपनी weakness बताइए? Hardworking मत बोलिए। एक सच्ची कमज़ोरी बताइए और बताइए कि आप उसे कैसे "

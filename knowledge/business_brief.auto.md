@@ -17,14 +17,14 @@ InterviewSarthi offers four independent Windows and web apps (Apply, Prep, Live,
 
 ## Pricing (exact numbers and terms as published)
 *   **Live Sarthi:** 30 minutes free. 
-    *   2-Day Pass (unlimited, 1 device): ₹149
-    *   1-Month Pass (unlimited, 2 devices): ₹299
+    *   2-Day Pass (unlimited, 1 device): ₹199
+    *   1-Month Pass (unlimited, 2 devices): ₹399
 *   **Prep Sarthi:** Free 7-minute demo (no sign-up). 
     *   30-Day Pass (unlimited mock interviews): ₹99
 *   **Apply Sarthi:** Free every week (20 applications in your first week, then 15 a week). 
     *   30-Day Pass (unlimited applications within safe daily limits): ₹99 (paid once, no auto-debit).
 *   **Meeting Sarthi:** Captions and recaps free. 30 free minutes of live answers on every new computer. 
-    *   30-Day Pass (unlimited live answers, 2 computers): ₹299 (paid once, no auto-debit).
+    *   30-Day Pass (unlimited live answers, 2 computers): ₹399 (paid once, no auto-debit).
 *   **Terms:** Prep and Live have separate, one-time passes that never renew automatically. Referral program: refer a friend, and you both get a free interview day.
 
 ## Who it is for
