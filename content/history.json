@@ -39220,6 +39220,46 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2026-12-31 10:49 IST"
+    },
+    {
+      "id": "20261231-1241-reel",
+      "format": "reel",
+      "pillar": "company_round",
+      "slot": "midday",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "Wipro HR asks how you handle project feedback and rework",
+      "language": "hindi",
+      "hook": "Wipro HR asked how you handle project rework and critical feedback?",
+      "market": "india",
+      "posted": {
+        "youtube": {
+          "id": "Ye5MylFe1z0",
+          "url": "https://youtube.com/shorts/Ye5MylFe1z0",
+          "privacy": "public"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "When Wipro HR checks your coachability with a question about rework, Interview Sarthi drafts a calm, structured answer from your own project experience live on screen.",
+      "persona": "Indian freshers and junior engineers facing campus or off-campus Wipro HR interview rounds on Windows laptops.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "gemini",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "project-discussion",
+      "face": null,
+      "visual_theme": "blue",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20261231-1241-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2026-12-31 12:41 IST"
     }
   ]
 }
