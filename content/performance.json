@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T21:38:19.433060+05:30",
+  "checked_at": "2026-12-31T10:38:34.803847+05:30",
   "posts": {
     "youtube:h0EsyOzk-dM": {
       "checked_at": "2026-09-16T12:38:00.013162+05:30",
@@ -41340,13 +41340,19 @@
       "minutes_watched": 0
     },
     "youtube:v9vvtwGnegE": {
-      "checked_at": "2026-12-26T10:38:34.762979+05:30",
+      "checked_at": "2026-12-31T10:38:34.803847+05:30",
       "views": 0,
       "likes": 0,
       "comments": 0,
       "snapshots": {
         "48h": {
           "checked_at": "2026-12-26T10:38:34.762979+05:30",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        "7d": {
+          "checked_at": "2026-12-31T10:38:34.803847+05:30",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -41556,11 +41562,18 @@
       }
     },
     "youtube:rKCvlqatBl8": {
-      "checked_at": "2026-12-29T21:38:36.793143+05:30",
-      "views": 0,
+      "checked_at": "2026-12-31T10:38:34.803847+05:30",
+      "views": 1,
       "likes": 0,
       "comments": 0,
-      "snapshots": {}
+      "snapshots": {
+        "48h": {
+          "checked_at": "2026-12-31T10:38:34.803847+05:30",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        }
+      }
     },
     "youtube:wNbbbfF22mk": {
       "checked_at": "2026-12-30T10:38:30.816491+05:30",
@@ -41584,15 +41597,22 @@
       "snapshots": {}
     },
     "youtube:Uf0PwjC1Z9I": {
-      "checked_at": "2026-12-30T21:38:19.433060+05:30",
-      "views": 4,
+      "checked_at": "2026-12-31T10:38:34.803847+05:30",
+      "views": 5,
       "likes": 0,
       "comments": 0,
       "snapshots": {}
     },
     "youtube:SXKALmb5NdA": {
-      "checked_at": "2026-12-30T21:38:19.433060+05:30",
+      "checked_at": "2026-12-31T10:38:34.803847+05:30",
       "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "snapshots": {}
+    },
+    "youtube:1yBmO7lSx-E": {
+      "checked_at": "2026-12-31T10:38:34.803847+05:30",
+      "views": 1,
       "likes": 0,
       "comments": 0,
       "snapshots": {}
