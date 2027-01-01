@@ -39340,6 +39340,46 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2027-01-01 10:59 IST"
+    },
+    {
+      "id": "20270101-1246-reel",
+      "format": "reel",
+      "pillar": "say_this",
+      "slot": "midday",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "Answering 'Tell me about delivering results with limited resources' live",
+      "language": "english",
+      "hook": "Asked how you deliver results with limited resources in an interview?",
+      "market": "global",
+      "posted": {
+        "youtube": {
+          "id": "eySM6zoKTGo",
+          "url": "https://youtube.com/shorts/eySM6zoKTGo",
+          "privacy": "public"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Shows how Interview Sarthi drafts a structured STAR response live on screen, pulling real constraints and achievements from your resume when asked about resource limits.",
+      "persona": "Entry-level professionals and new graduates interviewing for remote or international corporate roles in the US, UK, Canada, and Europe.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "project-discussion",
+      "face": null,
+      "visual_theme": "blue",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20270101-1246-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2027-01-01 12:46 IST"
     }
   ]
 }
