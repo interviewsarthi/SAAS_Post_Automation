@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T10:38:19.075256+05:30",
+  "checked_at": "2027-01-02T12:38:14.744484+05:30",
   "posts": {
     "youtube:h0EsyOzk-dM": {
       "checked_at": "2026-09-16T12:38:00.013162+05:30",
@@ -41504,13 +41504,19 @@
       }
     },
     "youtube:BK2D4rWR-Zo": {
-      "checked_at": "2026-12-28T12:38:35.857507+05:30",
+      "checked_at": "2027-01-02T12:38:14.744484+05:30",
       "views": 0,
       "likes": 0,
       "comments": 0,
       "snapshots": {
         "48h": {
           "checked_at": "2026-12-28T12:38:35.857507+05:30",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        "7d": {
+          "checked_at": "2027-01-02T12:38:14.744484+05:30",
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -41738,11 +41744,24 @@
       "minutes_watched": 0
     },
     "youtube:BuTd8RgVZbk": {
-      "checked_at": "2027-01-01T10:38:14.506939+05:30",
-      "views": 13,
+      "checked_at": "2027-01-02T12:38:14.744484+05:30",
+      "views": 21,
       "likes": 0,
       "comments": 0,
-      "snapshots": {}
+      "snapshots": {
+        "48h": {
+          "checked_at": "2027-01-02T12:38:14.744484+05:30",
+          "views": 21,
+          "likes": 0,
+          "comments": 0,
+          "avg_watch_seconds": 10,
+          "avg_watch_percent": 71.4,
+          "minutes_watched": 0
+        }
+      },
+      "avg_watch_seconds": 10,
+      "avg_watch_percent": 71.4,
+      "minutes_watched": 0
     },
     "youtube:Ye5MylFe1z0": {
       "checked_at": "2027-01-01T12:38:39.106865+05:30",
@@ -41766,14 +41785,21 @@
       "snapshots": {}
     },
     "youtube:eySM6zoKTGo": {
-      "checked_at": "2027-01-02T10:38:19.075256+05:30",
+      "checked_at": "2027-01-02T12:38:14.744484+05:30",
       "views": 0,
       "likes": 0,
       "comments": 0,
       "snapshots": {}
     },
     "youtube:jdb2Njswlyw": {
-      "checked_at": "2027-01-02T10:38:19.075256+05:30",
+      "checked_at": "2027-01-02T12:38:14.744484+05:30",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "snapshots": {}
+    },
+    "youtube:E3sC3OUh9Ko": {
+      "checked_at": "2027-01-02T12:38:14.744484+05:30",
       "views": 0,
       "likes": 0,
       "comments": 0,
