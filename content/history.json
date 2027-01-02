@@ -39420,6 +39420,46 @@
       "quality_passed": null,
       "substituted_for": null,
       "date": "2027-01-01 21:42 IST"
+    },
+    {
+      "id": "20270102-1039-reel",
+      "format": "reel",
+      "pillar": "say_this",
+      "slot": "late-morning",
+      "series": null,
+      "product": "interview_sarthi",
+      "topic": "Answering an impossible deadline question live on screen",
+      "language": "english",
+      "hook": "HR asks how you handle an impossible deadline?",
+      "market": "india",
+      "posted": {
+        "youtube": {
+          "id": "E3sC3OUh9Ko",
+          "url": "https://youtube.com/shorts/E3sC3OUh9Ko",
+          "privacy": "public"
+        }
+      },
+      "errors": {},
+      "warnings": null,
+      "story": null,
+      "angle": "Avoid pledging sleepless nights or refusing outright by using Interview Sarthi's live answer to propose phased milestones and trade-offs.",
+      "persona": "Early-career developers and freshers who freeze when asked how they handle unrealistic project deadlines during online interviews.",
+      "veo_seconds": 0.0,
+      "mode": null,
+      "voice": "deepgram",
+      "scenario": null,
+      "seed_scenario": null,
+      "visual_clip": "project-discussion",
+      "face": null,
+      "visual_theme": "violet",
+      "variant": null,
+      "hook_index": null,
+      "script_source": null,
+      "creative_hash": null,
+      "campaign_id": "20270102-1039-reel",
+      "quality_passed": null,
+      "substituted_for": null,
+      "date": "2027-01-02 10:39 IST"
     }
   ]
 }
